@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T00:53:31.770169+01:00",
+  "generated_at": "2026-12-01T01:44:31.536306+01:00",
   "market": {
     "indices": {
       "S&P 500": {
@@ -35,9 +35,9 @@
       },
       "FTSE 100": {
         "symbol": "^FTSE",
-        "price": 10695.1602,
-        "change_pct": -0.03,
-        "prev_close": 10698.7998
+        "price": 10698.7998,
+        "change_pct": 0.84,
+        "prev_close": 10609.2998
       },
       "CAC 40": {
         "symbol": "^FCHI",
@@ -47,9 +47,9 @@
       },
       "Nikkei 225": {
         "symbol": "^N225",
-        "price": 58711.1094,
-        "change_pct": 2.11,
-        "prev_close": 57499.1602
+        "price": 59816.7109,
+        "change_pct": 1.88,
+        "prev_close": 58711.1094
       }
     },
     "sectors": {
@@ -123,38 +123,38 @@
     "fx_commodities": {
       "EUR/USD": {
         "symbol": "EURUSD=X",
-        "price": 1.0887,
-        "change_pct": -0.77,
-        "prev_close": 1.0972
+        "price": 1.0889,
+        "change_pct": -0.41,
+        "prev_close": 1.0933
       },
       "GBP/USD": {
         "symbol": "GBPUSD=X",
-        "price": 1.3042,
-        "change_pct": -0.5,
-        "prev_close": 1.3107
+        "price": 1.3044,
+        "change_pct": -0.4,
+        "prev_close": 1.3096
       },
       "USD/CHF": {
         "symbol": "USDCHF=X",
         "price": 0.8414,
-        "change_pct": 0.82,
-        "prev_close": 0.8345
+        "change_pct": 0.58,
+        "prev_close": 0.8366
       },
       "USD/JPY": {
         "symbol": "USDJPY=X",
-        "price": 159.607,
-        "change_pct": 0.2,
-        "prev_close": 159.281
+        "price": 159.569,
+        "change_pct": 0.01,
+        "prev_close": 159.561
       },
       "Gold": {
         "symbol": "GC=F",
-        "price": 3654.6001,
-        "change_pct": 0.41,
+        "price": 3635.6001,
+        "change_pct": -0.11,
         "prev_close": 3639.6001
       },
       "Silver": {
         "symbol": "SI=F",
-        "price": 43.225,
-        "change_pct": 0.13,
+        "price": 43.095,
+        "change_pct": -0.17,
         "prev_close": 43.167
       },
       "Brent Crude": {
@@ -165,20 +165,20 @@
       },
       "WTI Crude": {
         "symbol": "CL=F",
-        "price": 82.41,
-        "change_pct": -0.81,
+        "price": 82.45,
+        "change_pct": -0.76,
         "prev_close": 83.08
       },
       "Natural Gas": {
         "symbol": "NG=F",
-        "price": 3.408,
-        "change_pct": -2.38,
+        "price": 3.403,
+        "change_pct": -2.52,
         "prev_close": 3.491
       },
       "Copper": {
         "symbol": "HG=F",
-        "price": 5.567,
-        "change_pct": 0.91,
+        "price": 5.5505,
+        "change_pct": 0.61,
         "prev_close": 5.517
       },
       "Wheat": {
@@ -666,6 +666,14 @@
         "sentiment": "neutral"
       },
       {
+        "title": "Sve više problema sa podizanjem gotovine u Evropi: Belgijanci najnezadovoljniji među građanima evrozone",
+        "link": "https://biznis.telegraf.rs/info-biz/4442676-sve-vise-problema-sa-podizanjem-gotovine-u-evropi-belgijanci-najnezadovoljniji-medju-gradjanima-evrozone",
+        "summary": "Stanovnici Belgije su najnezadovoljniji u evrozoni kada je reč o problemima pri podizanju gotovine, pokazalo je najnovije istraživanje koje je objavila Evropska.",
+        "published": "2026-12-01T00:00:00",
+        "source": "Telegraf.rs",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Marko Čadež dobio posebno priznanje za doprinos privredi regiona",
         "link": "https://biznis.telegraf.rs/info-biz/4442879-marko-cadez-dobio-posebno-priznanje-za-doprinos-privredi-regiona",
         "summary": "Komorski investicioni forum Zapadnog Balkana (KIF ZB6) dodelio јe danas Marku Čadežu, predsedniku Privredne komore Srbiјe (PKS), plaketu u znak priznanja za.",
@@ -702,14 +710,6 @@
         "link": "https://biznis.telegraf.rs/biz-odrzivost/zivotna-sredina/4442792-prirodni-biser-crne-gore-se-prepolovio-svetska-banka-podrzava-obnovu-za-spas-jezera-potrebno-20-miliona-evra",
         "summary": "Plavsko jezero, jedan od najznačajnijih prirodnih i turističkih potencijala severa Crne Gore, izgubilo je gotovo dve trećine nekadašnje površine.",
         "published": "2026-11-30T15:35:23",
-        "source": "Telegraf.rs",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Poljaci preuzimaju srpsku fabriku nadomak Beograda: Dogovorena kupovina 70 odsto vlasništva",
-        "link": "https://biznis.telegraf.rs/info-biz/4442785-poljaci-preuzimaju-srpsku-fabriku-nadomak-beograda-dogovorena-kupovina-70-odsto-vlasnistva",
-        "summary": "Poljska Selena grupa, jedan od vodećih svetskih proizvođača građevinske hemije, potpisala je uslovni ugovor o kupovini 70 odsto udela u srpskoj kompaniji Tesla.",
-        "published": "2026-11-30T15:19:00",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
@@ -819,7 +819,7 @@
     "NYSE/NASDAQ": false,
     "LSE": false,
     "Frankfurt": false,
-    "Tokyo": false,
+    "Tokyo": true,
     "Hong Kong": false,
     "Belgrade": false
   },
