@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T09:26:04.705220+01:00",
+  "generated_at": "2026-12-02T10:51:28.814462+01:00",
   "market": {
     "indices": {
       "S&P 500": {
@@ -23,26 +23,26 @@
       },
       "DAX": {
         "symbol": "^GDAXI",
-        "price": 25606.9902,
-        "change_pct": 0.19,
+        "price": 25595.9707,
+        "change_pct": 0.15,
         "prev_close": 25558.8008
       },
       "Euro Stoxx 50": {
         "symbol": "^STOXX50E",
-        "price": 6157.21,
-        "change_pct": 0.32,
+        "price": 6169.96,
+        "change_pct": 0.53,
         "prev_close": 6137.3599
       },
       "FTSE 100": {
         "symbol": "^FTSE",
-        "price": 10792.6299,
-        "change_pct": 0.07,
+        "price": 10807.2197,
+        "change_pct": 0.2,
         "prev_close": 10785.4004
       },
       "CAC 40": {
         "symbol": "^FCHI",
-        "price": 8257.7803,
-        "change_pct": 0.49,
+        "price": 8280.6797,
+        "change_pct": 0.77,
         "prev_close": 8217.6904
       },
       "Nikkei 225": {
@@ -123,77 +123,77 @@
     "fx_commodities": {
       "EUR/USD": {
         "symbol": "EURUSD=X",
-        "price": 1.0861,
-        "change_pct": -0.2,
+        "price": 1.087,
+        "change_pct": -0.12,
         "prev_close": 1.0883
       },
       "GBP/USD": {
         "symbol": "GBPUSD=X",
-        "price": 1.3023,
-        "change_pct": -0.14,
+        "price": 1.302,
+        "change_pct": -0.16,
         "prev_close": 1.3041
       },
       "USD/CHF": {
         "symbol": "USDCHF=X",
-        "price": 0.848,
-        "change_pct": 0.78,
+        "price": 0.8487,
+        "change_pct": 0.86,
         "prev_close": 0.8414
       },
       "USD/JPY": {
         "symbol": "USDJPY=X",
-        "price": 160.939,
-        "change_pct": 0.83,
+        "price": 161.181,
+        "change_pct": 0.98,
         "prev_close": 159.611
       },
       "Gold": {
         "symbol": "GC=F",
-        "price": 3640.8,
-        "change_pct": 0.36,
+        "price": 3649.8,
+        "change_pct": 0.61,
         "prev_close": 3627.7
       },
       "Silver": {
         "symbol": "SI=F",
-        "price": 43.805,
-        "change_pct": 2.35,
+        "price": 43.865,
+        "change_pct": 2.49,
         "prev_close": 42.798
       },
       "Brent Crude": {
         "symbol": "BZ=F",
-        "price": 93.28,
-        "change_pct": -1.59,
+        "price": 95.97,
+        "change_pct": 1.24,
         "prev_close": 94.79
       },
       "WTI Crude": {
         "symbol": "CL=F",
-        "price": 87.71,
-        "change_pct": 1.5,
+        "price": 87.32,
+        "change_pct": 1.05,
         "prev_close": 86.41
       },
       "Natural Gas": {
         "symbol": "NG=F",
-        "price": 3.524,
-        "change_pct": 1.12,
+        "price": 3.544,
+        "change_pct": 1.69,
         "prev_close": 3.485
       },
       "Copper": {
         "symbol": "HG=F",
-        "price": 5.6435,
-        "change_pct": 2.53,
+        "price": 5.641,
+        "change_pct": 2.49,
         "prev_close": 5.504
       },
       "Wheat": {
         "symbol": "ZW=F",
-        "price": 602.75,
-        "change_pct": 6.78,
+        "price": 604.5,
+        "change_pct": 7.09,
         "prev_close": 564.5
       }
     },
     "rates": {
       "VIX": {
         "symbol": "^VIX",
-        "price": 19.26,
-        "change_pct": -12.3,
-        "prev_close": 21.96
+        "price": 19.73,
+        "change_pct": 2.44,
+        "prev_close": 19.26
       },
       "US 10Y Yield": {
         "symbol": "^TNX",
@@ -484,10 +484,10 @@
         "sentiment": "neutral"
       },
       {
-        "title": "The six deals that shaped Warren Buffett’s career",
-        "link": "https://www.ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1",
-        "summary": "How the billionaire’s savvy dealmaking built Berkshire Hathaway into an empire",
-        "published": "2026-12-02T07:33:28",
+        "title": "Warren Buffett, investor and philanthropist, 1930-2026",
+        "link": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1",
+        "summary": "Singular force in the US economy and markets became a hero to followers around the world",
+        "published": "2026-12-02T00:13:22",
         "source": "UK homepage",
         "sentiment": "neutral"
       },
@@ -500,10 +500,10 @@
         "sentiment": "positive"
       },
       {
-        "title": "Warren Buffett, investor and philanthropist, 1930-2026",
-        "link": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1",
-        "summary": "Singular force in the US economy and markets became a hero to followers around the world",
-        "published": "2026-12-02T00:13:22",
+        "title": "The six deals that shaped Buffett’s career",
+        "link": "https://www.ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1",
+        "summary": "How the billionaire’s savvy dealmaking built Berkshire Hathaway into an empire",
+        "published": "2026-12-02T07:33:28",
         "source": "UK homepage",
         "sentiment": "neutral"
       },
@@ -521,6 +521,22 @@
         "summary": "How a Wall Street legal empire imploded",
         "published": "2026-12-02T05:00:03",
         "source": "UK homepage",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "ECB publishes new digital euro progress report",
+        "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+        "summary": "",
+        "published": "2026-12-02T09:00:00",
+        "source": "ECB - European Central Bank",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+        "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+        "summary": "",
+        "published": "2026-12-02T08:40:00",
+        "source": "ECB - European Central Bank",
         "sentiment": "neutral"
       },
       {
@@ -552,22 +568,6 @@
         "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
         "summary": "",
         "published": "2026-11-28T08:00:00",
-        "source": "ECB - European Central Bank",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-        "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-        "summary": "",
-        "published": "2026-11-27T14:00:00",
-        "source": "ECB - European Central Bank",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "ECB Consumer Expectations Survey results – October 2026",
-        "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-        "summary": "",
-        "published": "2026-11-27T09:00:00",
         "source": "ECB - European Central Bank",
         "sentiment": "neutral"
       },
@@ -622,99 +622,115 @@
     ],
     "serbia": [
       {
-        "title": "Prvo pravilo - nikada nemojte izgubiti novac: 14 citata Vorena Bafeta",
-        "link": "https://n1info.rs/svet/voren-bafet-citati-filozofija/",
-        "summary": "Vorеn Bafet, dugogodišnji predsednik i izvršni direktor konglomerata Berkšir Hatavej, bio je poznat po tome što je svoju filozofiju izražavao u nekoli",
-        "published": "2026-12-02T08:16:48",
+        "title": "Srdić o urušavanju poda Skupštine Vojvodine: Na probleme upozoravali još 2022, izgradnja garaže ugrozila i okolne objekte",
+        "link": "https://n1info.rs/vesti/srdic-urusavanje-skupstina-vojvodine-projekat-garaze-doneo-vise-stete/",
+        "summary": "Odbornica u Skupštini grada Novog Sada i aktivistkinja pokreta Bravo Marija Srdić upozorila je da su još 2022. godine ukazivali na neophodnost detaljn",
+        "published": "2026-12-02T09:50:37",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Uloga na koju je Majkl Kejn bio najponosniji nije mu donela Oskara",
-        "link": "https://n1info.rs/magazin/showbiz/uloga-na-koju-je-majkl-kejn-bio-najponosniji-nije-mu-donela-oskara/",
-        "summary": "Smrću legendarnog britanskog glumca Majkla Kejna završena je jedna od najimpresivnijih karijera u istoriji svetske kinematografije.",
-        "published": "2026-12-02T08:12:17",
+        "title": "Southwestern Serbian town of Sjenica records Europe's lowest temperature",
+        "link": "https://n1info.rs/english/news/southwestern-serbian-town-of-sjenica-records-europes-lowest-temperature/",
+        "summary": "The southwestern Serbian town of Sjenica recorded a temperature of -22 degrees Celsius at 7 am on Wednesday, the lowest in Europe, according to the Re",
+        "published": "2026-12-02T09:48:12",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "CLS podržao kandidaturu Radomira Saičića za predsednika Srbije",
-        "link": "https://n1info.rs/vesti/cls-podrzao-kandidaturu-radomira-saicica-za-predsednika-srbije/",
-        "summary": "Centar za lokalnu samoupravu (CLS) saopštio je da će podržati kandidaturu akademika Radomira Saičića za predsednika Srbije i pozvao partnerske organiz",
-        "published": "2026-12-02T08:07:25",
+        "title": "Komisija za zaštitu konkurencije: Prava Viz era u vezi sa poslovanjem u Srbiji ostaju nepromenjena",
+        "link": "https://n1info.rs/vesti/komisija-za-zastitu-konkurencije-prava-viz-era-u-vezi-sa-poslovanjem-u-srbiji-ostaju-nepromenjena/",
+        "summary": "Komisija za zaštitu konkurencije saopštila je danas da prava kompanije Viz er u vezi sa poslovanjem u Srbiji ostaju nepromenjna, nakon što je odložena",
+        "published": "2026-12-02T09:46:36",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Predsednik Saveta BU: Odnos Saveta s vlašću ne sme zavisiti od političke bliskosti",
-        "link": "https://n1info.rs/vesti/predsednik-saveta-bu-odnos-saveta-s-vlascu-ne-sme-zavisiti-od-politicke-bliskosti/",
-        "summary": "Novi predsednik Saveta Univerziteta u Beogradu (BU) Dejan Šabić rekao je danas da taj savet ne sme biti dekorativna institucija, niti da \"njegov odnos",
-        "published": "2026-12-02T08:04:34",
+        "title": "Linglong planira izgradnju skladišta čađi u Zrenjaninu",
+        "link": "https://n1info.rs/biznis/linglong-planira-izgradnju-skladista-cadji-u-zrenjaninu/",
+        "summary": "Kompanija Linglong International Europe Zrenjanin podnela je zahtev za odlučivanje o potrebi procene uticaja na životnu sredinu projekta izgradnje obj",
+        "published": "2026-12-02T09:44:16",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Ljajić: SNS vlasti istekao rok trajanja, gasila požar benzinom",
-        "link": "https://n1info.rs/vesti/ljajic-sns-vlasti-istekao-rok-trajanja-gasila-pozar-benzinom/",
-        "summary": "Nosilac manjinske liste \"Ljudski\" na oktobarskim parlamentarnim izborima Rasim Ljajić je ocenio da je to što je donedavna vlast \"gasila požar\" benzino",
-        "published": "2026-12-02T07:51:24",
+        "title": "Odbor Skupštine Srbije za zaštitu životne sredine za predsednika izabrao Imra Krizmanića",
+        "link": "https://n1info.rs/vesti/odbor-skupstine-srbije-za-zastitu-zivotne-sredine-za-predsednika-izabrao-imra-krizmanica/",
+        "summary": "Odbor Skupštine Srbije za zaštitu životne sredine je na današnjoj prvoj sednici za predsednika Odbora izabrao Imra Krizmanića, a za potpredsednicu Gor",
+        "published": "2026-12-02T09:41:04",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Nema novih prijema u GAK Višegradska: Pacijentkinje i bebe evakuisane i poslate u druge klinike",
-        "link": "https://n1info.rs/vesti/gak-visegradska-zgrada-stanje-evakuacija/",
-        "summary": "Po nalogu Ministarstva zdravlja juče je u GAK u Višegradskoj počelo iseljenje pacijentkinja, ležećih pacijentkinja ove klinike i njihovih beba. Direkt",
-        "published": "2026-12-02T07:51:22",
+        "title": "Krivična prijava zbog resursa PD \"Milan Blagojević Lučani\" korišćenih za odlazak na mitinge SNS",
+        "link": "https://n1info.rs/vesti/krivicna-prijava-zbog-resursa-pd-milan-blagojevic-lucani-koriscenih-za-odlazak-na-mitinge-sns/",
+        "summary": "Višem javnom tužilaštvu u Kraljevu (VJT) , Posebnom odeljenju za suzbijanje korupcije 30. novembra 2026. podneta je od strane D. Š. advokata iz Beogra",
+        "published": "2026-12-02T09:28:40",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "EPS traži poskupljenje struje: Rok je 60 dana",
-        "link": "https://biznis.telegraf.rs/info-biz/4443748-eps-trazi-poskupljenje-struje-rok-je-60-dana",
-        "summary": "Elektroprivreda Srbije (EPS) podnela je Agenciji za energetiku zahtev za povećanje cena električne energije za 21,8 odsto, potvrđeno je danas Tanjugu u Agenciji.",
-        "published": "2026-12-02T08:19:35",
+        "title": "Oglasio se Čupić nakon sastanka sa kineskim ambasadorom: Evo šta je dogovoreno za Srbiju i Kinu",
+        "link": "https://biznis.telegraf.rs/info-biz/4443822-oglasio-se-cupic-nakon-sastanka-sa-kineskim-ambasadorom-evo-sta-je-dogovoreno-za-srbiju-i-kinu",
+        "summary": "Predsednik Narodne skupštine Aleksandar Čupić izrazio je spremnost za dalje produbljivanje međuparlamentarnih odnosa i razvoj sveobuhvatnog strateškog.",
+        "published": "2026-12-02T09:49:47",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "Ovo je današnji srednji kurs dinara: 2. decembar",
-        "link": "https://biznis.telegraf.rs/info-biz/4443738-ovo-je-danasnji-srednji-kurs-dinara-2-decembar",
-        "summary": "Zvanični srednji kurs dinara za evro danas iznosi 117,6500 dinara, što je neznatna promena u odnosu na utorak, objavila je Narodna banka Srbije (NBS).",
-        "published": "2026-12-02T07:59:15",
+        "title": "Oglasio se EPS o zahtevu za povećanje cene struje: \"Korekcija je neophodna\"",
+        "link": "https://biznis.telegraf.rs/info-biz/4443802-oglasilo-se-ministarstvo-o-zahtevu-za-povecanje-cene-struje-korekcija-je-neophodna",
+        "summary": "Kako bi obezbedila kontinuiranu stabilnost snabdevanja električnom energijom građana i privrede, \"Elektroprivreda Srbije\" je uputila Agenciji za energetiku.",
+        "published": "2026-12-02T09:42:22",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "Gasprom njeft ograničio kupovinu benzina širom Rusije",
-        "link": "https://biznis.telegraf.rs/info-biz/4443729-gasprom-njeft-ogranicio-kupovinu-benzina-sirom-rusije",
-        "summary": "Ruska kompanija Gasprom njeft ograničila je kupovinu benzina na svim svojim pumpama u Rusiji, saopšteno je za Interfaks.",
-        "published": "2026-12-02T07:54:57",
+        "title": "Danas počinje isplata novembarskih penzija: Poznato kome prvo stiže novac",
+        "link": "https://biznis.telegraf.rs/info-biz/4443786-danas-pocinje-isplata-novembarskih-penzija-poznato-kome-prvo-stize-novac",
+        "summary": "U Srbiјi danas počinje isplata novembarskih penziјa, koјe će prvo dobiti korisnici iz kategoriјe samostalnih delatnosti.",
+        "published": "2026-12-02T09:23:29",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "Kako su AI serveri sa Envidijinim čipovima završili u Kini: NYT otkriva mrežu firmi povezanih sa Alis Huang",
-        "link": "https://biznis.telegraf.rs/tech-biz/4443723-kako-su-ai-serveri-sa-envidijinim-cipovima-zavrsili-u-kini-nyt-otkriva-mrezu-firmi-povezanih-sa-alis-huang",
-        "summary": "Tri kineske firme povezane sa Alis Huang, bivšom direktorkom singapurske kompanije Megaspeed sa kojom je šef Envidije Džensen Huang bio u intimnoj vezi, došle.",
-        "published": "2026-12-02T07:44:43",
+        "title": "Ministarstvo rudarstva i energetike naložilo pojačan nadzor energetskih objekata tokom zime",
+        "link": "https://biznis.telegraf.rs/info-biz/4443769-ministarstvo-rudarstva-i-energetike-nalozilo-pojacan-nadzor-energetskih-objekata-tokom-zime",
+        "summary": "Ministarstvo rudarstva i energetike naložilo je svim energetskim kompanijama i preduzećima iz sektora nafte, gasa, električne i toplotne energije da u zimskim.",
+        "published": "2026-12-02T09:18:46",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "BMW će platiti 23,7 miliona dolara zbog izbegavanja carina u SAD: Spor zbog delova za model X7",
-        "link": "https://biznis.telegraf.rs/info-biz/4443718-bmw-ce-platiti-237-miliona-dolara-zbog-izbegavanja-carina-u-sad-spor-zbog-delova-za-model-x7",
-        "summary": "Nemački proizvođač automobila BMW pristao je da plati 23,7 miliona dolara (oko 20,4 miliona evra) kako bi okončao postupak zbog optužbi da je namerno izbegavao.",
-        "published": "2026-12-02T07:33:34",
+        "title": "Otišao je i Voren Bafet: Dva genija, jedna večera i prijateljstvo koje je promenilo svet investicija",
+        "link": "https://biznis.telegraf.rs/info-biz/4443415-otisao-je-i-voren-bafet-dva-genija-jedna-vecera-i-prijateljstvo-koje-je-promenilo-svet-investicija",
+        "summary": "Voren Bafet preminuo je 1. decembra 2026. godine u 96. godini života, ostavljajući iza sebe poslovno nasleđe koje je obeležilo savremenu istoriju svetskih.",
+        "published": "2026-12-02T09:02:47",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "Samostalni penzioneri prvi dobijaju novembarske penzije: Ostalima važe različiti datumi",
-        "link": "https://biznis.telegraf.rs/novcanik/4443681-samostalni-penzioneri-prvi-dobijaju-novembarske-penzije-ostalima-vaze-razliciti-datumi",
-        "summary": "U Srbiji danas počinje isplata novembarskih penzija, koje će prvo dobiti korisnici iz kategorije samostalnih delatnosti.",
-        "published": "2026-12-02T06:01:18",
+        "title": "Šta znači poskupljenje koje traži EPS: Veći računi za građane i firme, ko je AERS i kada stiže naplata?!",
+        "link": "https://biznis.telegraf.rs/info-biz/4443764-sta-znaci-poskupljenje-koje-trazi-eps-veci-racuni-za-gradjane-i-firme-ko-je-aers-i-kada-stize-naplata",
+        "summary": "Za građane to znači da bi, ukoliko zahtev bude odobren, računi za struju mogli da budu veći",
+        "published": "2026-12-02T08:46:53",
         "source": "Telegraf.rs",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Linglong planira izgradnju skladišta čađi – sve u skladu s važećim propisima",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/linglong-planira-izgradnju-skladista-cadji-sve-u-skladu-s-vazecim-propisima",
+        "summary": "Kompanija Linglong International Europe Zrenjanin podnela je zahtev za odlučivanje o potrebi procene uticaja na životnu sredinu projekta izgradnje objekta &#8211; skladišta čađi u okviru kompleksa fabrike u Zrenjaninu. Obaveštenje je objavio Pokrajinski sekretarijat za urbanizam i zaštitu životne sr",
+        "published": "2026-12-02T09:35:59",
+        "source": "Nova Ekonomija",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "EPS podneo zahtev za poskupljenje struje za 21,8 odsto",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/eps-podneo-zahtev-za-poskupljenje-struje-za-218-odsto",
+        "summary": "EPS je Agenciji za energetiku podneo zahtev za povećanje cena električne energije za 21,8 odsto, potvrđeno je RTS-u u Agenciji. Zahtev se odnosi na povećanje cena električne energije za domaćinstva i potrošače koji imaju status malog kupca, koji su na garantovanom snabdevanju. Agencija za energetiku",
+        "published": "2026-12-02T08:39:02",
+        "source": "Nova Ekonomija",
         "sentiment": "neutral"
       },
       {
@@ -746,22 +762,6 @@
         "link": "https://novaekonomija.rs/vesti-iz-zemlje/na-odluku-sekretarijata-ceka-1300-novih-radnih-mesta-cargo-taxi-podneo-zahtev-za-jos-50-taksi-dozvola",
         "summary": "Kompanija CAR:GO Taxi doo podnela je Sekretarijatu za javni prevoz Grada Beograda novi zahtev za izdavanje odobrenja o ispunjenosti uslova za obavljanje taksi prevoza, kojim traži mogućnost proširenja svog voznog parka za dodatnih 50 vozila. Ovim nastavlja proces širenja poslovanja kroz instituciona",
         "published": "2026-12-01T12:02:50",
-        "source": "Nova Ekonomija",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Studenica na čekanju: Ko će platiti cenu ako brana promeni reku?",
-        "link": "https://novaekonomija.rs/vesti-iz-izdanja/studenica-na-cekanju-ko-ce-platiti-cenu-ako-brana-promeni-reku",
-        "summary": "Projekat izgradnje mini-hidroelektrane „Studenica S4 – Gradina“ godinama izaziva otpor građana Ušća kod Kraljeva, a pitanje je ko će snositi posledice ukoliko se procene rizika pokažu pogrešnim. Za ljude koji uz nju žive, Studenica nije samo reka, već reka koju su generacije čuvale. Meštani Ušća, da",
-        "published": "2026-12-01T10:06:30",
-        "source": "Nova Ekonomija",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "FRAME platforma: Rusija četiri puta zastupljenija od Kine u medijskom izveštavanju tokom izbornog perioda u Srbiji",
-        "link": "https://novaekonomija.rs/vesti-iz-zemlje/frame-platforma-rusija-cetiri-puta-zastupljenija-od-kine-u-medijskom-izvestavanju-tokom-izbornog-perioda-u-srbiji",
-        "summary": "U proteklom izbornom periodu u medijima je evidentirano 3.529 referenci na strane aktere, od kojih 2.995 tokom kampanje, a 534 nakon izbora. Rusija je bila četiri puta zastupljenija od Kine: pojavljuje se u 1.222 reference, dok se Kina pojavljuje u 304, nalazi su istraživanja objavljenog na platform",
-        "published": "2026-12-01T09:39:32",
         "source": "Nova Ekonomija",
         "sentiment": "neutral"
       }
