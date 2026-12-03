@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T14:04:38.922655+01:00",
+  "generated_at": "2026-12-03T15:13:37.673015+01:00",
   "market": {
     "indices": {
       "S&P 500": {
@@ -23,26 +23,26 @@
       },
       "DAX": {
         "symbol": "^GDAXI",
-        "price": 25750.4707,
-        "change_pct": -0.2,
+        "price": 25776.1602,
+        "change_pct": -0.1,
         "prev_close": 25801.2402
       },
       "Euro Stoxx 50": {
         "symbol": "^STOXX50E",
-        "price": 6188.77,
-        "change_pct": -0.35,
+        "price": 6200.6899,
+        "change_pct": -0.16,
         "prev_close": 6210.5898
       },
       "FTSE 100": {
         "symbol": "^FTSE",
-        "price": 10936.3604,
+        "price": 10936.0,
         "change_pct": 0.11,
         "prev_close": 10924.0996
       },
       "CAC 40": {
         "symbol": "^FCHI",
-        "price": 8367.8604,
-        "change_pct": 0.1,
+        "price": 8374.7197,
+        "change_pct": 0.19,
         "prev_close": 8359.0898
       },
       "Nikkei 225": {
@@ -123,99 +123,99 @@
     "fx_commodities": {
       "EUR/USD": {
         "symbol": "EURUSD=X",
-        "price": 1.0835,
-        "change_pct": -0.21,
+        "price": 1.0814,
+        "change_pct": -0.41,
         "prev_close": 1.0858
       },
       "GBP/USD": {
         "symbol": "GBPUSD=X",
-        "price": 1.2991,
-        "change_pct": -0.18,
+        "price": 1.2967,
+        "change_pct": -0.37,
         "prev_close": 1.3015
       },
       "USD/CHF": {
         "symbol": "USDCHF=X",
-        "price": 0.8478,
-        "change_pct": 0.08,
+        "price": 0.8499,
+        "change_pct": 0.34,
         "prev_close": 0.847
       },
       "USD/JPY": {
         "symbol": "USDJPY=X",
-        "price": 160.262,
-        "change_pct": -0.28,
+        "price": 160.461,
+        "change_pct": -0.15,
         "prev_close": 160.71
       },
       "Gold": {
         "symbol": "GC=F",
-        "price": 3780.0,
-        "change_pct": 2.73,
+        "price": 3775.8999,
+        "change_pct": 2.62,
         "prev_close": 3679.5
       },
       "Silver": {
         "symbol": "SI=F",
-        "price": 46.455,
-        "change_pct": 5.01,
+        "price": 46.08,
+        "change_pct": 4.17,
         "prev_close": 44.237
       },
       "Brent Crude": {
         "symbol": "BZ=F",
-        "price": 91.04,
-        "change_pct": -4.5,
+        "price": 90.76,
+        "change_pct": -4.79,
         "prev_close": 95.33
       },
       "WTI Crude": {
         "symbol": "CL=F",
-        "price": 85.37,
-        "change_pct": -1.86,
+        "price": 85.2,
+        "change_pct": -2.06,
         "prev_close": 86.99
       },
       "Natural Gas": {
         "symbol": "NG=F",
-        "price": 3.509,
-        "change_pct": -1.21,
+        "price": 3.495,
+        "change_pct": -1.6,
         "prev_close": 3.552
       },
       "Copper": {
         "symbol": "HG=F",
-        "price": 5.6355,
-        "change_pct": 0.83,
+        "price": 5.627,
+        "change_pct": 0.68,
         "prev_close": 5.589
       },
       "Wheat": {
         "symbol": "ZW=F",
-        "price": 587.75,
-        "change_pct": 4.12,
+        "price": 588.75,
+        "change_pct": 4.3,
         "prev_close": 564.5
       }
     },
     "rates": {
       "VIX": {
         "symbol": "^VIX",
-        "price": 21.55,
-        "change_pct": 17.25,
+        "price": 20.35,
+        "change_pct": 10.72,
         "prev_close": 18.38
       },
       "US 10Y Yield": {
         "symbol": "^TNX",
-        "price": 5.076,
-        "change_pct": 0.44,
-        "prev_close": 5.054
+        "price": 5.034,
+        "change_pct": -0.83,
+        "prev_close": 5.076
       },
       "US 2Y Yield": {
         "symbol": "^IRX",
-        "price": 4.215,
-        "change_pct": 0.19,
-        "prev_close": 4.207
+        "price": 4.205,
+        "change_pct": -0.24,
+        "prev_close": 4.215
       },
       "US 30Y Yield": {
         "symbol": "^TYX",
-        "price": 5.425,
-        "change_pct": 0.18,
-        "prev_close": 5.415
+        "price": 5.388,
+        "change_pct": -0.68,
+        "prev_close": 5.425
       },
       "2s10s Spread": {
         "symbol": "SPREAD",
-        "price": 0.861,
+        "price": 0.829,
         "change_pct": null,
         "note": "positive = normal curve, negative = inverted (recession signal)"
       }
@@ -479,7 +479,7 @@
         "title": "Tech firms and US warn of urgent encryption threat",
         "link": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
         "summary": "National Security Agency says discoveries by AI companies show ‘significant’ risk to cryptographic systems",
-        "published": "2026-12-03T10:16:12",
+        "published": "2026-12-03T13:46:26",
         "source": "UK homepage",
         "sentiment": "negative"
       },
@@ -487,7 +487,7 @@
         "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
         "link": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
         "summary": "Circle and other US digital asset firms down in pre-market trading",
-        "published": "2026-12-03T10:39:51",
+        "published": "2026-12-03T13:05:53",
         "source": "UK homepage",
         "sentiment": "negative"
       },
@@ -508,18 +508,18 @@
         "sentiment": "neutral"
       },
       {
-        "title": "Buffett family foundations face $8bn annual giveaway",
-        "link": "https://www.ft.com/content/321a1120-a3ec-43b1-8ab6-805f7711237b?syn-25a6b1a6=1",
-        "summary": "Legendary investor left four charities shares in Berkshire Hathaway worth $163bn",
-        "published": "2026-12-03T05:00:14",
-        "source": "UK homepage",
-        "sentiment": "neutral"
-      },
-      {
         "title": "Nvidia’s Jensen Huang to be grilled by US lawmakers",
         "link": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
         "summary": "CEO faces questions over alleged affair with suspected Chinese spy in televised Senate testimony",
         "published": "2026-12-03T12:37:19",
+        "source": "UK homepage",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Arm CEO clinches pay deal worth hundreds of millions after Nvidia overtures",
+        "link": "https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e?syn-25a6b1a6=1",
+        "summary": "Rene Haas’s package at chip group could make him among highest-paid bosses in US",
+        "published": "2026-12-03T05:00:14",
         "source": "UK homepage",
         "sentiment": "neutral"
       },
@@ -622,99 +622,115 @@
     ],
     "serbia": [
       {
-        "title": "Tužilaštvo traži 14 godina zatvora za bivšu gradonačelnicu Niša zbog zloupotrebe položaja",
-        "link": "https://n1info.rs/vesti/tuzilastvo-trazi-14-godina-zatvora-za-bivsu-gradonacelnicu-nisa-zbog-zloupotrebe-polozaja/",
-        "summary": "U Višem sudu u Nišu danas je nastavljeno suđenje nekadašnjoj gradonačelnici Dragani Sotirovski, a Više javno tužilaštvo zatražilo je da bude osuđena n",
-        "published": "2026-12-03T13:02:34",
+        "title": "Srbin osuđen na 15 godina zatvora zbog seksualnog nasilja tokom rata na Kosovu",
+        "link": "https://n1info.rs/vesti/srbin-osudjen-na-15-godina-zatvora-zbog-seksualnog-nasilja-tokom-rata-na-kosovu/",
+        "summary": "Bivši pripadnik srpske policije Grujica Veljović osuđen je u odsustvu na 15 godina zatvora zbog ratnog zločina protiv civilnog stanovništva, odnosno s",
+        "published": "2026-12-03T14:12:13",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Osam destinacija koje bi trebalo izbegavati u 2027. godini – među njima i jedna iz regiona",
-        "link": "https://n1info.rs/magazin/lifestyle/osam-destinacija-koje-bi-trebalo-izbegavati-u-2027-godini-medju-njima-i-jedna-iz-regiona/",
-        "summary": "Iz Fodor’sa svake godine ističu da napravljena lista nije poziv na bojkot, već podsticaj putnicima da dobro razmisle o tome kako, kada i zašto posećuj",
-        "published": "2026-12-03T13:01:59",
+        "title": "Stefanović uputio otvoreno pismo disciplinskom tužiocu, osporava zakonitost izveštaja Komisije Vrhovnog tužilaštva",
+        "link": "https://n1info.rs/vesti/stefanovic-uputio-otvoreno-pismo-disciplinskom-tuziocu-osporava-zakonitost-izvestaja-komisije-vrhovnog-tuzilastva/",
+        "summary": "Glavni javni tužilac Višeg javnog tužilaštva (VJT) u Beogradu Nenad Stefanović uputio je danas otvoreno pismo disciplinskom tužiocu Visokog saveta tuž",
+        "published": "2026-12-03T14:04:47",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Kandidati za predsednika Srbije imaju rok do nedelje u ponoć da predaju 10.000 potpisa podrške",
-        "link": "https://n1info.rs/vesti/predsednicki-izbori-rok-do-nedelje-u-ponoc-10000-potpisa/",
-        "summary": "Kandidati za predsednika Republike moraju do nedelje, 6. decembra u ponoć, da predaju Republičkoj izbornoj komisiji (RIK) najmanje 10.000 validnih pot",
-        "published": "2026-12-03T13:01:11",
+        "title": "Misija OEBS-a u Srbiji proglasila dobitnike nagrade \"Ličnost godine\" za 2026. godinu",
+        "link": "https://n1info.rs/vesti/misija-oebs-licnost-godine-2026/",
+        "summary": "Misija OEBS-a u Srbiji dodelila je nagradu \"Ličnost godine\" za 2026. godinu politikologu i novinaru Borisu Vargi i vanrednoj profesorki Fakulteta za p",
+        "published": "2026-12-03T14:03:26",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "N1 Studio live (2.12.2026)",
-        "link": "https://n1info.rs/video/n1-studio-live/n1-studio-live-2122026/",
-        "summary": "Pogledajte emisiju N1 Studio live.",
-        "published": "2026-12-03T13:00:00",
+        "title": "Milan Srdić postavljen za v. d. glavnog urednika Informativnog programa RTS-a",
+        "link": "https://n1info.rs/vesti/milan-srdic-postavljen-za-v-d-glavnog-urednika-informativnog-programa-rts-a/",
+        "summary": "Menadžment RTS-a imenovao je Milana Srdića za vršioca dužnosti Glavnog urednika Informativnog programa, objavljeno je na sajtu RTS-a. Kako se navodi,",
+        "published": "2026-12-03T14:02:58",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "VJT Niš: Prijava protiv više osoba iz Knjaževca zbog uzimanja i davanja novca za glasanje",
-        "link": "https://n1info.rs/vesti/vjt-nis-prijava-protiv-vise-osoba-iz-knjazevca-zbog-uzimanja-i-davanja-novca-za-glasanje/",
-        "summary": "Više javno tužilaštvu (VJT) u Nišu saopštilo je da je zatražilo od policije da proveri navode krivične prijave protiv više osoba iz Knjaževca zbog sum",
-        "published": "2026-12-03T12:52:35",
+        "title": "Reljanovic: New Serbian government to have 19 or 20 ministries",
+        "link": "https://n1info.rs/english/news/reljanovic-new-serbian-government-to-have-19-or-20-ministries/",
+        "summary": "Student List MP Mario Reljanovic told N1 that the new Serbian government would not have more than 20 ministries.",
+        "published": "2026-12-03T14:01:07",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Polekol: Srbija godišnje izgubi vode koliko stane u Zlatarsko jezero",
-        "link": "https://n1info.rs/zeleni-kutak/polekol-srbija-godisnje-izgubi-vode-koliko-stane-u-zlatarsko-jezero/",
-        "summary": "Organizacija za političku ekologiju Polekol saopštila je danas, povodom Svetskog dana borbe protiv gubitaka vode, da se na putu do kućne slavine u Srb",
-        "published": "2026-12-03T12:51:55",
+        "title": "Preminuo Či Mekbrajd - poznat po ulogama u serijama \"Boston Public\" i \"Hawaii Five-0\"",
+        "link": "https://n1info.rs/magazin/showbiz/preminuo-ci-mekbrajd-poznat-po-ulogama-u-serijama-boston-public-i-hawaii-five-0/",
+        "summary": "Američki glumac Či Mekbrajd preminuo je u 65. godini života.",
+        "published": "2026-12-03T13:58:43",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Poštanska štedionica: U funkciji gotovo 98 odsto bankomata, u mreži 2,38 milijardi dinara gotovine",
-        "link": "https://biznis.telegraf.rs/info-biz/4444694-postanska-stedionica-u-funkciji-gotovo-98-odsto-bankomata-u-mrezi-238-milijardi-dinara-gotovine",
-        "summary": "Banka Poštanska štedionica objavila je da nastavlja sa intenzivnim snabdevanjem mreže bankomata gotovinom, sa posebnim akcentom na decembarske isplate penzija,.",
-        "published": "2026-12-03T12:45:29",
+        "title": "Prvi na svetu prodavali državljanstvo: Posle četiri decenije kapirska ostrva gase biznis sa zlatnim pasošima",
+        "link": "https://biznis.telegraf.rs/info-biz/4444768-prvi-na-svetu-prodavali-drzavljanstvo-posle-cetiri-decenije-kapirska-ostrva-gase-biznis-sa-zlatnim-pasosima",
+        "summary": "Karipska država Sveti Kits i Nevis, pionir u oblasti sticanja državljanstva putem investicija, do januara 2030.",
+        "published": "2026-12-03T14:06:06",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "\"Ne diži frku, možeš da ostaneš do 21 sat\": Srpkinja se požalila na duple smene, sada strahuje od posledica",
-        "link": "https://biznis.telegraf.rs/karijera/4444678-ne-dizi-frku-mozes-da-ostanes-do-21-sat-srpkinja-se-pozalila-na-duple-smene-sada-strahuje-od-posledica",
-        "summary": "Jedna Srpkinja potražila je savet na društvenim mrežama, u grupi koja se bavi pravnim pitanjima, a nakon što je zbog obima posla poslodavac tražio da radi.",
-        "published": "2026-12-03T12:32:46",
+        "title": "Tadžikistan uvodi automatsku naplatu poreza preduzetnicima: Manje papirologije i jednostavnije poslovanje",
+        "link": "https://biznis.telegraf.rs/preduzetnistvo/4444751-tadzikistan-uvodi-automatsku-naplatu-poreza-preduzetnicima-manje-papirologije-i-jednostavnije-poslovanje",
+        "summary": "Tadžikistan uvodi novi model oporezivanja samostalnih preduzetnika, kojim bi trebalo da smanji troškove poslovanja, pojednostavi poreske procedure i.",
+        "published": "2026-12-03T13:45:09",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "Oglasila se opština Obrenovac: Ukinuta vanredna situacija uvedena zbog afričke kuge svinja",
-        "link": "https://biznis.telegraf.rs/agro-biz/4444647-oglasila-se-opstina-obrenovac-ukinuta-vanredna-situacija-uvedena-zbog-africke-kuge-svinja",
-        "summary": "Predsednik Gradske opštine Obrenovac Miloš Peković doneo je odluku o ukidanju vanredne situacije na celoj teritoriji opštine, na osnovu predloga Štaba za.",
-        "published": "2026-12-03T12:23:14",
+        "title": "Vozač vam traži 1.000 dinara za kofer, a niste bili obavešteni o naplati: Da li morate da platite?",
+        "link": "https://biznis.telegraf.rs/novcanik/4444748-vozac-vam-trazi-1000-dinara-za-kofer-a-niste-bili-obavesteni-o-naplati-da-li-morate-da-platite",
+        "summary": "Zamislite da ste kupili autobusku kartu, došli na stanicu i spremni ste za polazak, ali vas neposredno pred ulazak u autobus sačeka neočekivan trošak.",
+        "published": "2026-12-03T13:44:42",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "Građani prijavljuju probleme, Nikola testirao dizel sa različitih pumpi: Evo šta je zatekao, oglasio se i NIS",
-        "link": "https://biznis.telegraf.rs/info-biz/4444651-gradjani-prijavljuju-probleme-nikola-testirao-dizel-sa-razlicitih-pumpi-evo-sta-je-zatekao-oglasio-se-i-nis",
-        "summary": "Žalbe vozača da im se automobili gase ili teško pokreću zbog navodnog smrzavanja dizela na niskim temperaturama poslednjih dana izazvale su brojne rasprave među.",
-        "published": "2026-12-03T12:09:27",
+        "title": "Poštanska štedionica upozorila građane: Kruže lažne SMS poruke i prevare, evo na šta da pazite",
+        "link": "https://biznis.telegraf.rs/info-biz/4444740-postanska-stedionica-upozorila-gradjane-kruze-lazne-sms-poruke-i-prevare-evo-na-sta-da-pazite",
+        "summary": "Poštanska štedionica upozorava na lažne SMS poruke, fišing i prevare. Saznajte koje podatke nikako ne smete da delite i kako da reagujete.",
+        "published": "2026-12-03T13:39:27",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "Odgovorno poslovanje više nije stvar izbora: Konkurentnost srpske privrede i ključne poruke sa CSR&ESG Foruma",
-        "link": "https://biznis.telegraf.rs/biz-odrzivost/cirkularna-ekonomija/4444646-odgovorno-poslovanje-vise-nije-stvar-izbora-konkurentnost-srpske-privrede-i-kljucne-poruke-sa-csresg-foruma",
-        "summary": "Održivo poslovanje više nije samo pitanje poslovne etike, zaštite životne sredine ili ispunjavanja regulatornih zahteva.",
-        "published": "2026-12-03T12:17:21",
+        "title": "Vlasnik Gučija okreće se čistom zlatu: Modni gigant Kering traži novi izvor zarade na kineskom tržištu",
+        "link": "https://biznis.telegraf.rs/info-biz/4444734-vlasnik-gucija-okrece-se-cistom-zlatu-modni-gigant-kering-trazi-novi-izvor-zarade-na-kineskom-trzistu",
+        "summary": "Francuska luksuzna grupacija Kering, vlasnik brenda Guči, objavila je da ulazi na kinesko tržište nakita od čistog zlata i navela da će predstaviti novu.",
+        "published": "2026-12-03T13:30:06",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "Oglasio se NIS nakon žalbi građana da se ledi dizel: Pojačano gorivo stiže najkasnije za 7 dana",
-        "link": "https://biznis.telegraf.rs/info-biz/4444640-oglasio-se-nis-nakon-zalbi-gradjana-da-se-ledi-dizel-pojacano-gorivo-stize-najkasnije-za-7-dana",
-        "summary": "Oglasio se NIS nakon žalbi građana da se ledi dizel: Pojačano gorivo stiže najkasnije za 7 dana",
-        "published": "2026-12-03T11:46:58",
+        "title": "Biznis liga kviz pred velikim finalom: Sledi rasplet za ovu sezonu, za završnicu se menjaju pravila",
+        "link": "https://biznis.telegraf.rs/info-biz/4444722-biznis-liga-kviz-pred-velikim-finalom-sledi-rasplet-za-ovu-sezonu-za-zavrsnicu-se-menjaju-pravila",
+        "summary": "Deveto, ujedno i pretposlednje kolo Biznis liga kviza, održano je sinoć, 2. decembra, a predstavnici kompanija još jednom su odmerili znanje pred veliko finale.",
+        "published": "2026-12-03T13:22:58",
         "source": "Telegraf.rs",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Hemofarm prva „Bike Friendly“ kompanija u Srbiji",
+        "link": "https://novaekonomija.rs/big-specijali/csr-club/hemofarm-prva-bike-friendly-kompanija-u-srbiji",
+        "summary": "Hemofarm je prva i za sada jedina kompanija u Srbiji u potpunosti prilagođena biciklistima uz međunarodno priznati „Bike Friendly“ sertifikat, i to istovremeno za sve tri svoje lokacije u Beogradu, Vršcu i Šapcu. Ovim priznanjem kompanija potvrđuje posvećenost održivoj mobilnosti, zdravlju zaposleni",
+        "published": "2026-12-03T14:07:46",
+        "source": "Nova Ekonomija",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "20 godina Generalija u Srbiji: 40 puta više klijenata i 11 puta veća premija",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/20-godina-generalija-u-srbiji-40-puta-vise-klijenata-i-11-puta-veca-premija",
+        "summary": "Za 20 godina poslovanja u Srbiji, Generali Osiguranje uvećalo je broj klijenata čak 40 puta, dok je premija danas 11 puta veća nego na početku poslovanja. Iza ovih rezultata stoji dvodecenijska priča o rastu i poverenju, ali i trag koji je kompanija ostavila kroz inovacije, ljude, podršku zajednici",
+        "published": "2026-12-03T13:37:07",
+        "source": "Nova Ekonomija",
         "sentiment": "neutral"
       },
       {
@@ -748,26 +764,15 @@
         "published": "2026-12-03T12:12:27",
         "source": "Nova Ekonomija",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Koja riba se najviše kupuje za post i slave? Podaci iz prodavnica otkrivaju zanimljive izbore domaćina",
-        "link": "https://novaekonomija.rs/lepsi-zivot/koja-riba-se-najvise-kupuje-za-post-i-slave-podaci-iz-prodavnica-otkrivaju-zanimljive-izbore-domacina",
-        "summary": "Sezona slava uveliko traje, a sa prvim danima Božićnog posta uveliko se planira i praznična trpeza. Svima koji poste ili pripremaju posno slavlje, riba je glavni oslonac jelovnika. Dok šaran po tradiciji ostaje prvi izbor na slavskoj trpezi, podaci kompanije Lidl Srbija, koja već pet godina zaredom",
-        "published": "2026-12-03T09:11:44",
-        "source": "Nova Ekonomija",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Wiener Städtische raste gotovo trećinu brže od tržišta i dodatno jača svoju poziciju",
-        "link": "https://novaekonomija.rs/vesti-iz-zemlje/wiener-stadtische-raste-gotovo-trecinu-brze-od-trzista-i-dodatno-jaca-svoju-poziciju",
-        "summary": "Wiener Städtische osiguranje nastavilo je da ostvaruje rezultate iznad tržišnog proseka. U prvih devet meseci 2026. godine bruto fakturisana premija dostigla je 16,22 milijarde dinara, što predstavlja rast od 9,7% u odnosu na isti period prethodne godine, naspram rasta tržišta osiguranja Srbije od 7",
-        "published": "2026-12-03T09:04:20",
-        "source": "Nova Ekonomija",
-        "sentiment": "neutral"
       }
     ]
   },
   "key_events": [
+    {
+      "title": "Bitcoin sinks to two-year low as AI warnings rattle crypto market",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-to-56k-as-rate-hike-fears-quash-crypto-appetite-5063388",
+      "summary": ""
+    },
     {
       "title": "SimpleSwap Launches Investor Diary: a Free Portfolio Diary for Self-Custody Wallets",
       "link": "https://www.investing.com/news/cryptocurrency-news/simpleswap-launches-investor-diary-a-free-portfolio-diary-for-selfcustody-wallets-5064253",
@@ -776,11 +781,6 @@
     {
       "title": "Bitrue Research December Outlook Finds XRP Funds Held Firm in Sell-Off",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitrue-research-december-outlook-finds-xrp-funds-held-firm-in-selloff-5064254",
-      "summary": ""
-    },
-    {
-      "title": "Bitcoin sinks 14% to two-year low as AI warnings rattle crypto market",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-to-56k-as-rate-hike-fears-quash-crypto-appetite-5063388",
       "summary": ""
     },
     {
@@ -820,7 +820,7 @@
     }
   ],
   "market_clock": {
-    "NYSE/NASDAQ": false,
+    "NYSE/NASDAQ": true,
     "LSE": true,
     "Frankfurt": true,
     "Tokyo": false,
