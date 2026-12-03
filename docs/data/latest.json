@@ -1,221 +1,221 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T10:51:28.814462+01:00",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T14:04:38.922655+01:00",
   "market": {
     "indices": {
       "S&P 500": {
         "symbol": "^GSPC",
-        "price": 7404.2002,
-        "change_pct": 0.81,
-        "prev_close": 7344.73
+        "price": 7401.2598,
+        "change_pct": -0.04,
+        "prev_close": 7404.2002
       },
       "NASDAQ": {
         "symbol": "^IXIC",
-        "price": 24800.0508,
-        "change_pct": 1.31,
-        "prev_close": 24479.2109
+        "price": 24689.0098,
+        "change_pct": -0.45,
+        "prev_close": 24800.0508
       },
       "Dow Jones": {
         "symbol": "^DJI",
-        "price": 50935.3281,
-        "change_pct": 0.22,
-        "prev_close": 50823.7305
+        "price": 51257.3203,
+        "change_pct": 0.63,
+        "prev_close": 50935.3281
       },
       "DAX": {
         "symbol": "^GDAXI",
-        "price": 25595.9707,
-        "change_pct": 0.15,
-        "prev_close": 25558.8008
+        "price": 25750.4707,
+        "change_pct": -0.2,
+        "prev_close": 25801.2402
       },
       "Euro Stoxx 50": {
         "symbol": "^STOXX50E",
-        "price": 6169.96,
-        "change_pct": 0.53,
-        "prev_close": 6137.3599
+        "price": 6188.77,
+        "change_pct": -0.35,
+        "prev_close": 6210.5898
       },
       "FTSE 100": {
         "symbol": "^FTSE",
-        "price": 10807.2197,
-        "change_pct": 0.2,
-        "prev_close": 10785.4004
+        "price": 10936.3604,
+        "change_pct": 0.11,
+        "prev_close": 10924.0996
       },
       "CAC 40": {
         "symbol": "^FCHI",
-        "price": 8280.6797,
-        "change_pct": 0.77,
-        "prev_close": 8217.6904
+        "price": 8367.8604,
+        "change_pct": 0.1,
+        "prev_close": 8359.0898
       },
       "Nikkei 225": {
         "symbol": "^N225",
-        "price": 60632.7305,
-        "change_pct": 0.46,
-        "prev_close": 60355.8516
+        "price": 61609.8984,
+        "change_pct": 1.61,
+        "prev_close": 60632.7305
       }
     },
     "sectors": {
       "Financials": {
         "symbol": "XLF",
-        "price": 56.84,
-        "change_pct": -0.05,
-        "prev_close": 56.87
+        "price": 57.21,
+        "change_pct": 0.65,
+        "prev_close": 56.84
       },
       "Energy": {
         "symbol": "XLE",
-        "price": 63.09,
-        "change_pct": 1.4,
-        "prev_close": 62.22
+        "price": 63.64,
+        "change_pct": 0.87,
+        "prev_close": 63.09
       },
       "Technology": {
         "symbol": "XLK",
-        "price": 165.54,
-        "change_pct": 2.28,
-        "prev_close": 161.85
+        "price": 164.07,
+        "change_pct": -0.89,
+        "prev_close": 165.54
       },
       "Healthcare": {
         "symbol": "XLV",
-        "price": 180.79,
-        "change_pct": -1.37,
-        "prev_close": 183.3
+        "price": 183.84,
+        "change_pct": 1.69,
+        "prev_close": 180.79
       },
       "Industrials": {
         "symbol": "XLI",
-        "price": 170.02,
-        "change_pct": 1.84,
-        "prev_close": 166.95
+        "price": 170.88,
+        "change_pct": 0.51,
+        "prev_close": 170.02
       },
       "Consumer Disc": {
         "symbol": "XLY",
-        "price": 121.41,
-        "change_pct": 0.93,
-        "prev_close": 120.29
+        "price": 121.36,
+        "change_pct": -0.04,
+        "prev_close": 121.41
       },
       "Materials": {
         "symbol": "XLB",
-        "price": 51.7,
+        "price": 51.56,
         "change_pct": -0.27,
-        "prev_close": 51.84
+        "prev_close": 51.7
       },
       "Utilities": {
         "symbol": "XLU",
-        "price": 43.89,
-        "change_pct": 0.76,
-        "prev_close": 43.56
+        "price": 44.5,
+        "change_pct": 1.39,
+        "prev_close": 43.89
       },
       "Real Estate": {
         "symbol": "XLRE",
-        "price": 43.56,
-        "change_pct": -0.3,
-        "prev_close": 43.69
+        "price": 43.79,
+        "change_pct": 0.53,
+        "prev_close": 43.56
       },
       "Comm Services": {
         "symbol": "XLC",
-        "price": 110.89,
-        "change_pct": 1.49,
-        "prev_close": 109.26
+        "price": 110.57,
+        "change_pct": -0.29,
+        "prev_close": 110.89
       },
       "Consumer Stap": {
         "symbol": "XLP",
-        "price": 90.52,
-        "change_pct": -0.76,
-        "prev_close": 91.21
+        "price": 91.67,
+        "change_pct": 1.27,
+        "prev_close": 90.52
       }
     },
     "fx_commodities": {
       "EUR/USD": {
         "symbol": "EURUSD=X",
-        "price": 1.087,
-        "change_pct": -0.12,
-        "prev_close": 1.0883
+        "price": 1.0835,
+        "change_pct": -0.21,
+        "prev_close": 1.0858
       },
       "GBP/USD": {
         "symbol": "GBPUSD=X",
-        "price": 1.302,
-        "change_pct": -0.16,
-        "prev_close": 1.3041
+        "price": 1.2991,
+        "change_pct": -0.18,
+        "prev_close": 1.3015
       },
       "USD/CHF": {
         "symbol": "USDCHF=X",
-        "price": 0.8487,
-        "change_pct": 0.86,
-        "prev_close": 0.8414
+        "price": 0.8478,
+        "change_pct": 0.08,
+        "prev_close": 0.847
       },
       "USD/JPY": {
         "symbol": "USDJPY=X",
-        "price": 161.181,
-        "change_pct": 0.98,
-        "prev_close": 159.611
+        "price": 160.262,
+        "change_pct": -0.28,
+        "prev_close": 160.71
       },
       "Gold": {
         "symbol": "GC=F",
-        "price": 3649.8,
-        "change_pct": 0.61,
-        "prev_close": 3627.7
+        "price": 3780.0,
+        "change_pct": 2.73,
+        "prev_close": 3679.5
       },
       "Silver": {
         "symbol": "SI=F",
-        "price": 43.865,
-        "change_pct": 2.49,
-        "prev_close": 42.798
+        "price": 46.455,
+        "change_pct": 5.01,
+        "prev_close": 44.237
       },
       "Brent Crude": {
         "symbol": "BZ=F",
-        "price": 95.97,
-        "change_pct": 1.24,
-        "prev_close": 94.79
+        "price": 91.04,
+        "change_pct": -4.5,
+        "prev_close": 95.33
       },
       "WTI Crude": {
         "symbol": "CL=F",
-        "price": 87.32,
-        "change_pct": 1.05,
-        "prev_close": 86.41
+        "price": 85.37,
+        "change_pct": -1.86,
+        "prev_close": 86.99
       },
       "Natural Gas": {
         "symbol": "NG=F",
-        "price": 3.544,
-        "change_pct": 1.69,
-        "prev_close": 3.485
+        "price": 3.509,
+        "change_pct": -1.21,
+        "prev_close": 3.552
       },
       "Copper": {
         "symbol": "HG=F",
-        "price": 5.641,
-        "change_pct": 2.49,
-        "prev_close": 5.504
+        "price": 5.6355,
+        "change_pct": 0.83,
+        "prev_close": 5.589
       },
       "Wheat": {
         "symbol": "ZW=F",
-        "price": 604.5,
-        "change_pct": 7.09,
+        "price": 587.75,
+        "change_pct": 4.12,
         "prev_close": 564.5
       }
     },
     "rates": {
       "VIX": {
         "symbol": "^VIX",
-        "price": 19.73,
-        "change_pct": 2.44,
-        "prev_close": 19.26
+        "price": 21.55,
+        "change_pct": 17.25,
+        "prev_close": 18.38
       },
       "US 10Y Yield": {
         "symbol": "^TNX",
-        "price": 5.054,
-        "change_pct": 2.66,
-        "prev_close": 4.923
+        "price": 5.076,
+        "change_pct": 0.44,
+        "prev_close": 5.054
       },
       "US 2Y Yield": {
         "symbol": "^IRX",
-        "price": 4.207,
-        "change_pct": 1.45,
-        "prev_close": 4.147
+        "price": 4.215,
+        "change_pct": 0.19,
+        "prev_close": 4.207
       },
       "US 30Y Yield": {
         "symbol": "^TYX",
-        "price": 5.415,
-        "change_pct": 2.15,
-        "prev_close": 5.301
+        "price": 5.425,
+        "change_pct": 0.18,
+        "prev_close": 5.415
       },
       "2s10s Spread": {
         "symbol": "SPREAD",
-        "price": 0.847,
+        "price": 0.861,
         "change_pct": null,
         "note": "positive = normal curve, negative = inverted (recession signal)"
       }
@@ -223,304 +223,328 @@
     "large_cap": {
       "Apple": {
         "symbol": "AAPL",
-        "price": 351.19,
-        "change_pct": -0.79,
-        "prev_close": 354.0
+        "price": 350.95,
+        "change_pct": -0.07,
+        "prev_close": 351.19
       },
       "Microsoft": {
         "symbol": "MSFT",
-        "price": 475.46,
-        "change_pct": -2.41,
-        "prev_close": 487.2
+        "price": 476.54,
+        "change_pct": 0.23,
+        "prev_close": 475.46
       },
       "Alphabet": {
         "symbol": "GOOGL",
-        "price": 299.98,
-        "change_pct": 1.63,
-        "prev_close": 295.16
+        "price": 291.63,
+        "change_pct": -2.78,
+        "prev_close": 299.98
       },
       "Amazon": {
         "symbol": "AMZN",
-        "price": 262.48,
-        "change_pct": 1.45,
-        "prev_close": 258.74
+        "price": 262.47,
+        "change_pct": -0.0,
+        "prev_close": 262.48
       },
       "NVIDIA": {
         "symbol": "NVDA",
-        "price": 156.67,
-        "change_pct": 2.7,
-        "prev_close": 152.55
+        "price": 151.72,
+        "change_pct": -3.0,
+        "prev_close": 156.42
       },
       "Meta": {
         "symbol": "META",
-        "price": 647.97,
-        "change_pct": 2.29,
-        "prev_close": 633.47
+        "price": 646.3,
+        "change_pct": -0.26,
+        "prev_close": 647.97
       },
       "Tesla": {
         "symbol": "TSLA",
-        "price": 424.46,
-        "change_pct": 2.59,
-        "prev_close": 413.73
+        "price": 424.59,
+        "change_pct": 0.03,
+        "prev_close": 424.46
       },
       "JPMorgan": {
         "symbol": "JPM",
-        "price": 324.11,
-        "change_pct": 0.56,
-        "prev_close": 322.31
+        "price": 325.1,
+        "change_pct": 0.31,
+        "prev_close": 324.11
       },
       "Goldman Sachs": {
         "symbol": "GS",
-        "price": 849.02,
-        "change_pct": 2.23,
-        "prev_close": 830.53
+        "price": 846.95,
+        "change_pct": 0.35,
+        "prev_close": 844.02
       },
       "ExxonMobil": {
         "symbol": "XOM",
-        "price": 162.11,
-        "change_pct": 0.38,
-        "prev_close": 161.5
+        "price": 163.06,
+        "change_pct": 0.59,
+        "prev_close": 162.11
       },
       "Berkshire B": {
         "symbol": "BRK-B",
-        "price": 573.72,
-        "change_pct": -0.07,
-        "prev_close": 574.12
+        "price": 575.96,
+        "change_pct": 0.39,
+        "prev_close": 573.72
       },
       "Visa": {
         "symbol": "V",
-        "price": 424.97,
-        "change_pct": -0.88,
-        "prev_close": 428.75
+        "price": 433.11,
+        "change_pct": 1.92,
+        "prev_close": 424.97
       },
       "Johnson&Johnson": {
         "symbol": "JNJ",
-        "price": 265.81,
-        "change_pct": -1.9,
-        "prev_close": 270.96
+        "price": 267.53,
+        "change_pct": 0.65,
+        "prev_close": 265.81
       },
       "UnitedHealth": {
         "symbol": "UNH",
-        "price": 350.6,
-        "change_pct": -1.28,
-        "prev_close": 355.13
+        "price": 359.25,
+        "change_pct": 2.47,
+        "prev_close": 350.6
       },
       "Procter&Gamble": {
         "symbol": "PG",
-        "price": 172.02,
-        "change_pct": -0.54,
-        "prev_close": 172.96
+        "price": 174.32,
+        "change_pct": 1.34,
+        "prev_close": 172.02
       }
     }
   },
   "nbs_rates": {
     "EUR/RSD": {
       "symbol": "EURRSD",
-      "price": 117.65,
-      "change_pct": 0.0031,
+      "price": 117.6467,
+      "change_pct": -0.0028,
       "source": "NBS official",
-      "rate_date": "2026-12-02",
-      "prev_close": 117.6464
+      "rate_date": "2026-12-03",
+      "prev_close": 117.65
     },
     "CHF/RSD": {
       "symbol": "CHFRSD",
-      "price": 127.9082,
-      "change_pct": -0.4536,
+      "price": 127.641,
+      "change_pct": -0.2089,
       "source": "NBS official",
-      "rate_date": "2026-12-02",
-      "prev_close": 128.491
+      "rate_date": "2026-12-03",
+      "prev_close": 127.9082
     },
     "GBP/RSD": {
       "symbol": "GBPRSD",
-      "price": 140.9657,
-      "change_pct": 0.0031,
+      "price": 140.9111,
+      "change_pct": -0.0387,
       "source": "NBS official",
-      "rate_date": "2026-12-02",
-      "prev_close": 140.9614
+      "rate_date": "2026-12-03",
+      "prev_close": 140.9657
     },
     "USD/RSD": {
       "symbol": "USDRSD",
-      "price": 108.3134,
-      "change_pct": 0.5371,
+      "price": 108.7308,
+      "change_pct": 0.3854,
       "source": "NBS official",
-      "rate_date": "2026-12-02",
-      "prev_close": 107.7348
+      "rate_date": "2026-12-03",
+      "prev_close": 108.3134
     }
   },
   "movers": {
     "winners": [
       {
-        "name": "AMD",
-        "symbol": "AMD",
-        "price": 463.7,
-        "change_pct": 8.4
+        "name": "TMO",
+        "symbol": "TMO",
+        "price": 702.5,
+        "change_pct": 3.77
       },
-      {
-        "name": "PLTR",
-        "symbol": "PLTR",
-        "price": 180.55,
-        "change_pct": 7.22
-      },
-      {
-        "name": "INTC",
-        "symbol": "INTC",
-        "price": 62.54,
-        "change_pct": 5.64
-      },
-      {
-        "name": "COIN",
-        "symbol": "COIN",
-        "price": 109.59,
-        "change_pct": 5.47
-      },
-      {
-        "name": "AVGO",
-        "symbol": "AVGO",
-        "price": 341.86,
-        "change_pct": 5.41
-      },
-      {
-        "name": "TXN",
-        "symbol": "TXN",
-        "price": 295.0,
-        "change_pct": 3.71
-      },
-      {
-        "name": "ABNB",
-        "symbol": "ABNB",
-        "price": 184.54,
-        "change_pct": 3.61
-      },
-      {
-        "name": "CAT",
-        "symbol": "CAT",
-        "price": 590.01,
-        "change_pct": 3.1
-      },
-      {
-        "name": "SNOW",
-        "symbol": "SNOW",
-        "price": 299.72,
-        "change_pct": 2.92
-      },
-      {
-        "name": "NVDA",
-        "symbol": "NVDA",
-        "price": 156.67,
-        "change_pct": 2.7
-      }
-    ],
-    "losers": [
       {
         "name": "ACN",
         "symbol": "ACN",
-        "price": 227.66,
-        "change_pct": -4.49
-      },
-      {
-        "name": "ISRG",
-        "symbol": "ISRG",
-        "price": 416.49,
-        "change_pct": -2.88
-      },
-      {
-        "name": "MSFT",
-        "symbol": "MSFT",
-        "price": 475.46,
-        "change_pct": -2.41
-      },
-      {
-        "name": "ABBV",
-        "symbol": "ABBV",
-        "price": 284.83,
-        "change_pct": -2.15
-      },
-      {
-        "name": "JNJ",
-        "symbol": "JNJ",
-        "price": 265.81,
-        "change_pct": -1.9
-      },
-      {
-        "name": "DHR",
-        "symbol": "DHR",
-        "price": 224.79,
-        "change_pct": -1.83
+        "price": 235.43,
+        "change_pct": 3.41
       },
       {
         "name": "PM",
         "symbol": "PM",
-        "price": 179.74,
-        "change_pct": -1.76
+        "price": 185.55,
+        "change_pct": 3.23
       },
       {
         "name": "MCD",
         "symbol": "MCD",
-        "price": 271.82,
-        "change_pct": -1.69
+        "price": 278.6,
+        "change_pct": 2.49
       },
       {
-        "name": "TMO",
-        "symbol": "TMO",
-        "price": 676.96,
-        "change_pct": -1.59
+        "name": "UNH",
+        "symbol": "UNH",
+        "price": 359.25,
+        "change_pct": 2.47
       },
       {
-        "name": "KO",
-        "symbol": "KO",
-        "price": 93.98,
-        "change_pct": -1.5
+        "name": "UPS",
+        "symbol": "UPS",
+        "price": 117.76,
+        "change_pct": 2.13
+      },
+      {
+        "name": "NEE",
+        "symbol": "NEE",
+        "price": 87.47,
+        "change_pct": 2.03
+      },
+      {
+        "name": "V",
+        "symbol": "V",
+        "price": 433.11,
+        "change_pct": 1.92
+      },
+      {
+        "name": "SO",
+        "symbol": "SO",
+        "price": 95.89,
+        "change_pct": 1.92
+      },
+      {
+        "name": "AXP",
+        "symbol": "AXP",
+        "price": 320.43,
+        "change_pct": 1.88
+      }
+    ],
+    "losers": [
+      {
+        "name": "F",
+        "symbol": "F",
+        "price": 11.47,
+        "change_pct": -6.9
+      },
+      {
+        "name": "GM",
+        "symbol": "GM",
+        "price": 81.86,
+        "change_pct": -4.39
+      },
+      {
+        "name": "TXN",
+        "symbol": "TXN",
+        "price": 284.85,
+        "change_pct": -3.44
+      },
+      {
+        "name": "INTC",
+        "symbol": "INTC",
+        "price": 60.5,
+        "change_pct": -3.26
+      },
+      {
+        "name": "NVDA",
+        "symbol": "NVDA",
+        "price": 151.72,
+        "change_pct": -3.0
+      },
+      {
+        "name": "GOOGL",
+        "symbol": "GOOGL",
+        "price": 291.63,
+        "change_pct": -2.78
+      },
+      {
+        "name": "QCOM",
+        "symbol": "QCOM",
+        "price": 166.6,
+        "change_pct": -2.38
+      },
+      {
+        "name": "COIN",
+        "symbol": "COIN",
+        "price": 108.1,
+        "change_pct": -1.36
+      },
+      {
+        "name": "AMD",
+        "symbol": "AMD",
+        "price": 457.75,
+        "change_pct": -1.28
+      },
+      {
+        "name": "PYPL",
+        "symbol": "PYPL",
+        "price": 58.99,
+        "change_pct": -1.09
       }
     ]
   },
   "news": {
     "macro_global": [
       {
-        "title": "Warren Buffett, America’s legendary investor, dies at 96",
-        "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
-        "summary": "Death of ‘Oracle of Omaha’ marks end of an era for Berkshire Hathaway",
-        "published": "2026-12-02T00:05:58",
+        "title": "Tech firms and US warn of urgent encryption threat",
+        "link": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
+        "summary": "National Security Agency says discoveries by AI companies show ‘significant’ risk to cryptographic systems",
+        "published": "2026-12-03T10:16:12",
         "source": "UK homepage",
-        "sentiment": "neutral"
+        "sentiment": "negative"
       },
       {
-        "title": "Warren Buffett, investor and philanthropist, 1930-2026",
-        "link": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1",
-        "summary": "Singular force in the US economy and markets became a hero to followers around the world",
-        "published": "2026-12-02T00:13:22",
+        "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
+        "link": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
+        "summary": "Circle and other US digital asset firms down in pre-market trading",
+        "published": "2026-12-03T10:39:51",
         "source": "UK homepage",
-        "sentiment": "neutral"
+        "sentiment": "negative"
       },
       {
-        "title": "How Buffett called Japan’s rally and BYD’s rise",
-        "link": "https://www.ft.com/content/b3cf3554-02f6-4ce2-9e3b-2705d1a4ff60?syn-25a6b1a6=1",
-        "summary": "Early investments in Japanese trading houses and Chinese carmaker paid off handily",
-        "published": "2026-12-02T03:18:55",
+        "title": "The unlikely policemen of Wall Street’s new money machine",
+        "link": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
+        "summary": "Private capital has come for insurers. Insurance regulators are trying to keep up",
+        "published": "2026-12-03T05:00:05",
         "source": "UK homepage",
         "sentiment": "positive"
       },
       {
-        "title": "The six deals that shaped Buffett’s career",
-        "link": "https://www.ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1",
-        "summary": "How the billionaire’s savvy dealmaking built Berkshire Hathaway into an empire",
-        "published": "2026-12-02T07:33:28",
+        "title": "The AI dilemma: should I speed or should I slow?",
+        "link": "https://www.ft.com/content/5446ea55-b028-4ce4-b1c6-67fc35aa2b1c?syn-25a6b1a6=1",
+        "summary": "Investors and tech companies themselves seem confused about the answer",
+        "published": "2026-12-03T12:10:27",
         "source": "UK homepage",
         "sentiment": "neutral"
       },
       {
-        "title": "Sometimes 8% growth is better than 10%",
-        "link": "https://www.ft.com/content/2513416e-404e-42f3-9ccf-d6c49611fb1e?syn-25a6b1a6=1",
-        "summary": "Vietnam is developing fast, but the quality of growth matters, not just the quantity",
-        "published": "2026-12-02T01:00:09",
+        "title": "Buffett family foundations face $8bn annual giveaway",
+        "link": "https://www.ft.com/content/321a1120-a3ec-43b1-8ab6-805f7711237b?syn-25a6b1a6=1",
+        "summary": "Legendary investor left four charities shares in Berkshire Hathaway worth $163bn",
+        "published": "2026-12-03T05:00:14",
         "source": "UK homepage",
-        "sentiment": "positive"
+        "sentiment": "neutral"
       },
       {
-        "title": "Death of a law firm",
-        "link": "https://www.ft.com/content/e907ea7c-d744-428c-a99e-29020f55d819?syn-25a6b1a6=1",
-        "summary": "How a Wall Street legal empire imploded",
-        "published": "2026-12-02T05:00:03",
+        "title": "Nvidia’s Jensen Huang to be grilled by US lawmakers",
+        "link": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
+        "summary": "CEO faces questions over alleged affair with suspected Chinese spy in televised Senate testimony",
+        "published": "2026-12-03T12:37:19",
         "source": "UK homepage",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+        "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+        "summary": "",
+        "published": "2026-12-02T17:30:00",
+        "source": "ECB - European Central Bank",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Philip R. Lane: Interview with Die Zeit",
+        "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+        "summary": "",
+        "published": "2026-12-02T16:00:00",
+        "source": "ECB - European Central Bank",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+        "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+        "summary": "",
+        "published": "2026-12-02T15:00:00",
+        "source": "ECB - European Central Bank",
         "sentiment": "neutral"
       },
       {
@@ -544,30 +568,6 @@
         "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
         "summary": "",
         "published": "2026-12-01T08:00:00",
-        "source": "ECB - European Central Bank",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-        "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-        "summary": "",
-        "published": "2026-11-30T14:30:00",
-        "source": "ECB - European Central Bank",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Piero Cipollone: Interview with The Asian Banker",
-        "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-        "summary": "",
-        "published": "2026-11-30T10:00:00",
-        "source": "ECB - European Central Bank",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Boris Vujčić: Interview with Kurier",
-        "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-        "summary": "",
-        "published": "2026-11-28T08:00:00",
         "source": "ECB - European Central Bank",
         "sentiment": "neutral"
       },
@@ -622,146 +622,146 @@
     ],
     "serbia": [
       {
-        "title": "Srdić o urušavanju poda Skupštine Vojvodine: Na probleme upozoravali još 2022, izgradnja garaže ugrozila i okolne objekte",
-        "link": "https://n1info.rs/vesti/srdic-urusavanje-skupstina-vojvodine-projekat-garaze-doneo-vise-stete/",
-        "summary": "Odbornica u Skupštini grada Novog Sada i aktivistkinja pokreta Bravo Marija Srdić upozorila je da su još 2022. godine ukazivali na neophodnost detaljn",
-        "published": "2026-12-02T09:50:37",
+        "title": "Tužilaštvo traži 14 godina zatvora za bivšu gradonačelnicu Niša zbog zloupotrebe položaja",
+        "link": "https://n1info.rs/vesti/tuzilastvo-trazi-14-godina-zatvora-za-bivsu-gradonacelnicu-nisa-zbog-zloupotrebe-polozaja/",
+        "summary": "U Višem sudu u Nišu danas je nastavljeno suđenje nekadašnjoj gradonačelnici Dragani Sotirovski, a Više javno tužilaštvo zatražilo je da bude osuđena n",
+        "published": "2026-12-03T13:02:34",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Southwestern Serbian town of Sjenica records Europe's lowest temperature",
-        "link": "https://n1info.rs/english/news/southwestern-serbian-town-of-sjenica-records-europes-lowest-temperature/",
-        "summary": "The southwestern Serbian town of Sjenica recorded a temperature of -22 degrees Celsius at 7 am on Wednesday, the lowest in Europe, according to the Re",
-        "published": "2026-12-02T09:48:12",
+        "title": "Osam destinacija koje bi trebalo izbegavati u 2027. godini – među njima i jedna iz regiona",
+        "link": "https://n1info.rs/magazin/lifestyle/osam-destinacija-koje-bi-trebalo-izbegavati-u-2027-godini-medju-njima-i-jedna-iz-regiona/",
+        "summary": "Iz Fodor’sa svake godine ističu da napravljena lista nije poziv na bojkot, već podsticaj putnicima da dobro razmisle o tome kako, kada i zašto posećuj",
+        "published": "2026-12-03T13:01:59",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Komisija za zaštitu konkurencije: Prava Viz era u vezi sa poslovanjem u Srbiji ostaju nepromenjena",
-        "link": "https://n1info.rs/vesti/komisija-za-zastitu-konkurencije-prava-viz-era-u-vezi-sa-poslovanjem-u-srbiji-ostaju-nepromenjena/",
-        "summary": "Komisija za zaštitu konkurencije saopštila je danas da prava kompanije Viz er u vezi sa poslovanjem u Srbiji ostaju nepromenjna, nakon što je odložena",
-        "published": "2026-12-02T09:46:36",
+        "title": "Kandidati za predsednika Srbije imaju rok do nedelje u ponoć da predaju 10.000 potpisa podrške",
+        "link": "https://n1info.rs/vesti/predsednicki-izbori-rok-do-nedelje-u-ponoc-10000-potpisa/",
+        "summary": "Kandidati za predsednika Republike moraju do nedelje, 6. decembra u ponoć, da predaju Republičkoj izbornoj komisiji (RIK) najmanje 10.000 validnih pot",
+        "published": "2026-12-03T13:01:11",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Linglong planira izgradnju skladišta čađi u Zrenjaninu",
-        "link": "https://n1info.rs/biznis/linglong-planira-izgradnju-skladista-cadji-u-zrenjaninu/",
-        "summary": "Kompanija Linglong International Europe Zrenjanin podnela je zahtev za odlučivanje o potrebi procene uticaja na životnu sredinu projekta izgradnje obj",
-        "published": "2026-12-02T09:44:16",
+        "title": "N1 Studio live (2.12.2026)",
+        "link": "https://n1info.rs/video/n1-studio-live/n1-studio-live-2122026/",
+        "summary": "Pogledajte emisiju N1 Studio live.",
+        "published": "2026-12-03T13:00:00",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Odbor Skupštine Srbije za zaštitu životne sredine za predsednika izabrao Imra Krizmanića",
-        "link": "https://n1info.rs/vesti/odbor-skupstine-srbije-za-zastitu-zivotne-sredine-za-predsednika-izabrao-imra-krizmanica/",
-        "summary": "Odbor Skupštine Srbije za zaštitu životne sredine je na današnjoj prvoj sednici za predsednika Odbora izabrao Imra Krizmanića, a za potpredsednicu Gor",
-        "published": "2026-12-02T09:41:04",
+        "title": "VJT Niš: Prijava protiv više osoba iz Knjaževca zbog uzimanja i davanja novca za glasanje",
+        "link": "https://n1info.rs/vesti/vjt-nis-prijava-protiv-vise-osoba-iz-knjazevca-zbog-uzimanja-i-davanja-novca-za-glasanje/",
+        "summary": "Više javno tužilaštvu (VJT) u Nišu saopštilo je da je zatražilo od policije da proveri navode krivične prijave protiv više osoba iz Knjaževca zbog sum",
+        "published": "2026-12-03T12:52:35",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Krivična prijava zbog resursa PD \"Milan Blagojević Lučani\" korišćenih za odlazak na mitinge SNS",
-        "link": "https://n1info.rs/vesti/krivicna-prijava-zbog-resursa-pd-milan-blagojevic-lucani-koriscenih-za-odlazak-na-mitinge-sns/",
-        "summary": "Višem javnom tužilaštvu u Kraljevu (VJT) , Posebnom odeljenju za suzbijanje korupcije 30. novembra 2026. podneta je od strane D. Š. advokata iz Beogra",
-        "published": "2026-12-02T09:28:40",
+        "title": "Polekol: Srbija godišnje izgubi vode koliko stane u Zlatarsko jezero",
+        "link": "https://n1info.rs/zeleni-kutak/polekol-srbija-godisnje-izgubi-vode-koliko-stane-u-zlatarsko-jezero/",
+        "summary": "Organizacija za političku ekologiju Polekol saopštila je danas, povodom Svetskog dana borbe protiv gubitaka vode, da se na putu do kućne slavine u Srb",
+        "published": "2026-12-03T12:51:55",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Oglasio se Čupić nakon sastanka sa kineskim ambasadorom: Evo šta je dogovoreno za Srbiju i Kinu",
-        "link": "https://biznis.telegraf.rs/info-biz/4443822-oglasio-se-cupic-nakon-sastanka-sa-kineskim-ambasadorom-evo-sta-je-dogovoreno-za-srbiju-i-kinu",
-        "summary": "Predsednik Narodne skupštine Aleksandar Čupić izrazio je spremnost za dalje produbljivanje međuparlamentarnih odnosa i razvoj sveobuhvatnog strateškog.",
-        "published": "2026-12-02T09:49:47",
+        "title": "Poštanska štedionica: U funkciji gotovo 98 odsto bankomata, u mreži 2,38 milijardi dinara gotovine",
+        "link": "https://biznis.telegraf.rs/info-biz/4444694-postanska-stedionica-u-funkciji-gotovo-98-odsto-bankomata-u-mrezi-238-milijardi-dinara-gotovine",
+        "summary": "Banka Poštanska štedionica objavila je da nastavlja sa intenzivnim snabdevanjem mreže bankomata gotovinom, sa posebnim akcentom na decembarske isplate penzija,.",
+        "published": "2026-12-03T12:45:29",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "Oglasio se EPS o zahtevu za povećanje cene struje: \"Korekcija je neophodna\"",
-        "link": "https://biznis.telegraf.rs/info-biz/4443802-oglasilo-se-ministarstvo-o-zahtevu-za-povecanje-cene-struje-korekcija-je-neophodna",
-        "summary": "Kako bi obezbedila kontinuiranu stabilnost snabdevanja električnom energijom građana i privrede, \"Elektroprivreda Srbije\" je uputila Agenciji za energetiku.",
-        "published": "2026-12-02T09:42:22",
+        "title": "\"Ne diži frku, možeš da ostaneš do 21 sat\": Srpkinja se požalila na duple smene, sada strahuje od posledica",
+        "link": "https://biznis.telegraf.rs/karijera/4444678-ne-dizi-frku-mozes-da-ostanes-do-21-sat-srpkinja-se-pozalila-na-duple-smene-sada-strahuje-od-posledica",
+        "summary": "Jedna Srpkinja potražila je savet na društvenim mrežama, u grupi koja se bavi pravnim pitanjima, a nakon što je zbog obima posla poslodavac tražio da radi.",
+        "published": "2026-12-03T12:32:46",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "Danas počinje isplata novembarskih penzija: Poznato kome prvo stiže novac",
-        "link": "https://biznis.telegraf.rs/info-biz/4443786-danas-pocinje-isplata-novembarskih-penzija-poznato-kome-prvo-stize-novac",
-        "summary": "U Srbiјi danas počinje isplata novembarskih penziјa, koјe će prvo dobiti korisnici iz kategoriјe samostalnih delatnosti.",
-        "published": "2026-12-02T09:23:29",
+        "title": "Oglasila se opština Obrenovac: Ukinuta vanredna situacija uvedena zbog afričke kuge svinja",
+        "link": "https://biznis.telegraf.rs/agro-biz/4444647-oglasila-se-opstina-obrenovac-ukinuta-vanredna-situacija-uvedena-zbog-africke-kuge-svinja",
+        "summary": "Predsednik Gradske opštine Obrenovac Miloš Peković doneo je odluku o ukidanju vanredne situacije na celoj teritoriji opštine, na osnovu predloga Štaba za.",
+        "published": "2026-12-03T12:23:14",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "Ministarstvo rudarstva i energetike naložilo pojačan nadzor energetskih objekata tokom zime",
-        "link": "https://biznis.telegraf.rs/info-biz/4443769-ministarstvo-rudarstva-i-energetike-nalozilo-pojacan-nadzor-energetskih-objekata-tokom-zime",
-        "summary": "Ministarstvo rudarstva i energetike naložilo je svim energetskim kompanijama i preduzećima iz sektora nafte, gasa, električne i toplotne energije da u zimskim.",
-        "published": "2026-12-02T09:18:46",
+        "title": "Građani prijavljuju probleme, Nikola testirao dizel sa različitih pumpi: Evo šta je zatekao, oglasio se i NIS",
+        "link": "https://biznis.telegraf.rs/info-biz/4444651-gradjani-prijavljuju-probleme-nikola-testirao-dizel-sa-razlicitih-pumpi-evo-sta-je-zatekao-oglasio-se-i-nis",
+        "summary": "Žalbe vozača da im se automobili gase ili teško pokreću zbog navodnog smrzavanja dizela na niskim temperaturama poslednjih dana izazvale su brojne rasprave među.",
+        "published": "2026-12-03T12:09:27",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "Otišao je i Voren Bafet: Dva genija, jedna večera i prijateljstvo koje je promenilo svet investicija",
-        "link": "https://biznis.telegraf.rs/info-biz/4443415-otisao-je-i-voren-bafet-dva-genija-jedna-vecera-i-prijateljstvo-koje-je-promenilo-svet-investicija",
-        "summary": "Voren Bafet preminuo je 1. decembra 2026. godine u 96. godini života, ostavljajući iza sebe poslovno nasleđe koje je obeležilo savremenu istoriju svetskih.",
-        "published": "2026-12-02T09:02:47",
+        "title": "Odgovorno poslovanje više nije stvar izbora: Konkurentnost srpske privrede i ključne poruke sa CSR&ESG Foruma",
+        "link": "https://biznis.telegraf.rs/biz-odrzivost/cirkularna-ekonomija/4444646-odgovorno-poslovanje-vise-nije-stvar-izbora-konkurentnost-srpske-privrede-i-kljucne-poruke-sa-csresg-foruma",
+        "summary": "Održivo poslovanje više nije samo pitanje poslovne etike, zaštite životne sredine ili ispunjavanja regulatornih zahteva.",
+        "published": "2026-12-03T12:17:21",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "Šta znači poskupljenje koje traži EPS: Veći računi za građane i firme, ko je AERS i kada stiže naplata?!",
-        "link": "https://biznis.telegraf.rs/info-biz/4443764-sta-znaci-poskupljenje-koje-trazi-eps-veci-racuni-za-gradjane-i-firme-ko-je-aers-i-kada-stize-naplata",
-        "summary": "Za građane to znači da bi, ukoliko zahtev bude odobren, računi za struju mogli da budu veći",
-        "published": "2026-12-02T08:46:53",
+        "title": "Oglasio se NIS nakon žalbi građana da se ledi dizel: Pojačano gorivo stiže najkasnije za 7 dana",
+        "link": "https://biznis.telegraf.rs/info-biz/4444640-oglasio-se-nis-nakon-zalbi-gradjana-da-se-ledi-dizel-pojacano-gorivo-stize-najkasnije-za-7-dana",
+        "summary": "Oglasio se NIS nakon žalbi građana da se ledi dizel: Pojačano gorivo stiže najkasnije za 7 dana",
+        "published": "2026-12-03T11:46:58",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "Linglong planira izgradnju skladišta čađi – sve u skladu s važećim propisima",
-        "link": "https://novaekonomija.rs/vesti-iz-zemlje/linglong-planira-izgradnju-skladista-cadji-sve-u-skladu-s-vazecim-propisima",
-        "summary": "Kompanija Linglong International Europe Zrenjanin podnela je zahtev za odlučivanje o potrebi procene uticaja na životnu sredinu projekta izgradnje objekta &#8211; skladišta čađi u okviru kompleksa fabrike u Zrenjaninu. Obaveštenje je objavio Pokrajinski sekretarijat za urbanizam i zaštitu životne sr",
-        "published": "2026-12-02T09:35:59",
+        "title": "Poštanska štedionica četvrti put u otkupu državnih obveznica",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/postanska-stedionica-cetvrti-put-u-otkupu-drzavnih-obveznica",
+        "summary": "Banka Poštanska štedionica po četvrti put je učestvovala u aukciji prevremenog otkupa državnih obveznica Republike Srbije. Na poslednjoj aukciji u celosti je realizovan planirani obim otkupa od 15 milijardi dinara, čime je ukupna vrednost otkupljenih obveznica na četiri dosadašnje aukcije dostigla 4",
+        "published": "2026-12-03T13:03:22",
         "source": "Nova Ekonomija",
         "sentiment": "neutral"
       },
       {
-        "title": "EPS podneo zahtev za poskupljenje struje za 21,8 odsto",
-        "link": "https://novaekonomija.rs/vesti-iz-zemlje/eps-podneo-zahtev-za-poskupljenje-struje-za-218-odsto",
-        "summary": "EPS je Agenciji za energetiku podneo zahtev za povećanje cena električne energije za 21,8 odsto, potvrđeno je RTS-u u Agenciji. Zahtev se odnosi na povećanje cena električne energije za domaćinstva i potrošače koji imaju status malog kupca, koji su na garantovanom snabdevanju. Agencija za energetiku",
-        "published": "2026-12-02T08:39:02",
+        "title": "I Socio-ekonomski savet i novo povećanje plata u javnom sektoru na čekanju dok se ne formira nova Vlada",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/i-socijo-ekonomski-savet-i-novo-povecanje-plata-u-javnom-sektoru-na-cekanju-dok-se-ne-formira-nova-vlada",
+        "summary": "U Srbiji je sve stalo i čeka na formiranje nove Vlade, ali nije izvesno da će se to desiti u ovoj godini. Predstavnici Studentske liste su uglavnom kao razlog za produžene rokove, koji se mogu otezati sve do polovine februara naredne godine, navodili potrebu da Vlada bude dobro, a ne brzo izabrana.",
+        "published": "2026-12-03T12:30:29",
         "source": "Nova Ekonomija",
         "sentiment": "neutral"
       },
       {
-        "title": "Regionalno istraživanje tržišta rada: U Srbiji najveći broj ljudi priželjkuje platu od 1.000 do 1.300 evra",
-        "link": "https://novaekonomija.rs/vesti-iz-zemlje/regionalno-istrazivanje-trzista-rada-u-srbiji-najveci-broj-ljudi-prizeljkuje-platu-od-1-000-do-1-300-evra",
-        "summary": "Visina plate i dobri međuljudski odnosi najvažniji su kriterijumi pri izboru posla u Srbiji, ali i kod komšija u Hrvatskoj, BiH i Severnoj Makedoniji, pokazalo je najnovije regionalno istraživanje tržišta rada Alma Career, realizovano tokom Regionalnog sajma poslova u oktobru 2026. Istraživanje je s",
-        "published": "2026-12-01T15:13:18",
+        "title": "Transparentnost Srbija traži ukidanje kompanije Sava Properties 2026: Država joj prenela imovinu Sajma vrednu 13,6 milijardi dinara",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/transparentnost-srbija-trazi-ukidanje-kompanije-sava-properties-2026-drzava-joj-prenela-imovinu-sajma-vrednu-136-milijardi-dinara",
+        "summary": "Organizacija Transparentnost Srbija pokrenula je inicijativu za ukidanje državnog preduzeća Sava Properties 2026, u čije je vlasništvo preneta većina imovine Beogradskog sajma. U organizaciji smatraju da je odluka o osnivanju kompanije nezakonita, a upozoravaju i da je vrednost zemljišta unetog u ka",
+        "published": "2026-12-03T12:19:25",
         "source": "Nova Ekonomija",
         "sentiment": "neutral"
       },
       {
-        "title": "(VIDEO) Teško stanje u Studentskom domu Karaburma: Majstori rekli „sad ste vi na vlasti, pa renovirajte“",
-        "link": "https://novaekonomija.rs/vesti-iz-zemlje/video-tesko-stanje-u-studentskom-domu-karaburma-majstori-rekli-sad-ste-vi-na-vlasti-pa-renovirajte",
-        "summary": "Studenti koji žive u Studentskom domu “Karaburma” u Beogradu, kada padne jača kiša, brinu šta će se desiti sa njihovim sobama. Krov prokišnjava, fasada ima rupe kroz koje ulazi voda, a stolarija je toliko dotrajala da nijedan radijator ne može zagrejati sobe. Za ove probleme zna uprava, a samo ove g",
-        "published": "2026-12-01T14:21:20",
+        "title": "Gde je nestalo pet miliona dinara sa konkursa Ministarstva prosvete?",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/gde-je-nestalo-pet-miliona-dinara-sa-konkursa-ministarstva-prosvete",
+        "summary": "Ministarstvo prosvete raspisalo je konkurs za programe od javnog interesa u preduniverzitetskom obrazovanju vredan 50 miliona dinara, koji je na kraju poništen, ali je do danas ostalo bez objašnjenja kako je pet miliona dinara iz budžeta tog konkursa bilo raspoređeno. Od 215 pristiglih prijava, podr",
+        "published": "2026-12-03T12:12:27",
         "source": "Nova Ekonomija",
         "sentiment": "neutral"
       },
       {
-        "title": "Carlsberg Western Balkans proširuje poslovanje na Severnu Makedoniju",
-        "link": "https://novaekonomija.rs/vesti-iz-zemlje/carlsberg-western-balkans-prosiruje-poslovanje-na-severnu-makedoniju",
-        "summary": "Počev od 1. januara 2027. godine, Carlsberg Western Balkans, u okviru kog posluju četiri tržišta &#8211; Srbija, Bosna i Hercegovina, Crna Gora i Albanija, proširiće svoj klaster novim tržištem, Severne Makedonije. Carlsberg će na tržištu Severne Makedonije nastaviti stratešku saradnju sa Prilepskom",
-        "published": "2026-12-01T13:48:14",
+        "title": "Koja riba se najviše kupuje za post i slave? Podaci iz prodavnica otkrivaju zanimljive izbore domaćina",
+        "link": "https://novaekonomija.rs/lepsi-zivot/koja-riba-se-najvise-kupuje-za-post-i-slave-podaci-iz-prodavnica-otkrivaju-zanimljive-izbore-domacina",
+        "summary": "Sezona slava uveliko traje, a sa prvim danima Božićnog posta uveliko se planira i praznična trpeza. Svima koji poste ili pripremaju posno slavlje, riba je glavni oslonac jelovnika. Dok šaran po tradiciji ostaje prvi izbor na slavskoj trpezi, podaci kompanije Lidl Srbija, koja već pet godina zaredom",
+        "published": "2026-12-03T09:11:44",
         "source": "Nova Ekonomija",
         "sentiment": "neutral"
       },
       {
-        "title": "Na odluku Sekretarijata čeka 1300 novih radnih mesta: CAR:GO Taxi podneo zahtev za još 50 taksi dozvola",
-        "link": "https://novaekonomija.rs/vesti-iz-zemlje/na-odluku-sekretarijata-ceka-1300-novih-radnih-mesta-cargo-taxi-podneo-zahtev-za-jos-50-taksi-dozvola",
-        "summary": "Kompanija CAR:GO Taxi doo podnela je Sekretarijatu za javni prevoz Grada Beograda novi zahtev za izdavanje odobrenja o ispunjenosti uslova za obavljanje taksi prevoza, kojim traži mogućnost proširenja svog voznog parka za dodatnih 50 vozila. Ovim nastavlja proces širenja poslovanja kroz instituciona",
-        "published": "2026-12-01T12:02:50",
+        "title": "Wiener Städtische raste gotovo trećinu brže od tržišta i dodatno jača svoju poziciju",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/wiener-stadtische-raste-gotovo-trecinu-brze-od-trzista-i-dodatno-jaca-svoju-poziciju",
+        "summary": "Wiener Städtische osiguranje nastavilo je da ostvaruje rezultate iznad tržišnog proseka. U prvih devet meseci 2026. godine bruto fakturisana premija dostigla je 16,22 milijarde dinara, što predstavlja rast od 9,7% u odnosu na isti period prethodne godine, naspram rasta tržišta osiguranja Srbije od 7",
+        "published": "2026-12-03T09:04:20",
         "source": "Nova Ekonomija",
         "sentiment": "neutral"
       }
@@ -769,53 +769,53 @@
   },
   "key_events": [
     {
-      "title": "Bitcoin falls below $60k as Dec recovery stalls on rate hike jitters",
+      "title": "SimpleSwap Launches Investor Diary: a Free Portfolio Diary for Self-Custody Wallets",
+      "link": "https://www.investing.com/news/cryptocurrency-news/simpleswap-launches-investor-diary-a-free-portfolio-diary-for-selfcustody-wallets-5064253",
+      "summary": ""
+    },
+    {
+      "title": "Bitrue Research December Outlook Finds XRP Funds Held Firm in Sell-Off",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitrue-research-december-outlook-finds-xrp-funds-held-firm-in-selloff-5064254",
+      "summary": ""
+    },
+    {
+      "title": "Bitcoin sinks 14% to two-year low as AI warnings rattle crypto market",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-to-56k-as-rate-hike-fears-quash-crypto-appetite-5063388",
+      "summary": ""
+    },
+    {
+      "title": "Cardano Falls 11% In Bearish Trade",
+      "link": "https://www.investing.com/news/cryptocurrency-news/cardano-falls-11-in-bearish-trade-5064101",
+      "summary": ""
+    },
+    {
+      "title": "Ethereum Falls 10% In Selloff",
+      "link": "https://www.investing.com/news/cryptocurrency-news/ethereum-falls-10-in-selloff-5064090",
+      "summary": ""
+    },
+    {
+      "title": "Bitcoin Falls 10% In Bearish Trade",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-10-in-bearish-trade-5063770",
+      "summary": ""
+    },
+    {
+      "title": "EOS Falls 10% In Rout",
+      "link": "https://www.investing.com/news/cryptocurrency-news/eos-falls-10-in-rout-5063757",
+      "summary": ""
+    },
+    {
+      "title": "Beyond Bitcoin: These large-cap cryptos are at heavy discounts heading into 2027",
+      "link": "https://www.investing.com/news/cryptocurrency-news/beyond-bitcoin-these-largecap-cryptos-are-at-heavy-discounts-heading-into-2027-93CH-5063265",
+      "summary": ""
+    },
+    {
+      "title": "Bitcoin languishes below $60k as December’s positive start fades out",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-60k-as-dec-recovery-stalls-on-rate-hike-jitters-5060428",
       "summary": ""
     },
     {
-      "title": "Bitcoin stages rebound, tops $60k after falling on Anthropic cryptography fears",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-above-60k-after-falling-on-anthropic-cryptography-fears-5057485",
-      "summary": ""
-    },
-    {
-      "title": "The Sandbox Studio Launches, Enabling Creators to Turn Prototypes Into Published Monetizable Multiplayer Games",
-      "link": "https://www.investing.com/news/cryptocurrency-news/the-sandbox-studio-launches-enabling-creators-to-turn-prototypes-into-published-monetizable-multiplayer-games-5059127",
-      "summary": ""
-    },
-    {
-      "title": "Bitcoin price outlook for December: Recovery or more downside?",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-outlook-for-december-recovery-or-more-downside-93CH-5059037",
-      "summary": ""
-    },
-    {
-      "title": "Cayman Surpasses US$1.5bn in Tokenised Assets as its US$16tn Funds Industry Embraces Tokenisation",
-      "link": "https://www.investing.com/news/cryptocurrency-news/cayman-surpasses-us15bn-in-tokenised-assets-as-its-us16tn-funds-industry-embraces-tokenisation-5058835",
-      "summary": ""
-    },
-    {
-      "title": "Bitcoin stays below $60k, set for deep November losses",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-above-60k-but-set-for-deep-november-losses-5054993",
-      "summary": ""
-    },
-    {
-      "title": "Cardinal Turns Real-world Assets Into Yield Markets As Season 2 Kicks Off",
-      "link": "https://www.investing.com/news/cryptocurrency-news/cardinal-turns-realworld-assets-into-yield-markets-as-season-2-kicks-off-5056613",
-      "summary": ""
-    },
-    {
-      "title": "Strategy sells common stock and buys bitcoin in weekly update",
-      "link": "https://www.investing.com/news/cryptocurrency-news/strategy-sells-common-stock-and-buys-bitcoin-in-weekly-update-432SI-5055658",
-      "summary": ""
-    },
-    {
-      "title": "Bitcoin price hovers near $59k as investor losses fuel bottom debate",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
-      "summary": ""
-    },
-    {
-      "title": "Trump-backed World Liberty crypto token plunges 50% amid Binance scrutiny",
-      "link": "https://www.investing.com/news/cryptocurrency-news/trumpbacked-world-liberty-crypto-token-plunges-50-amid-binance-scrutiny-5054372",
+      "title": "BDAG Community Establishes Independent Blockchain Operations and Completes Major Mainnet Upgrade Following BlockDAG Split",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bdag-community-establishes-independent-blockchain-operations-and-completes-major-mainnet-upgrade-following-blockdag-split-5062405",
       "summary": ""
     }
   ],
@@ -825,13 +825,13 @@
     "Frankfurt": true,
     "Tokyo": false,
     "Hong Kong": false,
-    "Belgrade": true
+    "Belgrade": false
   },
   "sentiment_summary": {
     "macro": {
-      "positive": 5,
-      "negative": 2,
-      "neutral": 11
+      "positive": 4,
+      "negative": 4,
+      "neutral": 10
     },
     "serbia": {
       "positive": 0,
