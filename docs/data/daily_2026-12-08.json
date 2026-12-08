@@ -1,0 +1,837 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T01:15:26.462454+01:00",
+  "market": {
+    "indices": {
+      "S&P 500": {
+        "symbol": "^GSPC",
+        "price": 7222.54,
+        "change_pct": -1.02,
+        "prev_close": 7297.0698
+      },
+      "NASDAQ": {
+        "symbol": "^IXIC",
+        "price": 23826.0352,
+        "change_pct": -1.49,
+        "prev_close": 24186.7793
+      },
+      "Dow Jones": {
+        "symbol": "^DJI",
+        "price": 50420.6094,
+        "change_pct": -0.67,
+        "prev_close": 50760.7891
+      },
+      "DAX": {
+        "symbol": "^GDAXI",
+        "price": 25917.0508,
+        "change_pct": 0.4,
+        "prev_close": 25812.6797
+      },
+      "Euro Stoxx 50": {
+        "symbol": "^STOXX50E",
+        "price": 6201.54,
+        "change_pct": -0.31,
+        "prev_close": 6221.0098
+      },
+      "FTSE 100": {
+        "symbol": "^FTSE",
+        "price": 10976.2998,
+        "change_pct": 0.46,
+        "prev_close": 10926.5
+      },
+      "CAC 40": {
+        "symbol": "^FCHI",
+        "price": 8347.4004,
+        "change_pct": -0.22,
+        "prev_close": 8365.5898
+      },
+      "Nikkei 225": {
+        "symbol": "^N225",
+        "price": 59944.7305,
+        "change_pct": -2.7,
+        "prev_close": 61609.8984
+      }
+    },
+    "sectors": {
+      "Financials": {
+        "symbol": "XLF",
+        "price": 56.25,
+        "change_pct": -0.35,
+        "prev_close": 56.45
+      },
+      "Energy": {
+        "symbol": "XLE",
+        "price": 62.49,
+        "change_pct": -0.67,
+        "prev_close": 62.91
+      },
+      "Technology": {
+        "symbol": "XLK",
+        "price": 157.23,
+        "change_pct": -2.23,
+        "prev_close": 160.81
+      },
+      "Healthcare": {
+        "symbol": "XLV",
+        "price": 185.34,
+        "change_pct": -0.02,
+        "prev_close": 185.38
+      },
+      "Industrials": {
+        "symbol": "XLI",
+        "price": 166.91,
+        "change_pct": -2.19,
+        "prev_close": 170.65
+      },
+      "Consumer Disc": {
+        "symbol": "XLY",
+        "price": 117.33,
+        "change_pct": -2.18,
+        "prev_close": 119.95
+      },
+      "Materials": {
+        "symbol": "XLB",
+        "price": 51.72,
+        "change_pct": -1.65,
+        "prev_close": 52.59
+      },
+      "Utilities": {
+        "symbol": "XLU",
+        "price": 44.16,
+        "change_pct": -0.56,
+        "prev_close": 44.41
+      },
+      "Real Estate": {
+        "symbol": "XLRE",
+        "price": 44.19,
+        "change_pct": -0.38,
+        "prev_close": 44.36
+      },
+      "Comm Services": {
+        "symbol": "XLC",
+        "price": 109.91,
+        "change_pct": 1.74,
+        "prev_close": 108.03
+      },
+      "Consumer Stap": {
+        "symbol": "XLP",
+        "price": null,
+        "change_pct": null
+      }
+    },
+    "fx_commodities": {
+      "EUR/USD": {
+        "symbol": "EURUSD=X",
+        "price": 1.0878,
+        "change_pct": 0.52,
+        "prev_close": 1.0822
+      },
+      "GBP/USD": {
+        "symbol": "GBPUSD=X",
+        "price": 1.2998,
+        "change_pct": 0.1,
+        "prev_close": 1.2985
+      },
+      "USD/CHF": {
+        "symbol": "USDCHF=X",
+        "price": 0.8522,
+        "change_pct": -0.17,
+        "prev_close": 0.8536
+      },
+      "USD/JPY": {
+        "symbol": "USDJPY=X",
+        "price": 160.227,
+        "change_pct": -0.32,
+        "prev_close": 160.74
+      },
+      "Gold": {
+        "symbol": "GC=F",
+        "price": 3804.3,
+        "change_pct": 0.56,
+        "prev_close": 3783.3
+      },
+      "Silver": {
+        "symbol": "SI=F",
+        "price": 45.51,
+        "change_pct": -0.38,
+        "prev_close": 45.683
+      },
+      "Brent Crude": {
+        "symbol": "BZ=F",
+        "price": 89.4,
+        "change_pct": -2.43,
+        "prev_close": 91.63
+      },
+      "WTI Crude": {
+        "symbol": "CL=F",
+        "price": 81.15,
+        "change_pct": -2.41,
+        "prev_close": 83.15
+      },
+      "Natural Gas": {
+        "symbol": "NG=F",
+        "price": 3.503,
+        "change_pct": -2.26,
+        "prev_close": 3.584
+      },
+      "Copper": {
+        "symbol": "HG=F",
+        "price": 5.5675,
+        "change_pct": -0.19,
+        "prev_close": 5.578
+      },
+      "Wheat": {
+        "symbol": "ZW=F",
+        "price": 579.5,
+        "change_pct": 3.95,
+        "prev_close": 557.5
+      }
+    },
+    "rates": {
+      "VIX": {
+        "symbol": "^VIX",
+        "price": 23.26,
+        "change_pct": 7.34,
+        "prev_close": 21.67
+      },
+      "US 10Y Yield": {
+        "symbol": "^TNX",
+        "price": 5.004,
+        "change_pct": -0.36,
+        "prev_close": 5.022
+      },
+      "US 2Y Yield": {
+        "symbol": "^IRX",
+        "price": 4.232,
+        "change_pct": 0.33,
+        "prev_close": 4.218
+      },
+      "US 30Y Yield": {
+        "symbol": "^TYX",
+        "price": 5.366,
+        "change_pct": -0.22,
+        "prev_close": 5.378
+      },
+      "2s10s Spread": {
+        "symbol": "SPREAD",
+        "price": 0.772,
+        "change_pct": null,
+        "note": "positive = normal curve, negative = inverted (recession signal)"
+      }
+    },
+    "large_cap": {
+      "Apple": {
+        "symbol": "AAPL",
+        "price": 349.46,
+        "change_pct": 1.04,
+        "prev_close": 345.87
+      },
+      "Microsoft": {
+        "symbol": "MSFT",
+        "price": 458.57,
+        "change_pct": 1.9,
+        "prev_close": 450.0
+      },
+      "Alphabet": {
+        "symbol": "GOOGL",
+        "price": 287.75,
+        "change_pct": 0.83,
+        "prev_close": 285.39
+      },
+      "Amazon": {
+        "symbol": "AMZN",
+        "price": 255.26,
+        "change_pct": 0.29,
+        "prev_close": 254.52
+      },
+      "NVIDIA": {
+        "symbol": "NVDA",
+        "price": 130.87,
+        "change_pct": -5.72,
+        "prev_close": 138.81
+      },
+      "Meta": {
+        "symbol": "META",
+        "price": 650.6,
+        "change_pct": 3.98,
+        "prev_close": 625.7
+      },
+      "Tesla": {
+        "symbol": "TSLA",
+        "price": 368.12,
+        "change_pct": -10.36,
+        "prev_close": 410.65
+      },
+      "JPMorgan": {
+        "symbol": "JPM",
+        "price": 314.78,
+        "change_pct": -0.97,
+        "prev_close": 317.85
+      },
+      "Goldman Sachs": {
+        "symbol": "GS",
+        "price": 801.5,
+        "change_pct": -2.2,
+        "prev_close": 819.5
+      },
+      "ExxonMobil": {
+        "symbol": "XOM",
+        "price": 162.15,
+        "change_pct": -0.09,
+        "prev_close": 162.3
+      },
+      "Berkshire B": {
+        "symbol": "BRK-B",
+        "price": 576.28,
+        "change_pct": -0.97,
+        "prev_close": 581.95
+      },
+      "Visa": {
+        "symbol": "V",
+        "price": 433.56,
+        "change_pct": 0.6,
+        "prev_close": 430.97
+      },
+      "Johnson&Johnson": {
+        "symbol": "JNJ",
+        "price": 267.91,
+        "change_pct": -0.14,
+        "prev_close": 268.29
+      },
+      "UnitedHealth": {
+        "symbol": "UNH",
+        "price": 358.6,
+        "change_pct": -0.98,
+        "prev_close": 362.16
+      },
+      "Procter&Gamble": {
+        "symbol": "PG",
+        "price": 176.77,
+        "change_pct": 0.51,
+        "prev_close": 175.88
+      }
+    }
+  },
+  "nbs_rates": {
+    "EUR/RSD": {
+      "symbol": "EURRSD",
+      "price": 117.6471,
+      "change_pct": null,
+      "source": "NBS official",
+      "rate_date": "2026-12-08"
+    },
+    "CHF/RSD": {
+      "symbol": "CHFRSD",
+      "price": 127.3375,
+      "change_pct": null,
+      "source": "NBS official",
+      "rate_date": "2026-12-08"
+    },
+    "GBP/RSD": {
+      "symbol": "GBPRSD",
+      "price": 141.1314,
+      "change_pct": null,
+      "source": "NBS official",
+      "rate_date": "2026-12-08"
+    },
+    "USD/RSD": {
+      "symbol": "USDRSD",
+      "price": 108.7111,
+      "change_pct": null,
+      "source": "NBS official",
+      "rate_date": "2026-12-08"
+    }
+  },
+  "movers": {
+    "winners": [
+      {
+        "name": "COIN",
+        "symbol": "COIN",
+        "price": 98.55,
+        "change_pct": 7.92
+      },
+      {
+        "name": "META",
+        "symbol": "META",
+        "price": 650.6,
+        "change_pct": 3.98
+      },
+      {
+        "name": "ABNB",
+        "symbol": "ABNB",
+        "price": 184.18,
+        "change_pct": 2.06
+      },
+      {
+        "name": "MSFT",
+        "symbol": "MSFT",
+        "price": 458.57,
+        "change_pct": 1.9
+      },
+      {
+        "name": "SPGI",
+        "symbol": "SPGI",
+        "price": 475.33,
+        "change_pct": 1.32
+      },
+      {
+        "name": "F",
+        "symbol": "F",
+        "price": 12.11,
+        "change_pct": 1.09
+      },
+      {
+        "name": "AAPL",
+        "symbol": "AAPL",
+        "price": 349.46,
+        "change_pct": 1.04
+      },
+      {
+        "name": "MA",
+        "symbol": "MA",
+        "price": 674.55,
+        "change_pct": 0.97
+      },
+      {
+        "name": "GOOGL",
+        "symbol": "GOOGL",
+        "price": 287.75,
+        "change_pct": 0.83
+      },
+      {
+        "name": "KO",
+        "symbol": "KO",
+        "price": 96.34,
+        "change_pct": 0.65
+      }
+    ],
+    "losers": [
+      {
+        "name": "TSLA",
+        "symbol": "TSLA",
+        "price": 368.12,
+        "change_pct": -10.36
+      },
+      {
+        "name": "NVDA",
+        "symbol": "NVDA",
+        "price": 130.87,
+        "change_pct": -5.72
+      },
+      {
+        "name": "AMD",
+        "symbol": "AMD",
+        "price": 428.69,
+        "change_pct": -4.98
+      },
+      {
+        "name": "INTC",
+        "symbol": "INTC",
+        "price": 55.64,
+        "change_pct": -4.91
+      },
+      {
+        "name": "CAT",
+        "symbol": "CAT",
+        "price": 563.69,
+        "change_pct": -3.88
+      },
+      {
+        "name": "QCOM",
+        "symbol": "QCOM",
+        "price": 155.93,
+        "change_pct": -3.73
+      },
+      {
+        "name": "SNOW",
+        "symbol": "SNOW",
+        "price": 282.53,
+        "change_pct": -3.64
+      },
+      {
+        "name": "ACN",
+        "symbol": "ACN",
+        "price": 247.95,
+        "change_pct": -3.38
+      },
+      {
+        "name": "TXN",
+        "symbol": "TXN",
+        "price": 274.31,
+        "change_pct": -2.79
+      },
+      {
+        "name": "BA",
+        "symbol": "BA",
+        "price": 164.99,
+        "change_pct": -2.66
+      }
+    ]
+  },
+  "news": {
+    "macro_global": [
+      {
+        "title": "MPs back legislation to overhaul Brexit and align UK with some EU rules",
+        "link": "https://www.ft.com/content/a8daa3ef-3553-46d1-99c9-f6f2a4e0a32d?syn-25a6b1a6=1",
+        "summary": "Conservatives and Reform UK fail with attempt to block bill that enacts Andy Burnham’s deal to partially reset Britain’s relations with the bloc",
+        "published": "2026-12-07T22:58:55",
+        "source": "UK homepage",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "UK demands India ‘immediately’ resolve whisky trade dispute",
+        "link": "https://www.ft.com/content/e3e021bf-7020-427b-8918-4780b28b7f5a?syn-25a6b1a6=1",
+        "summary": "The issue is set to be part of talks between chancellor John Healey and his Indian counterpart",
+        "published": "2026-12-07T21:00:06",
+        "source": "UK homepage",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "AI encryption warnings prompt ‘panic and confusion’ in corporate America",
+        "link": "https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce?syn-25a6b1a6=1",
+        "summary": "Companies are racing to assess just how vulnerable they are to advances in hacking capabilities",
+        "published": "2026-12-07T23:53:27",
+        "source": "UK homepage",
+        "sentiment": "negative"
+      },
+      {
+        "title": "The BBC needs a sustainable financial future",
+        "link": "https://www.ft.com/content/e1e12d8c-a36a-4099-827c-e82fe703abec?syn-25a6b1a6=1",
+        "summary": "But the UK government badly blundered by floating a ‘Netflix tax’",
+        "published": "2026-12-07T18:42:12",
+        "source": "UK homepage",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "How US-China rivalry makes AI more dangerous",
+        "link": "https://www.ft.com/content/106d0898-d734-4ece-973d-621cdd721324?syn-25a6b1a6=1",
+        "summary": "Britain’s plans for a global AI compact could be thwarted by mutual suspicion between Washington and Beijing",
+        "published": "2026-12-07T12:29:58",
+        "source": "UK homepage",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Burnham pledges new missiles for Ukraine during Zelenskyy visit",
+        "link": "https://www.ft.com/content/7d72501b-97cc-4477-b9fc-5e219fd53b2c?syn-25a6b1a6=1",
+        "summary": "Support comes as supplies of US-made Patriot missiles dwindle and Russia intensifies its bombardment of Kyiv and other cities",
+        "published": "2026-12-07T16:02:54",
+        "source": "UK homepage",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+        "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+        "summary": "",
+        "published": "2026-12-04T13:00:00",
+        "source": "ECB - European Central Bank",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+        "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+        "summary": "",
+        "published": "2026-12-04T08:15:00",
+        "source": "ECB - European Central Bank",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+        "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+        "summary": "",
+        "published": "2026-12-02T17:30:00",
+        "source": "ECB - European Central Bank",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Philip R. Lane: Interview with Die Zeit",
+        "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+        "summary": "",
+        "published": "2026-12-02T16:00:00",
+        "source": "ECB - European Central Bank",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+        "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+        "summary": "",
+        "published": "2026-12-02T15:00:00",
+        "source": "ECB - European Central Bank",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "ECB publishes new digital euro progress report",
+        "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+        "summary": "",
+        "published": "2026-12-02T09:00:00",
+        "source": "ECB - European Central Bank",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
+        "link": "https://www.wsj.com/articles/nikkei-may-rise-as-weak-yen-raises-earnings-hopes-776a8056?mod=rss_markets_main",
+        "summary": "U.S. stocks were mostly lower, with the Nasdaq leading declines as makers of AI infrastructure suffered steep falls, many in the double digits. Nvidia was down 16%.",
+        "published": "2025-01-27T19:26:00",
+        "source": "WSJ.com: Markets",
+        "sentiment": "negative"
+      },
+      {
+        "title": "Comex Gold, Silver Settle Lower",
+        "link": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main",
+        "summary": "Gold settled 1.4% lower, down two of the past three sessions, and silver fell 2.5%, down three of the past four sessions.",
+        "published": "2025-01-27T19:01:00",
+        "source": "WSJ.com: Markets",
+        "sentiment": "negative"
+      },
+      {
+        "title": "DeepSeek Won't Sink U.S. AI Titans",
+        "link": "https://www.wsj.com/articles/deepseek-us-ai-stocks-nvidia-broadcom-6cdfae81?mod=rss_markets_main",
+        "summary": "Panic fueling the selloff of Nvidia, Broadcom and other tech giants is overblown.",
+        "published": "2025-01-27T18:12:00",
+        "source": "WSJ.com: Markets",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Financial Services Roundup: Market Talk",
+        "link": "https://www.wsj.com/articles/financial-services-roundup-market-talk-94f52cba?mod=rss_markets_main",
+        "summary": "Gain insight on Experian, SoFi Technologies and more in the latest Market Talks covering Financial Services.",
+        "published": "2025-01-27T17:27:00",
+        "source": "WSJ.com: Markets",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat",
+        "link": "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main",
+        "summary": "Arabica coffee prices hit a record level, as traders digested the withdrawal of President Trump’s threats to impose tariffs and economic sanctions on Colombia.",
+        "published": "2025-01-27T17:20:00",
+        "source": "WSJ.com: Markets",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Swiss franc, Japanese yen Rise as DeepSeek News Boosts Safe Havens",
+        "link": "https://www.wsj.com/articles/safe-haven-currencies-strengthen-amid-fears-over-global-tariffs-9964e17a?mod=rss_markets_main",
+        "summary": "The Yen and Swiss Franc were stronger against the dollar as investors sought safe havens after Chinese start-up DeepSeek’s new AI model hit U.S. tech stocks.",
+        "published": "2025-01-27T14:55:00",
+        "source": "WSJ.com: Markets",
+        "sentiment": "positive"
+      }
+    ],
+    "serbia": [
+      {
+        "title": "Film Odiseja predvodi u trci za Zlatni globus sa devet nominacija",
+        "link": "https://n1info.rs/kultura/film-odiseja-predvodi-u-trci-za-zlatni-globus-sa-devet-nominacija/",
+        "summary": "Film \"Odiseja\" reditelja Kristofera Nolana predvodi u trci za 84. izdanje dodele Zlatnog globusa sa devet nominacija, saopštili su danas organizatori.",
+        "published": "2026-12-07T22:56:57",
+        "source": "N1 Info RS - Feed",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Tramp zapretio da će premestiti američke vojnike i obustaviti pomoć Ukrajini, ako demokrate blokiraju finansiranje vlade",
+        "link": "https://n1info.rs/svet/tramp-zapretio-da-ce-premestiti-americke-vojnike-i-obustaviti-pomoc-ukrajini-ako-demokrate-blokiraju-finansiranje-vlade/",
+        "summary": "Američki predsednik Donald Tramp zapretio je danas da će premestiti američke vojnike iz Evrope, Azije, Afrike i drugih delova sveta i da će obustaviti",
+        "published": "2026-12-07T22:48:05",
+        "source": "N1 Info RS - Feed",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Gradonačelnik Zagreba: Sramota je što ubice porodice Zec nisu odgovarale",
+        "link": "https://n1info.rs/region/gradonacelnik-zagreba-sramota-je-sto-ubice-porodice-zec-nisu-odgovarale/",
+        "summary": "Gradonačelnik Zagreba Tomislav Tomašević ocenio je večeras na 35. godišnjicu ubistva troje članova zagrebačke porodice Zec srpske nacionalnosti, da je",
+        "published": "2026-12-07T22:36:10",
+        "source": "N1 Info RS - Feed",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Tužilaštvo u Pančevu razmatra krivičnu prijavu zbog sumnji na zloupotrebe oko izbora",
+        "link": "https://n1info.rs/vesti/pancevo-krivicna-prijava-izborne-zloupotrebe/",
+        "summary": "Osnovno javno tužilaštvo u Pančevu saopštilo je danas da će razmotriti navode iz krivične prijave protiv dve osobe zbog sumnje da su izvršili krivična",
+        "published": "2026-12-07T22:21:05",
+        "source": "N1 Info RS - Feed",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Lekar objašnjava neobičan razlog zbog kojeg bi jedenje dva kivija pre spavanja moglo da bude ključ dobrog sna",
+        "link": "https://n1info.rs/magazin/lifestyle/lekar-objasnjava-neobican-razlog-zbog-kojeg-bi-jedenje-dva-kivija-pre-spavanja-moglo-da-bude-kljuc-dobrog-sna/",
+        "summary": "U jednom obećavajućem istraživanju, 24 odrasle osobe jele su dva kivija sat vremena pre odlaska na spavanje.",
+        "published": "2026-12-07T22:01:50",
+        "source": "N1 Info RS - Feed",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Begović objašnjava zašto Evropa ekonomski zaostaje: Nije dovoljno inovativna",
+        "link": "https://n1info.rs/biznis/begovic-objasnjava-zasto-evropa-ekonomski-zaostaje-nije-dovoljno-inovativna/",
+        "summary": "Ekonomista Boris Begović kaže da ekonomski problemi u Evropi postoje zato što - Evropa nije inovativna. Ukazuje da u Evropi postoji mali broj novih fi",
+        "published": "2026-12-07T21:58:37",
+        "source": "N1 Info RS - Feed",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Evrozona u plusu: Privredni rast u trećem kvartalu dostigao 1,3 odsto",
+        "link": "https://biznis.telegraf.rs/info-biz/4446982-evrozona-u-plusu-privredni-rast-u-trecem-kvartalu-dostigao-13-odsto",
+        "summary": "Privreda evrozone je u trećem kvartalu 2026. porasla za 1,3 odsto međugodišnje, dok je rast na nivou Evropske unije iznosio 1,5 odsto, pokazuje danas objavljeni.",
+        "published": "2026-12-08T00:00:00",
+        "source": "Telegraf.rs",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Kad se u kafanama pilo na veresiju: Kako su nekada poslovale gostionice i kakve su goste okupljale",
+        "link": "https://biznis.telegraf.rs/info-biz/4447174-kad-se-u-kafanama-pilo-na-veresiju-kako-su-nekada-poslovale-gostionice-i-kakve-su-goste-okupljale",
+        "summary": "Kako su kafane poslovale pre 500 godina: Stroga kontrola cena, ograničeni dugovi i kazne za varanje gostiju",
+        "published": "2026-12-07T16:00:03",
+        "source": "Telegraf.rs",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Rusi ponovo traže voće iz Republike Srpske, ali izvoznici imaju problem: Prevoz košta 12.000 evra",
+        "link": "https://biznis.telegraf.rs/agro-biz/4447164-rusi-ponovo-traze-voce-iz-republike-srpske-ali-izvoznici-imaju-problem-prevoz-kosta-12000-evra",
+        "summary": "Kruške su najtraženije među ruskim kupcima, ali visoki troškovi transporta i dugotrajne kontrole otežavaju zaradu proizvođačima",
+        "published": "2026-12-07T15:35:05",
+        "source": "Telegraf.rs",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "EPS traži od države 26,27 milijardi dinara: Upozorava da prodaje struju i dva do tri puta ispod cene",
+        "link": "https://biznis.telegraf.rs/info-biz/4447165-eps-trazi-od-drzave-2627-milijardi-dinara-tvrdi-da-prodaje-struju-i-dva-do-tri-puta-ispod-cene",
+        "summary": "Elektroprivreda Srbije uputila je Vladi Srbije zahtev za naknadu štete od 26,27 milijardi dinara zbog ograničenja cena električne energije za pokriće gubitaka u.",
+        "published": "2026-12-07T15:56:57",
+        "source": "Telegraf.rs",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Mladi pažljivo biraju na šta troše novac: Američki muzeji uvode besplatne članarine i jeftinije ulaznice",
+        "link": "https://biznis.telegraf.rs/novcanik/4447160-mladi-pazljivo-biraju-na-sta-trose-novac-americki-muzeji-uvode-besplatne-clanarine-i-jeftinije-ulaznice",
+        "summary": "Generacija Z menja tradicionalne modele poslovanja kulturnih ustanova, koje sve češće nude i mogućnost plaćanja članarine na mesečnom nivou",
+        "published": "2026-12-07T15:25:46",
+        "source": "Telegraf.rs",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Dug od dve milijarde dolara ponovo u centru pažnje: Šoškić stavlja na sto pitanje koje je uzburkalo javnost",
+        "link": "https://biznis.telegraf.rs/info-biz/4447156-dug-od-dve-milijarde-dolara-ponovo-u-centru-paznje-soskic-stavlja-na-sto-pitanje-koje-je-uzburkalo-javnost",
+        "summary": "Na sednici, koja počinje u 14 časova, razmatraće se i donošenje odluke o pokretanju postupka za utvrđivanje predloga za izbor dva člana Republičke komisije za zaštitu prava u postupcima javnih nabavki",
+        "published": "2026-12-07T15:21:45",
+        "source": "Telegraf.rs",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "FOTO Humanoidni roboti u centru pažnje na Sajmu inovacija: Među njima i oni čija je proizvodnja počela i u Srbiji",
+        "link": "https://novaekonomija.rs/vesti-iz-sveta/foto-humanoidni-roboti-u-centru-paznje-na-sajmu-inovacija-medju-njima-i-oni-cija-je-proizvodnja-pocela-i-u-srbiji",
+        "summary": "Na ovogodišnjem sajmu inovacija Gitex global 2026, pored lidera u oblasti tehnologije, razvoja i veštačke inteligencije, našli su se i &#8211; roboti. Roboti će zapravo biti u fokusu na ovogodišnjem sajmu, jer će se u okviru njega po prvi put održati o GITEX World RobotiX, događaj koji će okupiti sv",
+        "published": "2026-12-07T16:36:06",
+        "source": "Nova Ekonomija",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Skupština Poštanske štedionice usvojila odluku o dokapitalizaciji",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/skupstina-postanske-stedionice-usvojila-odluku-o-dokapitalizaciji",
+        "summary": "Skupština Banke Poštanska štedionica usvojila je danas na vanrednoj sednici odluku o izdavanju 17. emisije običnih akcija, čime je načinjen važan korak u postupku dokapitalizacije Banke, saopštila je Poštanska štedonica. &#8222;Zahvaljujemo akcionarima, među kojima je i Pošta Srbije, na učešću u rad",
+        "published": "2026-12-07T16:21:31",
+        "source": "Nova Ekonomija",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "EPS zahteva 26 milijardi dinara od države na ime naknade štete",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/eps-zahteva-26-milijardi-dinara-od-drzave-na-ime-naknade-stete",
+        "summary": "Elektroprivreda Srbije (EPS) uputila je Vladi Srbije u tehničkom mandatu zahtev za naknadu štete nastale usled Vladinih mera ograničenja prodajnih cena električne energije za gubitke na prenosnom i distributivnom sistemu od januara 2025. do septembra 2026. godine, saopšteno je posle današnje sednice",
+        "published": "2026-12-07T16:18:11",
+        "source": "Nova Ekonomija",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Skupštinski odbor traži preispitivanje dozvola za rudarenje u Boru, Zaječaru i Majdanpeku",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/skupstinski-odbor-trazi-preispitivanje-dozvola-za-rudarenje-u-boru-zajecaru-i-majdanpeku",
+        "summary": "Odbor Skupštine Srbije za zaštitu životne sredine zatražio je danas da nadležna ministarstva dostave informacije o postojećim, odobrenim i planiranim rudarskim i geološkim aktivnostima u Boru, Majdanpeku i Zaječaru. Članovi Odbora odlučili su da na sledeću sednicu pozovu ministarku rudarstva i energ",
+        "published": "2026-12-07T15:29:32",
+        "source": "Nova Ekonomija",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Fiskalni savet: Stabilnost je prividna, hitno potrebne duboke reforme javnih finansija",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/fiskalni-savet-stabilnost-je-prividna-hitno-potrebne-duboke-reforme-javnih-finansija",
+        "summary": "Iako su deficit i javni dug pod kontrolom, Fiskalni savet u najnovijoj studiji ocenuje da se iza povoljnih pokazatelja krije neuređen sistem koji ne ispunjava potrebe građana i privrede. Srbiji je potrebna odlučna promena u vođenju javnih finansija jer postojeći sistem podbacuje u pružanju kvalitetn",
+        "published": "2026-12-07T15:07:35",
+        "source": "Nova Ekonomija",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Komercijalna banka Skoplje kupila Alta banku Bitolj za oko 13,5 miliona evra",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/komercijalna-banka-skoplje-kupila-alta-banku-bitolj-za-oko-135-miliona-evra",
+        "summary": "Komercijalna banka Skoplje saopštila je da je na aukciji na Makedonskoj berzi kupila paket od 95,3 odsto akcija Alte banke Bitolj. &#8222;Komercijalna banka AD Skoplje obaveštava javnost da je učestvovala na javnoj berzanskoj aukciji za prodaju običnih akcija Alta Banke AD Bitolj, održanoj preko Mak",
+        "published": "2026-12-07T14:23:52",
+        "source": "Nova Ekonomija",
+        "sentiment": "neutral"
+      }
+    ]
+  },
+  "key_events": [
+    {
+      "title": "Bitcoin Security Consortium backs post-quantum upgrade plan",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-security-consortium-backs-postquantum-upgrade-plan-93CH-5072007",
+      "summary": ""
+    },
+    {
+      "title": "Bitcoin jumps above $47k as encryption fears cools",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-to-465k-after-encryption-fears-spark-crypto-crash-5069812",
+      "summary": ""
+    },
+    {
+      "title": "EOS Climbs 16% In Bullish Trade",
+      "link": "https://www.investing.com/news/cryptocurrency-news/eos-climbs-16-in-bullish-trade-5071725",
+      "summary": ""
+    },
+    {
+      "title": "Trydex Launches Multi-Market Trading Platform Bringing Crypto, Perpetuals, and TradFi in One Terminal",
+      "link": "https://www.investing.com/news/cryptocurrency-news/trydex-launches-multimarket-trading-platform-bringing-crypto-perpetuals-and-tradfi-in-one-terminal-5071202",
+      "summary": ""
+    },
+    {
+      "title": "Is the crypto crash a rare buying opportunity for Bitcoin right now?",
+      "link": "https://www.investing.com/news/stock-market-news/is-the-crypto-crash-a-rare-buying-opportunity-for-bitcoin-right-now-93CH-5071155",
+      "summary": ""
+    },
+    {
+      "title": "Strategy sells MSTR shares, buys bitcoin, and repurchases STRC stock",
+      "link": "https://www.investing.com/news/cryptocurrency-news/strategy-sells-mstr-shares-buys-bitcoin-and-repurchases-strc-stock-432SI-5070857",
+      "summary": ""
+    },
+    {
+      "title": "Deutsche Bank explains why quantum computing isn’t Bitcoin’s only problem",
+      "link": "https://www.investing.com/news/cryptocurrency-news/deutsche-bank-explains-why-quantum-computing-isnt-bitcoins-only-problem-5070707",
+      "summary": ""
+    },
+    {
+      "title": "Litecoin Climbs 10% In Rally",
+      "link": "https://www.investing.com/news/cryptocurrency-news/litecoin-climbs-10-in-rally-5069955",
+      "summary": ""
+    },
+    {
+      "title": "XRP Climbs 10% In a Green Day",
+      "link": "https://www.investing.com/news/cryptocurrency-news/xrp-climbs-10-in-a-green-day-5069669",
+      "summary": ""
+    },
+    {
+      "title": "Cardano Climbs 10% In a Green Day",
+      "link": "https://www.investing.com/news/cryptocurrency-news/cardano-climbs-10-in-a-green-day-5069619",
+      "summary": ""
+    }
+  ],
+  "market_clock": {
+    "NYSE/NASDAQ": false,
+    "LSE": false,
+    "Frankfurt": false,
+    "Tokyo": true,
+    "Hong Kong": false,
+    "Belgrade": false
+  },
+  "sentiment_summary": {
+    "macro": {
+      "positive": 3,
+      "negative": 3,
+      "neutral": 12
+    },
+    "serbia": {
+      "positive": 0,
+      "negative": 0,
+      "neutral": 18
+    }
+  }
+}
