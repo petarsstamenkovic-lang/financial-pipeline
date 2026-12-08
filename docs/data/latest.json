@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T23:13:57.817621+01:00",
+  "generated_at": "2026-12-08T23:54:13.530143+01:00",
   "market": {
     "indices": {
       "S&P 500": {
@@ -123,31 +123,32 @@
     "fx_commodities": {
       "EUR/USD": {
         "symbol": "EURUSD=X",
-        "price": 1.0867,
-        "change_pct": 0.42,
+        "price": 1.0868,
+        "change_pct": 0.43,
         "prev_close": 1.0822
       },
       "GBP/USD": {
         "symbol": "GBPUSD=X",
-        "price": null,
-        "change_pct": null
+        "price": 1.3013,
+        "change_pct": 0.22,
+        "prev_close": 1.2985
       },
       "USD/CHF": {
         "symbol": "USDCHF=X",
-        "price": 0.8556,
-        "change_pct": 0.24,
+        "price": 0.8555,
+        "change_pct": 0.22,
         "prev_close": 0.8536
       },
       "USD/JPY": {
         "symbol": "USDJPY=X",
-        "price": 160.699,
-        "change_pct": -0.03,
+        "price": 160.702,
+        "change_pct": -0.02,
         "prev_close": 160.74
       },
       "Gold": {
         "symbol": "GC=F",
-        "price": 3783.0,
-        "change_pct": -0.05,
+        "price": 3783.6001,
+        "change_pct": -0.03,
         "prev_close": 3784.8
       },
       "Silver": {
@@ -158,26 +159,26 @@
       },
       "Brent Crude": {
         "symbol": "BZ=F",
-        "price": 90.68,
-        "change_pct": 0.88,
+        "price": 90.72,
+        "change_pct": 0.92,
         "prev_close": 89.89
       },
       "WTI Crude": {
         "symbol": "CL=F",
-        "price": 82.27,
-        "change_pct": 0.83,
+        "price": 82.28,
+        "change_pct": 0.85,
         "prev_close": 81.59
       },
       "Natural Gas": {
         "symbol": "NG=F",
-        "price": 3.598,
-        "change_pct": 3.48,
+        "price": 3.597,
+        "change_pct": 3.45,
         "prev_close": 3.477
       },
       "Copper": {
         "symbol": "HG=F",
-        "price": 5.58,
-        "change_pct": 2.03,
+        "price": 5.581,
+        "change_pct": 2.05,
         "prev_close": 5.469
       },
       "Wheat": {
@@ -487,12 +488,12 @@
         "sentiment": "neutral"
       },
       {
-        "title": "MPs approve £3bn plan for first phase of Westminster restoration",
-        "link": "https://www.ft.com/content/daf05628-7ab1-489d-8631-186ffdc69aa9?syn-25a6b1a6=1",
-        "summary": "Work on crumbling parliament buildings has been delayed for years by concerns about a potential backlash from voters",
-        "published": "2026-12-08T20:08:17",
+        "title": "Schwarzman gives National Theatre record £50mn",
+        "link": "https://www.ft.com/content/131f55e9-352d-42d2-a053-9c91ad986dfe?syn-25a6b1a6=1",
+        "summary": "Donation marks one of the largest reported gifts to a British performing arts organisation",
+        "published": "2026-12-08T21:00:02",
         "source": "UK homepage",
-        "sentiment": "negative"
+        "sentiment": "positive"
       },
       {
         "title": "Rubio and Vance’s futile battle to succeed Trump",
@@ -617,50 +618,50 @@
     ],
     "serbia": [
       {
+        "title": "Japanski sud naložio jednom gradu da prihvati homoseksualni brak sklopljen u Francuskoj",
+        "link": "https://n1info.rs/svet/japanski-sud-nalozio-jednom-gradu-da-prihvati-homoseksualni-brak-sklopljen-u-francuskoj/",
+        "summary": "Japanski porodični sud presudio je da je brak dve žene, sklopljen u Francuskoj, važeći prema japanskom zakonu i naložio jednom gradu u blizini Osake",
+        "published": "2026-12-08T22:47:28",
+        "source": "N1 Info RS - Feed",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Akcije \"Stelantisa\" na berzi u Milanu pale za više od šest odsto",
+        "link": "https://n1info.rs/biznis/akcije-stelantisa-na-berzi-u-milanu-pale-za-vise-od-sest-odsto/",
+        "summary": "Akcije kompanije \"Stelantis\", kojima se trguje na berzi u Milanu, pale su danas za više od šest odsto, zbog  sve većih sumnji u to da li plan restruk",
+        "published": "2026-12-08T22:43:37",
+        "source": "N1 Info RS - Feed",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Tramp: Zelenski će dobiti poziv za samit G20 sledeće nedelje na Floridi, ukoliko okonča rat u Ukrajini",
+        "link": "https://n1info.rs/svet/tramp-zelenski-ce-dobiti-poziv-za-samit-g20-sledece-nedelje-na-floridi-ukoliko-okonca-rat-u-ukrajini/",
+        "summary": "Američki predsednik Donald Tramp izjavio je da će predsednik Ukrajine Volodimir Zelenski dobiti poziv da prisustvuje samitu G20, koji se održava sled",
+        "published": "2026-12-08T22:29:45",
+        "source": "N1 Info RS - Feed",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Suđenje kokainskom kartelu: Teška borba Albanije protiv mafije",
+        "link": "https://n1info.rs/region/sudjenje-kokainskom-kartelu-teska-borba-albanije-protiv-mafije/",
+        "summary": "U Albaniji je u toku veliko suđenje „kokainskoj mafiji“. To je značajan uspeh za Specijalno tužilaštvo. Ipak, borba protiv mafije ostaje teška, jer je",
+        "published": "2026-12-08T22:28:26",
+        "source": "N1 Info RS - Feed",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Đokić: Studenti moraju da nađu neki modifikovani model odlučivanja radi operativnosti",
+        "link": "https://n1info.rs/vesti/djokic-studenti-moraju-da-nadju-neki-modifikovani-model-odlucivanja-radi-operativnosti/",
+        "summary": "Rektor Beogradskog univerziteta Vladan Đokić ocenio je danas da bi sistem odlučivanja studenata kroz plenume mogao da bude modifikovan radi brzine i o",
+        "published": "2026-12-08T22:17:37",
+        "source": "N1 Info RS - Feed",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Ekstremna desnica prvi put od Drugog svetskog rata na čelu nemačke pokrajine: Protesti i zabrinutost",
         "link": "https://n1info.rs/svet/ekstremna-desnica-prvi-put-od-drugog-svetskog-rata-na-celu-nemacke-pokrajine-protesti-i-zabrinutost/",
         "summary": "Prvi put od Drugog svetskog rata na vlast je u jednoj od provincija Nemačke došla ekstremno desna partija. U drugom krugu glasanja, za premijera provi",
         "published": "2026-12-08T22:09:53",
-        "source": "N1 Info RS - Feed",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Naučnici otkrili da temelji za razvoj raka mogu biti postavljeni još pre rođenja",
-        "link": "https://n1info.rs/magazin/zdravlje/naucnici-otkrili-da-temelji-za-razvoj-raka-mogu-biti-postavljeni-jos-pre-rodjenja/",
-        "summary": "Iako postoje mnoge stvari koje možemo da uradimo kako bismo povećali rizik od raka, čini se da deo tog rizika zavisi i od puke, užasne biološke slučaj",
-        "published": "2026-12-08T21:57:34",
-        "source": "N1 Info RS - Feed",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Bokić: Granična policija na dan izbora delovala kao „parapolicijska organizacija“",
-        "link": "https://n1info.rs/vesti/bokic-granicna-policija-na-dan-izbora-delovala-kao-parapolicijska-organizacija/",
-        "summary": "Novinar Danasa Uglješa Bokić izjavio je u Danu uživo da mu je načelnik Uprave granične policije (UGP) general Dragiša Simić zapretio krivičnom prijavo",
-        "published": "2026-12-08T21:55:14",
-        "source": "N1 Info RS - Feed",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Ministar odbrane Moldavije podneo ostavku usred istrage o korupciji",
-        "link": "https://n1info.rs/svet/ministar-odbrane-moldavije-podneo-ostavku-usred-istrage-o-korupciji/",
-        "summary": "Ministar odbrane Moldavije Anatolije Nosatij podneo je danas ostavku nakon što su istražni organi pokrenuli istragu o navodnim nezakonitim provizijama",
-        "published": "2026-12-08T21:52:15",
-        "source": "N1 Info RS - Feed",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Vazduh u Nišu ponovo izuzetno zagađen, koncentracija štetnih čestica 36 puta povećana",
-        "link": "https://n1info.rs/vesti/grad-nis-zagadjen-vazduh-koncentracija-stetnih-cestica-36-puta-veca/",
-        "summary": "Koncentracija kanceregonih PM2,5 čestica u Nišu dostigla je večeras 180 mikrograma po metru kubnom što je čak 36 puta više od preporučene gornje grani",
-        "published": "2026-12-08T21:49:47",
-        "source": "N1 Info RS - Feed",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Muškarac posle verbalne rasprave sekirom ubio brata i majku",
-        "link": "https://n1info.rs/region/muskarac-posle-verbalne-rasprave-sekirom-ubio-brata-i-majku/",
-        "summary": "Jedan 47-godišnji Skopljanac uhapšen je nakon što je priznao da je popodne sekirom ubio brata i majku u skopskom naselju Krnjevo, saopštila je policij",
-        "published": "2026-12-08T21:39:01",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
@@ -824,8 +825,8 @@
   },
   "sentiment_summary": {
     "macro": {
-      "positive": 3,
-      "negative": 5,
+      "positive": 4,
+      "negative": 4,
       "neutral": 10
     },
     "serbia": {
