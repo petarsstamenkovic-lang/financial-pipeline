@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T01:15:26.462454+01:00",
+  "generated_at": "2026-12-08T02:03:39.865896+01:00",
   "market": {
     "indices": {
       "S&P 500": {
@@ -23,9 +23,8 @@
       },
       "DAX": {
         "symbol": "^GDAXI",
-        "price": 25917.0508,
-        "change_pct": 0.4,
-        "prev_close": 25812.6797
+        "price": null,
+        "change_pct": null
       },
       "Euro Stoxx 50": {
         "symbol": "^STOXX50E",
@@ -47,9 +46,9 @@
       },
       "Nikkei 225": {
         "symbol": "^N225",
-        "price": 59944.7305,
-        "change_pct": -2.7,
-        "prev_close": 61609.8984
+        "price": 58981.9805,
+        "change_pct": -1.61,
+        "prev_close": 59944.7305
       }
     },
     "sectors": {
@@ -115,21 +114,22 @@
       },
       "Consumer Stap": {
         "symbol": "XLP",
-        "price": null,
-        "change_pct": null
+        "price": 92.45,
+        "change_pct": -0.18,
+        "prev_close": 92.62
       }
     },
     "fx_commodities": {
       "EUR/USD": {
         "symbol": "EURUSD=X",
-        "price": 1.0878,
-        "change_pct": 0.52,
+        "price": 1.0873,
+        "change_pct": 0.48,
         "prev_close": 1.0822
       },
       "GBP/USD": {
         "symbol": "GBPUSD=X",
-        "price": 1.2998,
-        "change_pct": 0.1,
+        "price": 1.2992,
+        "change_pct": 0.06,
         "prev_close": 1.2985
       },
       "USD/CHF": {
@@ -140,20 +140,20 @@
       },
       "USD/JPY": {
         "symbol": "USDJPY=X",
-        "price": 160.227,
-        "change_pct": -0.32,
+        "price": 160.324,
+        "change_pct": -0.26,
         "prev_close": 160.74
       },
       "Gold": {
         "symbol": "GC=F",
-        "price": 3804.3,
-        "change_pct": 0.56,
+        "price": 3792.0,
+        "change_pct": 0.23,
         "prev_close": 3783.3
       },
       "Silver": {
         "symbol": "SI=F",
-        "price": 45.51,
-        "change_pct": -0.38,
+        "price": 45.41,
+        "change_pct": -0.6,
         "prev_close": 45.683
       },
       "Brent Crude": {
@@ -164,14 +164,14 @@
       },
       "WTI Crude": {
         "symbol": "CL=F",
-        "price": 81.15,
-        "change_pct": -2.41,
+        "price": 81.13,
+        "change_pct": -2.43,
         "prev_close": 83.15
       },
       "Natural Gas": {
         "symbol": "NG=F",
-        "price": 3.503,
-        "change_pct": -2.26,
+        "price": 3.507,
+        "change_pct": -2.15,
         "prev_close": 3.584
       },
       "Copper": {
