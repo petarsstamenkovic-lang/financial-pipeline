@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T02:16:08.695270+01:00",
+  "generated_at": "2026-12-10T03:03:37.469843+01:00",
   "market": {
     "indices": {
       "S&P 500": {
@@ -47,8 +47,8 @@
       },
       "Nikkei 225": {
         "symbol": "^N225",
-        "price": 59964.5195,
-        "change_pct": -0.08,
+        "price": 59548.2617,
+        "change_pct": -0.77,
         "prev_close": 60012.3281
       }
     },
@@ -123,62 +123,62 @@
     "fx_commodities": {
       "EUR/USD": {
         "symbol": "EURUSD=X",
-        "price": 1.0884,
-        "change_pct": 0.16,
+        "price": 1.089,
+        "change_pct": 0.22,
         "prev_close": 1.0866
       },
       "GBP/USD": {
         "symbol": "GBPUSD=X",
-        "price": 1.3038,
-        "change_pct": 0.17,
+        "price": 1.304,
+        "change_pct": 0.18,
         "prev_close": 1.3016
       },
       "USD/CHF": {
         "symbol": "USDCHF=X",
-        "price": 0.8535,
-        "change_pct": -0.27,
+        "price": 0.8523,
+        "change_pct": -0.41,
         "prev_close": 0.8558
       },
       "USD/JPY": {
         "symbol": "USDJPY=X",
-        "price": 160.89,
-        "change_pct": 0.1,
+        "price": 160.86,
+        "change_pct": 0.08,
         "prev_close": 160.734
       },
       "Gold": {
         "symbol": "GC=F",
-        "price": 3837.3999,
-        "change_pct": 1.06,
+        "price": 3782.3999,
+        "change_pct": -0.39,
         "prev_close": 3797.1001
       },
       "Silver": {
         "symbol": "SI=F",
-        "price": 46.605,
-        "change_pct": 3.74,
+        "price": 45.09,
+        "change_pct": 0.37,
         "prev_close": 44.924
       },
       "Brent Crude": {
         "symbol": "BZ=F",
-        "price": 87.96,
-        "change_pct": -3.07,
+        "price": 87.13,
+        "change_pct": -3.99,
         "prev_close": 90.75
       },
       "WTI Crude": {
         "symbol": "CL=F",
-        "price": 82.11,
-        "change_pct": -0.22,
+        "price": 81.34,
+        "change_pct": -1.15,
         "prev_close": 82.29
       },
       "Natural Gas": {
         "symbol": "NG=F",
-        "price": 3.677,
-        "change_pct": 1.94,
+        "price": 3.681,
+        "change_pct": 2.05,
         "prev_close": 3.607
       },
       "Copper": {
         "symbol": "HG=F",
-        "price": 5.667,
-        "change_pct": 2.99,
+        "price": 5.535,
+        "change_pct": 0.59,
         "prev_close": 5.5025
       },
       "Wheat": {
@@ -488,12 +488,12 @@
         "sentiment": "negative"
       },
       {
-        "title": "Nscale ditches $1.65bn acquisition to shore up finances",
-        "link": "https://www.ft.com/content/89758dcf-d8c8-4071-94d9-2be101c3eaee?syn-25a6b1a6=1",
-        "summary": "Nvidia-backed group has sought to tap demand for data centres underpinning AI boom",
-        "published": "2026-12-09T10:15:14",
+        "title": "Nscale halts construction of $45bn Anthropic data centre",
+        "link": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
+        "summary": "Pause comes as UK start-up races to secure financing for flagship project",
+        "published": "2026-12-10T01:44:48",
         "source": "UK homepage",
-        "sentiment": "positive"
+        "sentiment": "neutral"
       },
       {
         "title": "Fed defies Trump with interest rate rise and ‘hawkish’ projections",
@@ -820,14 +820,14 @@
     "LSE": false,
     "Frankfurt": false,
     "Tokyo": true,
-    "Hong Kong": false,
+    "Hong Kong": true,
     "Belgrade": false
   },
   "sentiment_summary": {
     "macro": {
-      "positive": 5,
+      "positive": 4,
       "negative": 4,
-      "neutral": 9
+      "neutral": 10
     },
     "serbia": {
       "positive": 0,
