@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T04:56:10.818397+01:00",
+  "generated_at": "2026-12-12T05:52:48.073570+01:00",
   "market": {
     "indices": {
       "S&P 500": {
@@ -17,7 +17,7 @@
       },
       "Dow Jones": {
         "symbol": "^DJI",
-        "price": 48993.8789,
+        "price": 48993.8984,
         "change_pct": -0.31,
         "prev_close": 49148.5898
       },
@@ -147,38 +147,38 @@
       },
       "Gold": {
         "symbol": "GC=F",
-        "price": 3743.7,
-        "change_pct": -0.06,
+        "price": 3753.3999,
+        "change_pct": 0.2,
         "prev_close": 3745.8
       },
       "Silver": {
         "symbol": "SI=F",
-        "price": 43.682,
-        "change_pct": -0.5,
+        "price": 43.885,
+        "change_pct": -0.04,
         "prev_close": 43.903
       },
       "Brent Crude": {
         "symbol": "BZ=F",
-        "price": 83.04,
-        "change_pct": -7.92,
+        "price": 82.74,
+        "change_pct": -8.25,
         "prev_close": 90.18
       },
       "WTI Crude": {
         "symbol": "CL=F",
-        "price": 77.2,
-        "change_pct": -5.75,
+        "price": 76.95,
+        "change_pct": -6.06,
         "prev_close": 81.91
       },
       "Natural Gas": {
         "symbol": "NG=F",
-        "price": 3.971,
-        "change_pct": -0.08,
+        "price": 4.001,
+        "change_pct": 0.68,
         "prev_close": 3.974
       },
       "Copper": {
         "symbol": "HG=F",
-        "price": 5.464,
-        "change_pct": -0.2,
+        "price": 5.4885,
+        "change_pct": 0.25,
         "prev_close": 5.475
       },
       "Wheat": {
@@ -622,6 +622,22 @@
     ],
     "serbia": [
       {
+        "title": "(BLOG) N1 saznaje: Proglašena evakuacija građana  Bariča i okolnih mesta",
+        "link": "https://n1info.rs/vesti/najnovije-vesti-eksplozija-u-baricu-blog/",
+        "summary": "Jutros oko 3.30h odjeknule su, prema svedočenjima građana, najmanje četiri eksplozije u Bariču kod Obrenovca. Kako N1 saznaje, proglašena je evakuacij",
+        "published": "2026-12-12T04:50:24",
+        "source": "N1 Info RS - Feed",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "(VIDEO) Snimci iz Bariča nakon što su se čule eksplozije",
+        "link": "https://n1info.rs/vesti/video-snimci-iz-barica-nakon-sto-su-se-cule-eksplozije/",
+        "summary": "Jake eksplozije čule su se jutros iza 3.30h iz Bariča.",
+        "published": "2026-12-12T03:56:32",
+        "source": "N1 Info RS - Feed",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Dejan Radulović: Bilo je četiri, pet eksplozija, čule su se iz Bariča",
         "link": "https://n1info.rs/vesti/radulovic-bilo-je-cetiri-pet-eksplozija-cule-su-se-iz-barica/",
         "summary": "Dejan Radulović, novinar i autor emisije \"Slike života\" izjavio je za N1 da je bilo četiri ili pet detonacija, i da su dolazile iz Bariča. Strahuje se",
@@ -650,22 +666,6 @@
         "link": "https://n1info.rs/svet/policija-napad-u-damiji-u-milvokiju-bio-ciljan-poginula-jedna-osoba/",
         "summary": "Pucnjava u džamiji u američkom gradu Milvokiju u petak, u kojoj je poginula jedna osoba, bila je \"ciljani napad\" na muslimansku zajednicu, a izvršio g",
         "published": "2026-12-11T22:55:09",
-        "source": "N1 Info RS - Feed",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Tramp pozvao novog izraelskog premijera da dođe u Belu kuću",
-        "link": "https://n1info.rs/svet/tramp-pozvao-novog-izraelskog-premijer-da-dodje-u-belu-kucu/",
-        "summary": "Predsednik SAD Donald Tramp pozvao je danas novog premijera Izraela Gadija Ajzenkota da se sastane sa njim u Beloj kući, pošto su oba lidera brzo sig",
-        "published": "2026-12-11T22:51:09",
-        "source": "N1 Info RS - Feed",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Predsednica Kosova zabrinuta zbog, kako tvrdi, diskriminacije Albanaca na jugu Srbije",
-        "link": "https://n1info.rs/vesti/predsednica-kosova-zabrinuta-zbog-kako-tvrdi-diskriminacije-albanaca-na-jugu-srbije/",
-        "summary": "Predsednica Kosova Justina Široka-Pulja izrazila je danas, tokom sastanka sa visokim komesarom OEBS-a za nacionalne manjine Kristofom Kampom, zabrinut",
-        "published": "2026-12-11T22:39:58",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
