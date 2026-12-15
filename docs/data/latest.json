@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T09:11:26.866143+01:00",
+  "generated_at": "2026-12-15T10:13:56.209615+01:00",
   "market": {
     "indices": {
       "S&P 500": {
@@ -23,27 +23,27 @@
       },
       "DAX": {
         "symbol": "^GDAXI",
-        "price": 25358.3203,
-        "change_pct": 0.17,
-        "prev_close": 25315.5996
+        "price": 25272.3496,
+        "change_pct": -0.34,
+        "prev_close": 25358.3203
       },
       "Euro Stoxx 50": {
         "symbol": "^STOXX50E",
-        "price": 6075.1499,
-        "change_pct": -0.0,
-        "prev_close": 6075.4302
+        "price": 6049.3301,
+        "change_pct": -0.43,
+        "prev_close": 6075.1499
       },
       "FTSE 100": {
         "symbol": "^FTSE",
-        "price": 10757.7002,
-        "change_pct": -0.31,
-        "prev_close": 10790.9004
+        "price": 10736.9902,
+        "change_pct": -0.19,
+        "prev_close": 10757.7002
       },
       "CAC 40": {
         "symbol": "^FCHI",
-        "price": 8216.0801,
-        "change_pct": -0.17,
-        "prev_close": 8230.29
+        "price": 8182.29,
+        "change_pct": -0.41,
+        "prev_close": 8216.0801
       },
       "Nikkei 225": {
         "symbol": "^N225",
@@ -135,65 +135,65 @@
       },
       "USD/CHF": {
         "symbol": "USDCHF=X",
-        "price": 0.8665,
-        "change_pct": 0.45,
+        "price": 0.8664,
+        "change_pct": 0.44,
         "prev_close": 0.8626
       },
       "USD/JPY": {
         "symbol": "USDJPY=X",
-        "price": 161.826,
+        "price": 161.822,
         "change_pct": 0.26,
         "prev_close": 161.41
       },
       "Gold": {
         "symbol": "GC=F",
-        "price": 3730.6001,
-        "change_pct": 1.11,
+        "price": 3722.5,
+        "change_pct": 0.89,
         "prev_close": 3689.6001
       },
       "Silver": {
         "symbol": "SI=F",
-        "price": 43.04,
-        "change_pct": 3.14,
+        "price": 42.82,
+        "change_pct": 2.61,
         "prev_close": 41.73
       },
       "Brent Crude": {
         "symbol": "BZ=F",
-        "price": 85.0,
-        "change_pct": 0.26,
+        "price": 83.07,
+        "change_pct": -2.02,
         "prev_close": 84.78
       },
       "WTI Crude": {
         "symbol": "CL=F",
-        "price": 77.85,
-        "change_pct": 0.43,
+        "price": 77.46,
+        "change_pct": -0.08,
         "prev_close": 77.52
       },
       "Natural Gas": {
         "symbol": "NG=F",
-        "price": 3.886,
-        "change_pct": -1.35,
+        "price": 3.879,
+        "change_pct": -1.52,
         "prev_close": 3.939
       },
       "Copper": {
         "symbol": "HG=F",
-        "price": 5.3345,
-        "change_pct": 1.9,
+        "price": 5.3145,
+        "change_pct": 1.52,
         "prev_close": 5.235
       },
       "Wheat": {
         "symbol": "ZW=F",
-        "price": 553.25,
-        "change_pct": 4.63,
+        "price": 553.0,
+        "change_pct": 4.59,
         "prev_close": 528.75
       }
     },
     "rates": {
       "VIX": {
         "symbol": "^VIX",
-        "price": 24.61,
-        "change_pct": 5.85,
-        "prev_close": 23.25
+        "price": 23.75,
+        "change_pct": -3.49,
+        "prev_close": 24.61
       },
       "US 10Y Yield": {
         "symbol": "^TNX",
@@ -472,20 +472,12 @@
   "news": {
     "macro_global": [
       {
-        "title": "State Street explores deals for UBS businesses",
-        "link": "https://www.ft.com/content/304ef6b2-c945-471b-87a0-f7ad7a916e64?syn-25a6b1a6=1",
-        "summary": "US lender weighs making approach as Swiss bank considers options to reduce its exposure to tougher capital rules",
-        "published": "2026-12-15T05:00:18",
+        "title": "UK regulator ditches £9.1bn car finance compensation scheme",
+        "link": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
+        "summary": "Financial Conduct Authority will no longer defend legal challenges to under-fire scheme",
+        "published": "2026-12-15T08:03:27",
         "source": "UK homepage",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Partners Group blames State Street for fund reporting error",
-        "link": "https://www.ft.com/content/36793eb0-1add-4ad6-8307-dac69b9f07e6?syn-25a6b1a6=1",
-        "summary": "Swiss buyout group suffered share price fall on the back of investor withdrawals",
-        "published": "2026-12-15T05:00:17",
-        "source": "UK homepage",
-        "sentiment": "negative"
       },
       {
         "title": "Four takeaways from Trump’s G20 summit",
@@ -512,12 +504,20 @@
         "sentiment": "neutral"
       },
       {
-        "title": "Hargreaves Lansdown delays plans for new ‘Platinum’ service after hack",
-        "link": "https://www.ft.com/content/87e9d3b1-e293-48aa-bb46-1cba41f74101?syn-25a6b1a6=1",
-        "summary": "Investment firm is working on plans to offer wealth management services to affluent clients",
-        "published": "2026-12-15T05:00:28",
+        "title": "State Street explores deals for UBS businesses",
+        "link": "https://www.ft.com/content/304ef6b2-c945-471b-87a0-f7ad7a916e64?syn-25a6b1a6=1",
+        "summary": "US lender weighs making approach as Swiss bank considers options to reduce its exposure to tougher capital rules",
+        "published": "2026-12-15T05:00:18",
         "source": "UK homepage",
         "sentiment": "neutral"
+      },
+      {
+        "title": "Partners Group blames State Street for fund reporting error",
+        "link": "https://www.ft.com/content/36793eb0-1add-4ad6-8307-dac69b9f07e6?syn-25a6b1a6=1",
+        "summary": "Swiss buyout group suffered share price fall on the back of investor withdrawals",
+        "published": "2026-12-15T05:00:17",
+        "source": "UK homepage",
+        "sentiment": "negative"
       },
       {
         "title": "ECB selects design for new euro banknotes",
@@ -618,51 +618,83 @@
     ],
     "serbia": [
       {
-        "title": "Direktor \"Prve iskre\": Eksplozije mogli da izazovu samo grom ili diverzija, nismo izvozili u Ukrajinu",
-        "link": "https://n1info.rs/vesti/direktor-prve-iskre-eksplozije-mogli-da-izazovu-samo-grom-ili-diverzija-nismo-izvozili-u-ukrajinu/",
-        "summary": "Stanoje Biočanin, direktor \"Prve iskre - Namenska\" u Bariču, izjavio je za Blic TV da su eksplozije koje su se u subotu ujutro dogodile u toj fabrici,",
-        "published": "2026-12-15T08:09:39",
+        "title": "Severna Koreja planira dalje jačanje svojih nuklearnih snaga",
+        "link": "https://n1info.rs/svet/severna-koreja-planira-dalje-jacanje-svojih-nuklearnih-snaga/",
+        "summary": "Severna Koreja se sprema da preduzme \"odlučujuće korake ka jačanju svojih nuklearnih snaga\", da bi se suočila sa rastućim neprijateljstvima od strane",
+        "published": "2026-12-15T09:01:22",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "(BLOG) Meštani Bariča će i danas moći do svojih kuća, uz pratnju policije, EU dobila zahtev i radi na mobilisanju pomoći",
+        "title": "Da li je telo Volta Diznija zaista zamrznuto nakon smrti?",
+        "link": "https://n1info.rs/magazin/showbiz/da-li-je-telo-volta-diznija-zaista-sacuvano-u-kriogenom-stanju/",
+        "summary": "Volt Dizni je rođen pre 125 godina, a preminuo je 65 godina kasnije. Legenda kaže da se njegovo telo čuva zamrznuto. Evo zašto taj mit i dalje fascini",
+        "published": "2026-12-15T08:57:42",
+        "source": "N1 Info RS - Feed",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "(BLOG) Meštani Bariča i danas mogu do svojih kuća uz pratnju policije, EU dobila zahtev i radi na mobilisanju pomoći",
         "link": "https://n1info.rs/vesti/blog-najnovije-vesti-baric-posledice-eksplozije-treci-dan-zalosti/",
         "summary": "U razornim eksplozijama koje su se u subotu ujutro dogodile u fabrici namenske industrije \"Prva iskra\" u Bariču kod Obrenovca, poginulo je 14 ljudi, m",
-        "published": "2026-12-15T08:09:14",
+        "published": "2026-12-15T08:50:40",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Ministarstvo poljoprivrede apeluje na meštane Bariča da se ne vraćaju samoinicijativno po životinje",
-        "link": "https://n1info.rs/vesti/ministarstvo-poljoprivrede-apeluje-na-mestane-barica-da-se-ne-vracaju-samoinicijativno-po-zivotinje/",
-        "summary": "Ministarstvo poljoprivrede, šumarstva i vodoprivrede Srbije apelovalo je danas na stanovnike Bariča, koji su prilikom evakuacije bili prinuđeni da ost",
-        "published": "2026-12-15T08:06:15",
+        "title": "Solidarnost na delu: Dexyco danas uplatio 100.000 evra za pomoć deci iz Bariča",
+        "link": "https://n1info.rs/vesti/solidarnost-na-delu-dexyco-danas-uplatio-100000-evra-za-pomoc-deci-iz-barica/",
+        "summary": "Dok se stanovnici Bariča suočavaju sa posledicama tragedije, u pružanje pomoći uključuje se i privredni sektor. Kompanija Dexyco Kids d.o.o. danas je",
+        "published": "2026-12-15T08:43:37",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Novak Đoković sezonu počinje u Adelejdu",
-        "link": "https://n1info.rs/sport-klub/tenis/novak-djokovic-sezonu-pocinje-u-adelejdu/",
-        "summary": "Srpski teniser Novak Đoković igraće na turniru u Adelejdu, potvrdili su danas organizatori.",
-        "published": "2026-12-15T08:04:52",
+        "title": "Institut: Prikupljena velika količina krvi, građani da odlože dobrovoljno davanje za naredne dane",
+        "link": "https://n1info.rs/vesti/institut-prikupljena-velika-kolicina-krvi-gradjani-da-odloze-dobrovoljno-davanje-za-naredne-dane/",
+        "summary": "Institut za transfuziju krvi zahvalio je građanima koji su se odazvali pozivu za davanje krvi nakon nesreće u Bariču i zamolio one koji su planirali d",
+        "published": "2026-12-15T08:42:43",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Pretraga Bariča i gašenje požara trajali celu noć: Policijski punkt postavljen u naselju Duboko",
-        "link": "https://n1info.rs/vesti/pretraga-baric-cetvrti-dan-eksplozija/",
-        "summary": "U mestu Duboko, između Umke i Bariča, nalazi se policijski punkt. Ka Bariču odatle mogu da nastave samo stanovnici razorenog mesta, pod policijskom pr",
-        "published": "2026-12-15T07:27:59",
+        "title": "Šapić: Formirana komisija za popis štete u Bariču, za dve nedelje bi trebalo da imamo prvi prikaz stanja",
+        "link": "https://n1info.rs/vesti/sapic-formirana-komisija-za-popis-stete-u-baricu-za-dve-nedelje-bi-trebalo-da-imamo-prvi-prikaz-stanja/",
+        "summary": "Gradonačelnik Grada Beograda Aleksandar Šapić kazao je da je formirana gradska komisija koja će se baviti situacijom u Bariču i popisivanjem štete i k",
+        "published": "2026-12-15T08:39:18",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Stigao prvi trejler za novi film \"Gospodar prstenova: Potraga za Golumom\"",
-        "link": "https://n1info.rs/magazin/showbiz/stigao-prvi-trejler-za-novi-film-gospodar-prstenova-potraga-za-golumom/",
-        "summary": "Studio „Vorner bros“ objavio je prvi trejler za film „Gospodar prstenova: Potraga za Golumom“, koji publiku ponovo vodi u Srednju zemlju. Film prati p",
-        "published": "2026-12-15T07:26:38",
-        "source": "N1 Info RS - Feed",
+        "title": "Banka Poštanska štedionica aktivirala posebne olakšice za građane i privredu Bariča",
+        "link": "https://biznis.telegraf.rs/info-biz/4452050-banka-postanska-stedionica-aktivirala-posebne-olaksice-za-gradjane-i-privredu-barica",
+        "summary": "Povodom tragičnih događaјa u Bariču, Banka Poštanska štedionica јe, postupaјući u skladu sa svoјim važećim aktima i postoјećim programom olakšica u otplati.",
+        "published": "2026-12-15T09:08:15",
+        "source": "Telegraf.rs",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Turiste će zbog selfija kažnjavati sa 500 evra: Grad poznat po filmu \"Kum\" staje na put bizarnim turama",
+        "link": "https://biznis.telegraf.rs/novcanik/4452045-turiste-ce-zbog-selfija-kaznjavati-sa-500-evra-grad-poznat-po-filmu-kum-staje-na-put-bizarnim-turama",
+        "summary": "Popularnost kultnog filma \"Kum\" Frensisa Forda Kopole godinama privlači turiste na Siciliju, ali je jedan vid turističke ponude podstakao lokalne vlasti da.",
+        "published": "2026-12-15T09:00:24",
+        "source": "Telegraf.rs",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Konačno je pala odluka kako će izgledati nove novčanice evra: Gotovo 10 miliona ljudi učestvovalo u glasanju",
+        "link": "https://biznis.telegraf.rs/novcanik/4452025-konacno-je-pala-odluka-kako-ce-izgledati-nove-novcanice-evra-gotovo-10-miliona-ljudi-ucestvovalo-u-glasanju",
+        "summary": "Ovako će izgledati nove novčanice evra: ECB donela odluku, poznata i sudbina starog novca",
+        "published": "2026-12-15T08:50:27",
+        "source": "Telegraf.rs",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Banka Poštanska štedionica aktivirala posebne olakšice za građane i lokalnu privredu Bariča",
+        "link": "https://biznis.telegraf.rs/info-biz/4452000-banka-postanska-stedionica-aktivirala-posebne-olaksice-za-gradjane-i-lokalnu-privredu-barica",
+        "summary": "Banka Poštanska štedionica saopštila je danas da je aktivirala mogućnost korišćenja posebnih finansijskih pogodnosti za građane Bariča i lokalnu privredu",
+        "published": "2026-12-15T08:39:27",
+        "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
@@ -678,38 +710,6 @@
         "link": "https://biznis.telegraf.rs/info-biz/4451978-nbs-objavila-zvanicni-srednji-kurs-dinara-za-danas-15-decembar",
         "summary": "Zvanični srednji kurs dinara za evro danas iznosi 117,7693 dinara, što je neznatna promena u odnosu na ponedeljak, objavila je Narodna banka Srbije (NBS).",
         "published": "2026-12-15T07:31:22",
-        "source": "Telegraf.rs",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Južna Koreja postala drugi najveći izvoznik kozmetike u svetu",
-        "link": "https://biznis.telegraf.rs/info-biz/4451967-juzna-koreja-postala-drugi-najveci-izvoznik-kozmetike-u-svetu",
-        "summary": "Južna Koreja je postala drugi najveći izvoznik kozmetičkih proizvoda na svetu, iza Francuske, sa izvozom vrednim 11,4 milijarde dolara, saopštilo je danas.",
-        "published": "2026-12-15T07:07:35",
-        "source": "Telegraf.rs",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Cene nafte blago porasle nakon drastičnog pada prošle nedelje, Brent oko 85 dolara",
-        "link": "https://biznis.telegraf.rs/info-biz/4451883-cene-nafte-blago-porasle-nakon-drasticnog-pada-prosle-nedelje-brent-oko-85-dolara",
-        "summary": "Cene nafte su blago porasle, pri čemu je severnomorska nafta Brent bila oko 85 dolara po barelu, a američka sirova nafta WTI oko 78 dolara, nakon što su prošle.",
-        "published": "2026-12-15T02:30:00",
-        "source": "Telegraf.rs",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "EIB odobrila kredit od 150 miliona evra za izgradnju 1.600 pristupačnih stanova u Austriji",
-        "link": "https://biznis.telegraf.rs/info-biz/4451868-eib-odobrila-kredit-od-150-miliona-evra-za-izgradnju-1600-pristupacnih-stanova-u-austriji",
-        "summary": "Evropska investiciona banka (EIB) saopštila da je odobrila kredit od 150 miliona evra austrijskoj banci Folksbank Vin za finansiranje izgradnje oko 1.",
-        "published": "2026-12-15T02:00:00",
-        "source": "Telegraf.rs",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Saudijska Arabija smanjila proizvodnju nafte",
-        "link": "https://biznis.telegraf.rs/info-biz/4451654-saudijska-arabija-smanjila-proizvodnju-nafte",
-        "summary": "Saudijska Arabija smanjila je proizvodnju sirove nafte u novembru za oko 12 odsto u odnosu na prethodni mesec, na 9,3 miliona barela dnevno, nakon što je u.",
-        "published": "2026-12-15T01:01:00",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
