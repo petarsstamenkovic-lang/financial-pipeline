@@ -1,221 +1,221 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T06:29:20.767979+01:00",
+  "generated_at": "2026-12-16T21:10:30.154181+01:00",
   "market": {
     "indices": {
       "S&P 500": {
         "symbol": "^GSPC",
-        "price": 6984.5801,
-        "change_pct": -1.15,
-        "prev_close": 7066.1699
+        "price": 6988.29,
+        "change_pct": 1.38,
+        "prev_close": 6893.46
       },
       "NASDAQ": {
         "symbol": "^IXIC",
-        "price": 23308.75,
-        "change_pct": -1.18,
-        "prev_close": 23587.9609
+        "price": 23518.2617,
+        "change_pct": 1.78,
+        "prev_close": 23106.4297
       },
       "Dow Jones": {
         "symbol": "^DJI",
-        "price": 48499.5508,
-        "change_pct": -1.01,
-        "prev_close": 48993.8789
+        "price": 48048.5781,
+        "change_pct": 0.7,
+        "prev_close": 47713.5117
       },
       "DAX": {
         "symbol": "^GDAXI",
-        "price": 25358.3203,
-        "change_pct": 0.17,
-        "prev_close": 25315.5996
+        "price": 24823.3691,
+        "change_pct": -1.27,
+        "prev_close": 25141.7695
       },
       "Euro Stoxx 50": {
         "symbol": "^STOXX50E",
-        "price": 6075.1499,
-        "change_pct": -0.0,
-        "prev_close": 6075.4302
+        "price": 5948.7202,
+        "change_pct": -0.99,
+        "prev_close": 6008.2998
       },
       "FTSE 100": {
         "symbol": "^FTSE",
-        "price": 10757.7002,
-        "change_pct": -0.31,
-        "prev_close": 10790.9004
+        "price": 10496.6104,
+        "change_pct": -1.02,
+        "prev_close": 10604.9004
       },
       "CAC 40": {
         "symbol": "^FCHI",
-        "price": 8216.0801,
-        "change_pct": -0.17,
-        "prev_close": 8230.29
+        "price": 8012.9502,
+        "change_pct": -1.37,
+        "prev_close": 8124.02
       },
       "Nikkei 225": {
         "symbol": "^N225",
-        "price": 58257.8008,
-        "change_pct": -0.73,
+        "price": 58198.2109,
+        "change_pct": -0.83,
         "prev_close": 58683.5586
       }
     },
     "sectors": {
       "Financials": {
         "symbol": "XLF",
-        "price": 53.66,
-        "change_pct": -1.2,
-        "prev_close": 54.31
+        "price": 53.1995,
+        "change_pct": 0.74,
+        "prev_close": 52.81
       },
       "Energy": {
         "symbol": "XLE",
-        "price": 58.28,
-        "change_pct": -0.92,
-        "prev_close": 58.82
+        "price": 57.2,
+        "change_pct": 0.42,
+        "prev_close": 56.96
       },
       "Technology": {
         "symbol": "XLK",
-        "price": 153.19,
-        "change_pct": -1.85,
-        "prev_close": 156.07
+        "price": 157.01,
+        "change_pct": 3.3,
+        "prev_close": 152.0
       },
       "Healthcare": {
         "symbol": "XLV",
-        "price": 178.4,
-        "change_pct": -0.59,
-        "prev_close": 179.46
+        "price": 177.105,
+        "change_pct": 0.69,
+        "prev_close": 175.89
       },
       "Industrials": {
         "symbol": "XLI",
-        "price": 162.15,
-        "change_pct": -0.84,
-        "prev_close": 163.53
+        "price": 160.35,
+        "change_pct": 0.73,
+        "prev_close": 159.19
       },
       "Consumer Disc": {
         "symbol": "XLY",
-        "price": 115.43,
-        "change_pct": 0.14,
-        "prev_close": 115.27
+        "price": 113.835,
+        "change_pct": 0.15,
+        "prev_close": 113.66
       },
       "Materials": {
         "symbol": "XLB",
-        "price": 49.1,
-        "change_pct": -1.52,
-        "prev_close": 49.86
+        "price": 48.175,
+        "change_pct": 0.36,
+        "prev_close": 48.0
       },
       "Utilities": {
         "symbol": "XLU",
-        "price": 42.15,
-        "change_pct": 0.81,
-        "prev_close": 41.81
+        "price": 42.04,
+        "change_pct": 0.36,
+        "prev_close": 41.89
       },
       "Real Estate": {
         "symbol": "XLRE",
-        "price": 43.54,
-        "change_pct": -0.07,
-        "prev_close": 43.57
+        "price": 43.735,
+        "change_pct": 0.52,
+        "prev_close": 43.51
       },
       "Comm Services": {
         "symbol": "XLC",
-        "price": 108.85,
-        "change_pct": -1.92,
-        "prev_close": 110.98
+        "price": 108.815,
+        "change_pct": 0.75,
+        "prev_close": 108.01
       },
       "Consumer Stap": {
         "symbol": "XLP",
-        "price": 89.05,
-        "change_pct": -0.26,
-        "prev_close": 89.28
+        "price": 87.93,
+        "change_pct": 0.03,
+        "prev_close": 87.9
       }
     },
     "fx_commodities": {
       "EUR/USD": {
         "symbol": "EURUSD=X",
-        "price": 1.0743,
-        "change_pct": 0.0,
+        "price": 1.0669,
+        "change_pct": -0.69,
         "prev_close": 1.0743
       },
       "GBP/USD": {
         "symbol": "GBPUSD=X",
-        "price": 1.2815,
-        "change_pct": -0.26,
+        "price": 1.2751,
+        "change_pct": -0.76,
         "prev_close": 1.2849
       },
       "USD/CHF": {
         "symbol": "USDCHF=X",
-        "price": 0.8704,
-        "change_pct": 0.44,
+        "price": 0.8735,
+        "change_pct": 0.79,
         "prev_close": 0.8666
       },
       "USD/JPY": {
         "symbol": "USDJPY=X",
-        "price": 162.026,
-        "change_pct": 0.16,
+        "price": 162.229,
+        "change_pct": 0.29,
         "prev_close": 161.762
       },
       "Gold": {
         "symbol": "GC=F",
-        "price": 3713.1001,
-        "change_pct": -0.67,
+        "price": 3663.1001,
+        "change_pct": -2.01,
         "prev_close": 3738.1001
       },
       "Silver": {
         "symbol": "SI=F",
-        "price": 42.945,
-        "change_pct": 0.02,
+        "price": 42.33,
+        "change_pct": -1.42,
         "prev_close": 42.938
       },
       "Brent Crude": {
         "symbol": "BZ=F",
-        "price": 82.32,
-        "change_pct": -1.02,
+        "price": 84.84,
+        "change_pct": 2.01,
         "prev_close": 83.17
       },
       "WTI Crude": {
         "symbol": "CL=F",
-        "price": 76.45,
-        "change_pct": 0.49,
+        "price": 78.62,
+        "change_pct": 3.34,
         "prev_close": 76.08
       },
       "Natural Gas": {
         "symbol": "NG=F",
-        "price": 3.878,
-        "change_pct": 0.67,
+        "price": 3.902,
+        "change_pct": 1.3,
         "prev_close": 3.852
       },
       "Copper": {
         "symbol": "HG=F",
-        "price": 5.3585,
-        "change_pct": 2.19,
+        "price": 5.3335,
+        "change_pct": 1.72,
         "prev_close": 5.2435
       },
       "Wheat": {
         "symbol": "ZW=F",
-        "price": 559.75,
-        "change_pct": -0.53,
+        "price": 546.25,
+        "change_pct": -2.93,
         "prev_close": 562.75
       }
     },
     "rates": {
       "VIX": {
         "symbol": "^VIX",
-        "price": 25.4,
-        "change_pct": 3.21,
-        "prev_close": 24.61
+        "price": 23.51,
+        "change_pct": -7.44,
+        "prev_close": 25.4
       },
       "US 10Y Yield": {
         "symbol": "^TNX",
-        "price": 4.839,
-        "change_pct": -0.41,
-        "prev_close": 4.859
+        "price": 4.895,
+        "change_pct": 1.16,
+        "prev_close": 4.839
       },
       "US 2Y Yield": {
         "symbol": "^IRX",
-        "price": 4.272,
-        "change_pct": 0.21,
-        "prev_close": 4.263
+        "price": 4.275,
+        "change_pct": 0.07,
+        "prev_close": 4.272
       },
       "US 30Y Yield": {
         "symbol": "^TYX",
-        "price": 5.243,
-        "change_pct": 0.02,
-        "prev_close": 5.242
+        "price": 5.298,
+        "change_pct": 1.05,
+        "prev_close": 5.243
       },
       "2s10s Spread": {
         "symbol": "SPREAD",
-        "price": 0.567,
+        "price": 0.62,
         "change_pct": null,
         "note": "positive = normal curve, negative = inverted (recession signal)"
       }
@@ -223,125 +223,125 @@
     "large_cap": {
       "Apple": {
         "symbol": "AAPL",
-        "price": 332.67,
-        "change_pct": -1.77,
-        "prev_close": 338.65
+        "price": 327.28,
+        "change_pct": -0.12,
+        "prev_close": 327.68
       },
       "Microsoft": {
         "symbol": "MSFT",
-        "price": 428.19,
-        "change_pct": -2.66,
-        "prev_close": 439.91
+        "price": 425.73,
+        "change_pct": 0.82,
+        "prev_close": 422.28
       },
       "Alphabet": {
         "symbol": "GOOGL",
-        "price": 266.59,
-        "change_pct": -0.84,
-        "prev_close": 268.85
+        "price": 266.46,
+        "change_pct": 1.48,
+        "prev_close": 262.57
       },
       "Amazon": {
         "symbol": "AMZN",
-        "price": 253.28,
-        "change_pct": 0.35,
-        "prev_close": 252.39
+        "price": 250.0,
+        "change_pct": -0.35,
+        "prev_close": 250.87
       },
       "NVIDIA": {
         "symbol": "NVDA",
-        "price": 123.62,
-        "change_pct": -3.07,
-        "prev_close": 127.53
+        "price": 123.22,
+        "change_pct": 3.36,
+        "prev_close": 119.22
       },
       "Meta": {
         "symbol": "META",
-        "price": 659.14,
-        "change_pct": -4.03,
-        "prev_close": 686.815
+        "price": 678.16,
+        "change_pct": 3.11,
+        "prev_close": 657.72
       },
       "Tesla": {
         "symbol": "TSLA",
-        "price": 362.57,
-        "change_pct": 3.84,
-        "prev_close": 349.17
+        "price": 368.355,
+        "change_pct": 0.59,
+        "prev_close": 366.18
       },
       "JPMorgan": {
         "symbol": "JPM",
-        "price": 294.09,
-        "change_pct": -2.91,
-        "prev_close": 302.9
+        "price": 291.83,
+        "change_pct": 0.49,
+        "prev_close": 290.41
       },
       "Goldman Sachs": {
         "symbol": "GS",
-        "price": 778.32,
-        "change_pct": -1.79,
-        "prev_close": 792.53
+        "price": 795.0,
+        "change_pct": 2.75,
+        "prev_close": 773.76
       },
       "ExxonMobil": {
         "symbol": "XOM",
-        "price": 151.23,
-        "change_pct": -0.86,
-        "prev_close": 152.54
+        "price": 146.855,
+        "change_pct": 0.15,
+        "prev_close": 146.63
       },
       "Berkshire B": {
         "symbol": "BRK-B",
-        "price": 561.38,
-        "change_pct": 0.12,
-        "prev_close": 560.72
+        "price": 557.045,
+        "change_pct": 0.5,
+        "prev_close": 554.25
       },
       "Visa": {
         "symbol": "V",
-        "price": 428.69,
-        "change_pct": -0.17,
-        "prev_close": 429.4
+        "price": 419.916,
+        "change_pct": 0.68,
+        "prev_close": 417.06
       },
       "Johnson&Johnson": {
         "symbol": "JNJ",
-        "price": 259.54,
-        "change_pct": 0.41,
-        "prev_close": 258.48
+        "price": 255.29,
+        "change_pct": -0.15,
+        "prev_close": 255.67
       },
       "UnitedHealth": {
         "symbol": "UNH",
-        "price": 339.82,
-        "change_pct": -0.55,
-        "prev_close": 341.69
+        "price": 340.15,
+        "change_pct": 0.71,
+        "prev_close": 337.76
       },
       "Procter&Gamble": {
         "symbol": "PG",
-        "price": 172.72,
-        "change_pct": -0.2,
-        "prev_close": 173.06
+        "price": 173.41,
+        "change_pct": 0.91,
+        "prev_close": 171.84
       }
     }
   },
   "nbs_rates": {
     "EUR/RSD": {
       "symbol": "EURRSD",
-      "price": 117.7693,
-      "change_pct": 0.0,
+      "price": 117.786,
+      "change_pct": 0.0142,
       "source": "NBS official",
       "rate_date": "2026-12-16",
       "prev_close": 117.7693
     },
     "CHF/RSD": {
       "symbol": "CHFRSD",
-      "price": 126.3755,
-      "change_pct": 0.0,
+      "price": 126.0013,
+      "change_pct": -0.2961,
       "source": "NBS official",
       "rate_date": "2026-12-16",
       "prev_close": 126.3755
     },
     "GBP/RSD": {
       "symbol": "GBPRSD",
-      "price": 140.9061,
-      "change_pct": 0.0,
+      "price": 140.5058,
+      "change_pct": -0.2841,
       "source": "NBS official",
       "rate_date": "2026-12-16",
       "prev_close": 140.9061
     },
     "USD/RSD": {
       "symbol": "USDRSD",
-      "price": 109.6753,
-      "change_pct": 0.0,
+      "price": 109.6398,
+      "change_pct": -0.0324,
       "source": "NBS official",
       "rate_date": "2026-12-16",
       "prev_close": 109.6753
@@ -350,178 +350,178 @@
   "movers": {
     "winners": [
       {
-        "name": "SNOW",
-        "symbol": "SNOW",
-        "price": 278.1,
-        "change_pct": 4.94
-      },
-      {
-        "name": "TSLA",
-        "symbol": "TSLA",
-        "price": 362.57,
-        "change_pct": 3.84
-      },
-      {
-        "name": "PEP",
-        "symbol": "PEP",
-        "price": 138.81,
-        "change_pct": 3.61
-      },
-      {
-        "name": "ISRG",
-        "symbol": "ISRG",
-        "price": 410.35,
-        "change_pct": 1.91
-      },
-      {
-        "name": "SRE",
-        "symbol": "SRE",
-        "price": 78.02,
-        "change_pct": 1.77
-      },
-      {
-        "name": "SBUX",
-        "symbol": "SBUX",
-        "price": 104.43,
-        "change_pct": 1.63
-      },
-      {
-        "name": "PLD",
-        "symbol": "PLD",
-        "price": 127.13,
-        "change_pct": 1.48
-      },
-      {
-        "name": "PM",
-        "symbol": "PM",
-        "price": 181.98,
-        "change_pct": 1.4
-      },
-      {
-        "name": "AEP",
-        "symbol": "AEP",
-        "price": 122.81,
-        "change_pct": 1.35
-      },
-      {
-        "name": "MCD",
-        "symbol": "MCD",
-        "price": 287.52,
-        "change_pct": 1.32
-      }
-    ],
-    "losers": [
-      {
-        "name": "BA",
-        "symbol": "BA",
-        "price": 151.17,
-        "change_pct": -5.44
-      },
-      {
-        "name": "INTC",
-        "symbol": "INTC",
-        "price": 51.86,
-        "change_pct": -5.11
-      },
-      {
-        "name": "TXN",
-        "symbol": "TXN",
-        "price": 261.85,
-        "change_pct": -5.08
+        "name": "AMD",
+        "symbol": "AMD",
+        "price": 454.69,
+        "change_pct": 9.36
       },
       {
         "name": "QCOM",
         "symbol": "QCOM",
-        "price": 148.35,
-        "change_pct": -4.69
+        "price": 156.07,
+        "change_pct": 6.91
       },
       {
-        "name": "META",
-        "symbol": "META",
-        "price": 659.14,
-        "change_pct": -4.03
+        "name": "TXN",
+        "symbol": "TXN",
+        "price": 272.88,
+        "change_pct": 5.34
       },
       {
-        "name": "GILD",
-        "symbol": "GILD",
-        "price": 159.62,
-        "change_pct": -3.98
+        "name": "TMO",
+        "symbol": "TMO",
+        "price": 696.685,
+        "change_pct": 5.13
+      },
+      {
+        "name": "INTC",
+        "symbol": "INTC",
+        "price": 53.95,
+        "change_pct": 5.12
+      },
+      {
+        "name": "DHR",
+        "symbol": "DHR",
+        "price": 231.335,
+        "change_pct": 4.24
+      },
+      {
+        "name": "AVGO",
+        "symbol": "AVGO",
+        "price": 363.29,
+        "change_pct": 3.81
       },
       {
         "name": "NVDA",
         "symbol": "NVDA",
-        "price": 123.62,
-        "change_pct": -3.07
+        "price": 123.22,
+        "change_pct": 3.36
+      },
+      {
+        "name": "META",
+        "symbol": "META",
+        "price": 678.15,
+        "change_pct": 3.11
+      },
+      {
+        "name": "PLTR",
+        "symbol": "PLTR",
+        "price": 183.3,
+        "change_pct": 3.0
+      }
+    ],
+    "losers": [
+      {
+        "name": "ACN",
+        "symbol": "ACN",
+        "price": 217.01,
+        "change_pct": -4.73
       },
       {
         "name": "COIN",
         "symbol": "COIN",
-        "price": 94.69,
-        "change_pct": -2.91
+        "price": 87.135,
+        "change_pct": -3.5
       },
       {
-        "name": "JPM",
-        "symbol": "JPM",
-        "price": 294.09,
-        "change_pct": -2.91
+        "name": "GE",
+        "symbol": "GE",
+        "price": 323.4756,
+        "change_pct": -1.72
       },
       {
-        "name": "SPGI",
-        "symbol": "SPGI",
-        "price": 446.66,
-        "change_pct": -2.88
+        "name": "PM",
+        "symbol": "PM",
+        "price": 177.505,
+        "change_pct": -1.66
+      },
+      {
+        "name": "SBUX",
+        "symbol": "SBUX",
+        "price": 101.3103,
+        "change_pct": -1.54
+      },
+      {
+        "name": "PLD",
+        "symbol": "PLD",
+        "price": 125.39,
+        "change_pct": -1.44
+      },
+      {
+        "name": "PEP",
+        "symbol": "PEP",
+        "price": 135.88,
+        "change_pct": -1.08
+      },
+      {
+        "name": "DUK",
+        "symbol": "DUK",
+        "price": 124.11,
+        "change_pct": -1.02
+      },
+      {
+        "name": "MCD",
+        "symbol": "MCD",
+        "price": 280.56,
+        "change_pct": -0.76
+      },
+      {
+        "name": "SO",
+        "symbol": "SO",
+        "price": 90.85,
+        "change_pct": -0.71
       }
     ]
   },
   "news": {
     "macro_global": [
       {
-        "title": "‘The pure Trump show’: US rebuffs  Ukraine in fractious G20 summit",
-        "link": "https://www.ft.com/content/a48e3ec1-2ed8-470f-9516-ae628b0fdf6c?syn-25a6b1a6=1",
-        "summary": "Washington’s allies left fuming as president attacks Volodymyr Zelenskyy and American officials embrace Russia’s foreign minister",
-        "published": "2026-12-16T03:31:32",
+        "title": "Alleged conman inserted himself into US-Iran talks",
+        "link": "https://www.ft.com/content/219b5814-aafc-4874-9586-4adc6dd5df82?syn-25a6b1a6=1",
+        "summary": "Discredited FBI informant Gaurav Srivastava has used US Treasury contacts to present himself as a channel between Washington and Tehran",
+        "published": "2026-12-16T14:58:55",
         "source": "UK homepage",
         "sentiment": "neutral"
       },
       {
-        "title": "Xi and Takaichi dialogue raises hopes for China-Japan thaw",
-        "link": "https://www.ft.com/content/331546c7-c924-4aed-a231-062578d433e4?syn-25a6b1a6=1",
-        "summary": "A 90-second encounter on the G20 sidelines was the leaders’ longest since a row erupted last year",
-        "published": "2026-12-16T04:21:44",
+        "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+        "link": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
+        "summary": "Ships suffer one of the heaviest weeks of attacks since US and Israel launched the latest war",
+        "published": "2026-12-16T16:36:33",
+        "source": "UK homepage",
+        "sentiment": "positive"
+      },
+      {
+        "title": "How Burnham’s £150 levy could leave the BBC richer but more divisive",
+        "link": "https://www.ft.com/content/e4715f80-4342-45b8-a383-0fe4e5ed00e0?syn-25a6b1a6=1",
+        "summary": "The ‘national media licence’ is likely to increase the broadcaster’s overall income by hundreds of millions of pounds and secure its financial future",
+        "published": "2026-12-16T15:47:54",
         "source": "UK homepage",
         "sentiment": "neutral"
       },
       {
-        "title": "Trump-Xi bonhomie conceals deep US-China tensions",
-        "link": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1",
-        "summary": "Historic four meetings in 12 months produce plenty of pomp but little substance",
-        "published": "2026-12-15T23:49:03",
+        "title": "Why strongmen are so weak abroad",
+        "link": "https://www.ft.com/content/b8e5a35f-b590-455f-b623-422c037384d9?syn-25a6b1a6=1",
+        "summary": "Domestic power has not translated into the external kind for Donald Trump and others",
+        "published": "2026-12-16T13:24:24",
+        "source": "UK homepage",
+        "sentiment": "negative"
+      },
+      {
+        "title": "Where is France’s ‘Lisnardmania’ going to lead?",
+        "link": "https://www.ft.com/content/b853c508-895f-48eb-9dff-b79d9cacdfc4",
+        "summary": "The free-market candidate in the presidential election could yet save the country from a far-right vs far-left run-off",
+        "published": "2026-12-16T15:27:22",
         "source": "UK homepage",
         "sentiment": "neutral"
       },
       {
-        "title": "The battle to end Eurostar’s monopoly",
-        "link": "https://www.ft.com/content/513c8b39-6c0e-442c-a5d4-6e01cd4d4078?syn-25a6b1a6=1",
-        "summary": "New entrants promise more routes and better services. But the incumbent is digging in",
-        "published": "2026-12-16T05:00:06",
+        "title": "Burnham to fund 10-year plan with spending cuts",
+        "link": "https://www.ft.com/content/8f7c6853-e74d-4477-9e65-6ca472567bea?syn-25a6b1a6=1",
+        "summary": "Prime minister promises blueprint due out on Thursday will not be ‘fluffy’",
+        "published": "2026-12-16T12:20:23",
         "source": "UK homepage",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "How should Europe deal with a mercantilist China?",
-        "link": "https://www.ft.com/content/03583f89-f8b2-4b82-8fc3-ee14fea4a323?syn-25a6b1a6=1",
-        "summary": "The EU response to the flexing of Chinese economic muscle cannot be purely defensive",
-        "published": "2026-12-16T05:00:25",
-        "source": "UK homepage",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Andy Burnham’s Manchester City problem",
-        "link": "https://www.ft.com/content/902d295e-8e87-409a-83e9-9bb81bd44e23?syn-25a6b1a6=1",
-        "summary": "More revelations about the prime minister’s relationship with the club come during a recent waning of his approval ratings",
-        "published": "2026-12-16T05:00:25",
-        "source": "UK homepage",
-        "sentiment": "neutral"
+        "sentiment": "negative"
       },
       {
         "title": "ECB selects design for new euro banknotes",
@@ -622,146 +622,146 @@
     ],
     "serbia": [
       {
-        "title": "Na današnji dan, 16. decembar: Umro Siniša Mihajlović, rođena Džejn Ostin, pušten u saobraćaj prvi beogradski drumski most preko Save...",
-        "link": "https://n1info.rs/vesti/na-danasnji-dan-16-decembar-2026-godine/",
-        "summary": "Na današnji dan dogodilo se:",
-        "published": "2026-12-16T05:05:00",
+        "title": "Plenković nakon smene ministrazbog spomenika za porodicu Zec: Nema razloga za odlazak drugih iz Domovinskog pokreta",
+        "link": "https://n1info.rs/region/plenkovic-nakon-smene-ministrazbog-spomenika-za-porodicu-zec-nema-razloga-za-odlazak-drugih-iz-domovinskog-pokreta/",
+        "summary": "Premijer Hrvatske Andrej Plenković izjavio je danas da nema razloga za odlazak ministara iz Domovinskog pokreta Ante Šušnjara i Ivana Šipića iz Vlade",
+        "published": "2026-12-16T20:07:32",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Osuđen bivši španski ministar unutrašnjih poslova na 12 godina zatvora u slučaju korupcije",
-        "link": "https://n1info.rs/svet/osudjen-bivsi-spanski-ministar-unutrasnjih-poslova-na-12-godina-zatvora-u-slucaju-korupcije/",
-        "summary": "Viši sud u Španiji osudio je bivšeg ministra unutrašnjih poslova Horhea Fernandesa Dijasa (Jorge Fernanadez Diaz) na 12 godina i tri meseca zatvora po",
-        "published": "2026-12-15T22:56:14",
+        "title": "(BLOG) Ugašen požar u Bloku A fabrike \"Prva iskra\", omogućen ulazak u deo Bariča",
+        "link": "https://n1info.rs/vesti/blog-najnovije-vesti-baric-pomoc-gradjanima-16-decembar/",
+        "summary": "Nakon snažnih eksplozija u subotu ujutru, požar u Bloku A fabike \"Prva iskra\" u Bariču je ugašen, saopštio je MUP. Policija se povukla sa punkta u Dub",
+        "published": "2026-12-16T20:03:59",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Golf, vaterpolo i moderni petoboj mogu da budu izbačeni iz olimpijskog programa 2032. u Brizbejnu",
-        "link": "https://n1info.rs/video/sport/golf-vaterpolo-i-moderni-petoboj-mogu-biti-izbaceni-iz-olimpijskog-programa/",
-        "summary": "Olimpijske discipline poput golfa, vaterpola, konjičkog sporta i modernog petoboja mogle bi da budu izbačene iz programa Letnjih olimpijskih igara 203",
-        "published": "2026-12-15T22:44:40",
+        "title": "CNN: Američki agent optužen za ubistvo Aleksa Pretija u Mineapolisu",
+        "link": "https://n1info.rs/svet/cnn-americki-agent-optuzen-za-ubistvo-aleksa-pretija-u-mineapolisu/",
+        "summary": "Gotovo godinu dana nakon što je demonstrant Aleks Preti ubijen tokom protesta protiv pooštrene imigracione politike administracije Donalda Trampa u Mi",
+        "published": "2026-12-16T20:02:54",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "(BLOG) Nastavlja se sanacija posledica eksplozije u Bariču: Požar u Bloku A fabrike \"Prva iskra\" lokalizovan",
-        "link": "https://n1info.rs/vesti/blog-najnovije-vesti-baric-posledice-eksplozije-treci-dan-zalosti/",
-        "summary": "U razornim eksplozijama koje su se u subotu ujutro dogodile u fabrici namenske industrije \"Prva iskra\" u Bariču kod Obrenovca, poginulo je 14 ljudi, m",
-        "published": "2026-12-15T22:29:49",
+        "title": "Rusija uprkos manjem udelu u uvozu gasa u EU povećala prihode za 16 odsto",
+        "link": "https://n1info.rs/svet/rusija-povecala-prihode-za-16-odsto-gas/",
+        "summary": "U periodu od januara do oktobra ove godine, udeo Rusije u uvozu gasa u Evropsku uniju iznosio je 14,5 odsto, u poređenju sa 16,3 odsto godinu dana ran",
+        "published": "2026-12-16T19:53:34",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Opština Obrenovac: Kvalitet vazduha se popravio, ostaje preporuka da se ne pije voda iz vodovoda",
-        "link": "https://n1info.rs/vesti/opstina-obrenovac-kvalitet-vazduha-se-popravio-ostaje-preporuka-da-se-ne-pije-voda-iz-vodovoda/",
-        "summary": "Opština Obrenovac je večeras objavila da u evakuisanoj zoni sela Bariča, gde je u subotu eksplodirala fabrika eksploziva, 24-časovna koncentracija for",
-        "published": "2026-12-15T22:28:50",
+        "title": "Poznat plan posete Ursule fon der Lajen i Marte Kos Srbiji, planiran sastanak sa Čupićem",
+        "link": "https://n1info.rs/vesti/poznat-plan-posete-ursule-fon-der-lajen-i-marte-kos-srbiji-planiran-sastanak-sa-cupicem/",
+        "summary": "Zbog nesreće u Bariču, u Beograd u četvrtak vanredno dolazi predsednica Evropske komisije Ursula fon der Lajen i evropska komesarka za proširenje Mart",
+        "published": "2026-12-16T19:53:16",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Procvat električnih automobila – ali ne i nemačkih?",
-        "link": "https://n1info.rs/biznis/procvat-elektricnih-automobila-ali-ne-i-nemackih/",
-        "summary": "Nemačka automobilska industrija zaostaje u prelasku na električnu mobilnost – iako je registrovano više električnih vozila nego ikada. Veliki izazov j",
-        "published": "2026-12-15T22:22:24",
+        "title": "Na koncertu \"Smaka\" minut tišine za poginule u Bariču, donira se i deo prihoda",
+        "link": "https://n1info.rs/vesti/smak-koncert-beogradska-arena-baric-minut-tisine/",
+        "summary": "Na početku koncerta grupe \"Smak\" u Beogradskoj areni održan je minut tišine za poginule u eksploziji u fabrici \"Prva iskra\" u Bariču.",
+        "published": "2026-12-16T19:43:57",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Srednji kurs dinara za evro u sredu 117,7860 dinara",
-        "link": "https://biznis.telegraf.rs/info-biz/4452523-srednji-kurs-dinara-za-evro-u-sredu-1177860-dinara",
-        "summary": "Zvanični srednji kurs dinara za evro iznosiće danas 117,7860 dinara, što je neznatna promena u odnosu na utorak, objavila je Narodna banka Srbije (NBS).",
-        "published": "2026-12-16T02:00:00",
+        "title": "Đedović: Nisam rekla da su radnici EPS-a krivi za pad proizvodnje",
+        "link": "https://biznis.telegraf.rs/info-biz/4453085-djedovic-nisam-rekla-da-su-radnici-eps-a-krivi-za-pad-proizvodnje",
+        "summary": "Ministarka rudarstva i energetike u tehničkom mandatu Dubravka Đedović Handanović izjavila je danas da je pre nekoliko dana, na zajedničkoj sednici skupštinskih.",
+        "published": "2026-12-16T19:17:52",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "Vinari pred istekom roka za prijavu za učešće na sajmu vina u Parizu",
-        "link": "https://biznis.telegraf.rs/info-biz/4452293-vinari-pred-istekom-roka-za-prijavu-za-ucesce-na-sajmu-vina-u-parizu",
-        "summary": "Proizvođači vina iz Srbije mogu da se do 21. decembra prijave za učešće na nacionalnom štandu Srbije na međunarodnom sajmu Wine Paris 2027, objavila je danas.",
-        "published": "2026-12-16T01:00:00",
+        "title": "Ministarstvo poljoprivrede, šumarstva i vodoprivrede ocenilo stanje životinja u Bariču nakon akcidenta",
+        "link": "https://biznis.telegraf.rs/agro-biz/4452982-ministarstvo-poljoprivrede-sumarstva-i-vodoprivrede-ocenilo-stanje-zivotinja-u-baricu-nakon-akcidenta",
+        "summary": "Ministarstvo poljoprivrede, šumarstva i vodoprivrede obaveštava javnost da je, prema izveštajima nadležnih službi sa terena, zaključno sa 15.",
+        "published": "2026-12-16T16:04:46",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "Na marginama samita G20: Dejli mejl kritikovao odeću britanskog premijera",
-        "link": "https://biznis.telegraf.rs/info-biz/4452256-na-marginama-samita-g20-dejli-mejl-kritikovao-odecu-britanskog-premijera",
-        "summary": "Britanski premijer Endi Bernam našao se na meti kritika britanskog lista \"Dejli mejl\" zbog izbora odeće i ponašanja tokom samita G20 u Majamiju.",
-        "published": "2026-12-16T00:00:00",
+        "title": "Nekada središte Puta svile, danas turistički fenomen: Prihodi od turizma Uzbekistana udvostručeni",
+        "link": "https://biznis.telegraf.rs/info-biz/4452976-nekada-srediste-puta-svile-danas-turisticki-fenomen-prihodi-od-turizma-uzbekistana-udvostruceni",
+        "summary": "Uzbekistan je za jedanaest meseci posetilo 12,8 miliona stranih turista, gotovo dva miliona više nego prošle godine",
+        "published": "2026-12-16T16:00:02",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "Veselin Jevrosimović dobio poverenje članova za drugi mandat na mestu predsednika Kluba Privrednik",
-        "link": "https://biznis.telegraf.rs/info-biz/4452497-veselin-jevrosimovic-dobio-poverenje-clanova-za-drugi-mandat-na-mestu-predsednika-kluba-privrednik",
-        "summary": "Na 93. sednici Skupštine Kluba Privrednik, održanoj 15. decembra 2026. godine, Veselin Jevrosimović dobio je poverenje članova za drugi mandat na mestu.",
-        "published": "2026-12-15T19:53:30",
+        "title": "Od 1. januara novine za uvoznike i izvoznike: Sve na jednom mestu za uvoz, izvoz i tranzit robe",
+        "link": "https://biznis.telegraf.rs/info-biz/4452955-od-1-januara-novine-za-uvoznike-i-izvoznike-sve-na-jednom-mestu-za-uvoz-izvoz-i-tranzit-robe",
+        "summary": "Primena novih pravila kojima se uređuje rad Nacionalnog spoljnotrgovinskog jednošalterskog sistema, počinje 1.",
+        "published": "2026-12-16T15:45:17",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "Država uplatila novac Srbijavozu uoči isteka roka: Vozovi nastavljaju redovno da saobraćaju",
-        "link": "https://biznis.telegraf.rs/info-biz/4452464-drzava-uplatila-novac-srbijavozu-uoci-isteka-roka-vozovi-nastavljaju-redovno-da-saobracaju",
-        "summary": "Srbijavoz je od vlade u tehničkom mandatu dobio novac na ime subvencija koji će omogućiti da ovo preduzeće nastavi redovno da obavlja železnički prevoz putnika,.",
-        "published": "2026-12-15T18:43:17",
+        "title": "Stanodavci nemaju svuda odrešene ruke: Kako evropske zemlje ograničavaju povećanje kirija",
+        "link": "https://biznis.telegraf.rs/nekretnine/4452951-stanodavci-nemaju-svuda-odresene-ruke-kako-evropske-zemlje-ogranicavaju-povecanje-kirija",
+        "summary": "Dok pojedine države rast stanarina vezuju za inflaciju, druge primenjuju posebna ograničenja kako bi zaštitile podstanare",
+        "published": "2026-12-16T15:30:31",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "Korak napred, dva nazad: Indija i EU nisu uspele da zaključe sporazum o zaštiti investicija",
-        "link": "https://biznis.telegraf.rs/info-biz/4452389-korak-napred-dva-nazad-indija-i-eu-nisu-uspele-da-zakljuce-sporazum-o-zastiti-investicija",
-        "summary": "Indija i Evropska unija nisu uspele da postignu dogovor o ključnim odredbama sporazuma o zaštiti investicija, čime je odloženo njegovo zaključivanje, kojem se.",
-        "published": "2026-12-15T16:01:54",
+        "title": "Veliki zaokret na Oktoberfestu: Festival koji privlači šest miliona ljudi otvara vrata novim pivarama",
+        "link": "https://biznis.telegraf.rs/info-biz/4452940-veliki-zaokret-na-oktoberfestu-festival-koji-privlaci-sest-miliona-ljudi-otvara-vrata-novim-pivarama",
+        "summary": "Na najvećem svetskom festivalu piva, čuvenom Oktoberfestu, sprema se promena koja bi mogla da naruši dugogodišnju dominaciju šest tradicionalnih minhenskih.",
+        "published": "2026-12-16T15:15:27",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
-        "title": "Služba za zapošljavanje daje olakšice građanima Bariča",
-        "link": "https://novaekonomija.rs/vesti-iz-zemlje/sluzba-za-zaposljavanje-daje-olaksice-gradjanima-barica",
-        "summary": "Nacionalna služba za zapošljavanje (NSZ) obezbedila je olakšice građanima nakon tragedije u Bariču, u ostvarivanju prava na novčanu naknadu i prilagodila organizaciju rada kako bi omogućila nesmetan pristup pravima i uslugama koje pruža. NSZ obezbedila je posebnu telefonsku liniju za građane sa teri",
-        "published": "2026-12-15T15:36:55",
+        "title": "Preduzeće Vojvodinaput kupilo fabriku šećera Zrenjanin u stečaju za oko 171 milion dinara",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/preduzece-vojvodinaput-kupilo-fabriku-secera-zrenjanin-u-stecaju-za-oko-171-milion-dinara",
+        "summary": "Zrenjaninsko preduzeće Vojvodinaput kupilo fabriku šećera &#8222;Zrenjanin&#8220; u stečaju po početnoj ceni od oko 171 milion dinara, objavila je Agencija za licenciranje stečajnih upravnika. Najznačajnija nepokretnu imovina fabrike u stečaju su pomoćne zgrade, magacini, zgrade prehrambene industri",
+        "published": "2026-12-16T14:38:35",
         "source": "Nova Ekonomija",
         "sentiment": "neutral"
       },
       {
-        "title": "SOS Dečija sela Srbija ustupa pet kuća za porodice koje su ostale bez domova u Bariču",
-        "link": "https://novaekonomija.rs/big-specijali/csr-club/sos-decija-sela-srbija-ustupa-pet-kuca-za-porodice-koje-su-ostale-bez-domova-u-baricu",
-        "summary": "Tragedija u Bariču dodatno je otežala život porodicama koje su se i pre potresnog događaja suočavale sa teškim životnim okolnostima. Kako bismo pomogli onima koji su ostali bez  mesta za život, naša organizacija stavila je na raspolaganje pet kuća u SOS Dečijem selu u Kraljevu za dugoročni ili kratk",
-        "published": "2026-12-15T14:20:52",
+        "title": "Radnici „Prve iskre“: Kolege van životne opasnosti, čim se formira Ministarstvo odbrane tražićemo sastanak",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/radnici-prve-iskre-kolege-van-zivotne-opasnosti-cim-se-formira-ministarstvo-odbrane-trazicemo-sastanak",
+        "summary": "Radnici Prve iskre u Bariču danas su apelovali na kompaniju da se u kolektivnom ugovoru radnika poveća plaćanje prinudnog odmora na 90 odsto plate umesto 60. Predstavnik sindikata metalaca &#8222;Nezavisnost&#8220; Marko Tešić rekao je da su članovi sindikata još pre dva dana uputili apel rukovodstv",
+        "published": "2026-12-16T13:32:41",
         "source": "Nova Ekonomija",
         "sentiment": "neutral"
       },
       {
-        "title": "EPS povećao naknade rukovodstvu 15 puta za tri godine",
-        "link": "https://novaekonomija.rs/vesti-iz-zemlje/eps-povecao-naknade-rukovodstvu-15-puta-za-tri-godine",
-        "summary": "Naknade isplaćene najvišem rukovodstvu Elektroprivrede Srbije (EPS) porasle su za tri godine skoro 15 puta ili nešto više od 1.300 odsto, pokazali su finansijski izveštaji te kompanije u državnom vlasništvu, objavio je danas Biznis.rs. Troškovi naknada članovima organa upravljanja i nadzora iznosili",
-        "published": "2026-12-15T13:36:39",
+        "title": "Javno slušanje povodom Ekspa sutra u Skupštini",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/javno-slusanje-povodom-ekspa-sutra-u-skupstini",
+        "summary": "Odbor Skupštine Srbije za kulturu i informisanje organizuje sutra javno slušanje povodom specijalizovane svetske izložbe &#8222;Ekspo 2027&#8220; na kome učesnici treba da analiziraju finansijsku transparentnost, dosadašnje troškove i ugovore, ekonomske, ekološke i diplomatske efekte, kao i građevin",
+        "published": "2026-12-16T13:22:18",
         "source": "Nova Ekonomija",
         "sentiment": "neutral"
       },
       {
-        "title": "Nikić donira 10.000 evra za pomoć stradalima u Bariču i besplatno školovanje za deset studenata",
-        "link": "https://novaekonomija.rs/vesti-iz-zemlje/nikic-donira-10-000-evra-za-pomoc-stradalima-u-baricu-i-besplatno-skolovanje-za-deset-studenata",
-        "summary": "Profesor Vinko Nikić, vlasnik četiri privatna fakulteta u Crnoj Gori, doniraće 10.000 evra za pomoć stradalima u Bariču i besplatno školovanje na osnovnim studijama za deset studenata, saopštio je Fakulteta za saobraćaj, komunikacije i logistiku (FSKL) Budva, a prenose podgoričke Vijesti. &#8222;Tra",
-        "published": "2026-12-15T12:50:22",
+        "title": "Banković: Budžetom Beograda za 2027. nije predviđeno povećanje plata radnicima u komunalnom sistemu",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/bankovic-budzetom-beograda-za-2027-nije-predvidjeno-povecanje-plata-radnicima-u-komunalnom-sistemu",
+        "summary": "Budžetom grada Beograda za 2027. godinu, koji je na dnevnom redu sednice Skupštine grada zakazane za 20. decembar, nije predviđeno povećanje zarada zaposlenima u beogradskom komunalnom sistemu, izjavio je danas predsednik sindikata &#8222;Centar&#8220; GSP Beograd Ivan Banković. &#8222;Dodatno je po",
+        "published": "2026-12-16T13:17:35",
         "source": "Nova Ekonomija",
         "sentiment": "neutral"
       },
       {
-        "title": "Srbijavoz preti obustavom prevoza putnika, traži novac od države",
-        "link": "https://novaekonomija.rs/vesti-iz-zemlje/srbijavoz-preti-obustavom-prevoza-putnika-trazi-novac-od-drzave",
-        "summary": "Srbijavoz se trenutno nalazi u izuzetno teškom finansijskom položaju, a ukoliko država hitno ne obezbedi sredstva u iznosu od 383 miliona dinara na ime subvencija za novembar 2026. godine, to preduzeće biće prinuđeno da razmotri obustavu daljeg obavljanja železničkog prevoza putnika, navodi se u dop",
-        "published": "2026-12-15T12:35:53",
+        "title": "Srbija među zemljama kojima je odobren prijem neopasnog otpada iz EU",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/srbija-medju-zemljama-kojima-je-odobren-prijem-neopasnog-otpada-iz-eu",
+        "summary": "Evropska komisija usvojila je prvu listu zemalja koje nisu članice Organizacije za ekonomsku saradnju i razvoj (OECD) koje će od maja naredne godine moći da primaju određene vrste neopasnog otpada iz EU, a među njima su Srbija i druge zemlje regiona. Izvoz neopasnog otpada iz EU u zemlje izvan OECD",
+        "published": "2026-12-16T13:09:01",
         "source": "Nova Ekonomija",
         "sentiment": "neutral"
       },
       {
-        "title": "U oktobru izdato 3.346 građevinskih dozvola, 4,7 odsto manje nego u isto vreme lane",
-        "link": "https://novaekonomija.rs/vesti-iz-zemlje/u-oktobru-izdato-3-346-gradjevinskih-dozvola-47-odsto-manje-nego-u-isto-vreme-lane",
-        "summary": "U Srbiji je u oktobru ove godine izdato je 3.346 građevinskih dozvola, što je bilo 4,7 odsto manje nego u istiom periodu prethodne godine, objavio je danas Republički zavod za statistiku (RZS). Od ukupnog broja dozvola izdatih u oktobru, 85,3 odsto dozvola odnosilo se na one za gradnju zgrada, a 14,",
-        "published": "2026-12-15T12:33:17",
+        "title": "Građanski pokret iz Zrenjanina traži od Skupštine Srbije proveru rada fabrike guma Linglong",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/gradjanski-pokret-iz-zrenjanina-trazi-od-skupstine-srbije-proveru-rada-fabrike-guma-linglong",
+        "summary": "Udruženje Građanski preokret iz Zrenjanina uputilo je Skupštini Srbije inicijativu za ispitivanje rada Ministarstva zaštite životne sredine i drugih nadležnih u vezi s izgradnjom, radom i bezbednošću fabrike automobilskih guma Linglong u Zrenjaninu. Uputili su zahtev za nezavisnom proverom tog postr",
+        "published": "2026-12-16T12:59:24",
         "source": "Nova Ekonomija",
         "sentiment": "neutral"
       }
@@ -769,13 +769,23 @@
   },
   "key_events": [
     {
-      "title": "Synergy Network Launches Stage 2 SNRG Presale at $0.0098 to Accelerate Network Development",
-      "link": "https://www.investing.com/news/cryptocurrency-news/synergy-network-launches-stage-2-snrg-presale-at-00098-to-accelerate-network-development-5088823",
+      "title": "Bitcoin drops to $43k amid little relief from rate hike jitters",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-amid-little-relief-from-rate-hike-jitters-5088819",
       "summary": ""
     },
     {
-      "title": "Bitcoin pinned below $45k amid little relief from rate hike jitters",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-amid-little-relief-from-rate-hike-jitters-5088819",
+      "title": "Bitcoin analysis: Key support levels and downside targets amid ongoing decline",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-analysis-key-support-levels-and-downside-targets-amid-ongoing-decline-93CH-5090134",
+      "summary": ""
+    },
+    {
+      "title": "Margex Launches Prediction Markets for Event Trading Across Crypto, Sports, and Economics",
+      "link": "https://www.investing.com/news/cryptocurrency-news/margex-launches-prediction-markets-for-event-trading-across-crypto-sports-and-economics-5089585",
+      "summary": ""
+    },
+    {
+      "title": "Synergy Network Launches Stage 2 SNRG Presale at $0.0098 to Accelerate Network Development",
+      "link": "https://www.investing.com/news/cryptocurrency-news/synergy-network-launches-stage-2-snrg-presale-at-00098-to-accelerate-network-development-5088823",
       "summary": ""
     },
     {
@@ -807,31 +817,21 @@
       "title": "Polymarket Launches NEX, a Rebuilt Exchange That Places Orders About 200x Faster",
       "link": "https://www.investing.com/news/cryptocurrency-news/polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faster-5085746",
       "summary": ""
-    },
-    {
-      "title": "MovitOn Enters into a US$10 Million Investment Commitment with GEM Digital",
-      "link": "https://www.investing.com/news/cryptocurrency-news/moviton-enters-into-a-us10-million-investment-commitment-with-gem-digital-5085534",
-      "summary": ""
-    },
-    {
-      "title": "Circle targets March 2027 for post-quantum security upgrade",
-      "link": "https://www.investing.com/news/cryptocurrency-news/circle-targets-march-2027-for-postquantum-security-upgrade-432SI-5085445",
-      "summary": ""
     }
   ],
   "market_clock": {
     "NYSE/NASDAQ": false,
     "LSE": false,
     "Frankfurt": false,
-    "Tokyo": true,
-    "Hong Kong": true,
+    "Tokyo": false,
+    "Hong Kong": false,
     "Belgrade": false
   },
   "sentiment_summary": {
     "macro": {
-      "positive": 3,
-      "negative": 3,
-      "neutral": 12
+      "positive": 4,
+      "negative": 5,
+      "neutral": 9
     },
     "serbia": {
       "positive": 0,
