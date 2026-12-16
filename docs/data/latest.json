@@ -1,24 +1,24 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T21:10:30.154181+01:00",
+  "generated_at": "2026-12-16T21:41:38.861869+01:00",
   "market": {
     "indices": {
       "S&P 500": {
         "symbol": "^GSPC",
-        "price": 6988.29,
-        "change_pct": 1.38,
+        "price": 6983.96,
+        "change_pct": 1.31,
         "prev_close": 6893.46
       },
       "NASDAQ": {
         "symbol": "^IXIC",
-        "price": 23518.2617,
-        "change_pct": 1.78,
+        "price": 23509.5234,
+        "change_pct": 1.74,
         "prev_close": 23106.4297
       },
       "Dow Jones": {
         "symbol": "^DJI",
-        "price": 48048.5781,
-        "change_pct": 0.7,
+        "price": 47980.0391,
+        "change_pct": 0.56,
         "prev_close": 47713.5117
       },
       "DAX": {
@@ -55,130 +55,130 @@
     "sectors": {
       "Financials": {
         "symbol": "XLF",
-        "price": 53.1995,
-        "change_pct": 0.74,
+        "price": 53.13,
+        "change_pct": 0.61,
         "prev_close": 52.81
       },
       "Energy": {
         "symbol": "XLE",
-        "price": 57.2,
-        "change_pct": 0.42,
+        "price": 57.22,
+        "change_pct": 0.46,
         "prev_close": 56.96
       },
       "Technology": {
         "symbol": "XLK",
-        "price": 157.01,
-        "change_pct": 3.3,
+        "price": 157.1,
+        "change_pct": 3.36,
         "prev_close": 152.0
       },
       "Healthcare": {
         "symbol": "XLV",
-        "price": 177.105,
-        "change_pct": 0.69,
+        "price": 176.62,
+        "change_pct": 0.42,
         "prev_close": 175.89
       },
       "Industrials": {
         "symbol": "XLI",
-        "price": 160.35,
-        "change_pct": 0.73,
+        "price": 160.33,
+        "change_pct": 0.72,
         "prev_close": 159.19
       },
       "Consumer Disc": {
         "symbol": "XLY",
-        "price": 113.835,
-        "change_pct": 0.15,
+        "price": 113.565,
+        "change_pct": -0.08,
         "prev_close": 113.66
       },
       "Materials": {
         "symbol": "XLB",
-        "price": 48.175,
-        "change_pct": 0.36,
+        "price": 48.115,
+        "change_pct": 0.24,
         "prev_close": 48.0
       },
       "Utilities": {
         "symbol": "XLU",
-        "price": 42.04,
-        "change_pct": 0.36,
+        "price": 42.065,
+        "change_pct": 0.42,
         "prev_close": 41.89
       },
       "Real Estate": {
         "symbol": "XLRE",
-        "price": 43.735,
-        "change_pct": 0.52,
+        "price": 43.84,
+        "change_pct": 0.76,
         "prev_close": 43.51
       },
       "Comm Services": {
         "symbol": "XLC",
-        "price": 108.815,
-        "change_pct": 0.75,
+        "price": 108.77,
+        "change_pct": 0.7,
         "prev_close": 108.01
       },
       "Consumer Stap": {
         "symbol": "XLP",
-        "price": 87.93,
-        "change_pct": 0.03,
+        "price": 87.865,
+        "change_pct": -0.04,
         "prev_close": 87.9
       }
     },
     "fx_commodities": {
       "EUR/USD": {
         "symbol": "EURUSD=X",
-        "price": 1.0669,
-        "change_pct": -0.69,
+        "price": 1.0672,
+        "change_pct": -0.66,
         "prev_close": 1.0743
       },
       "GBP/USD": {
         "symbol": "GBPUSD=X",
-        "price": 1.2751,
-        "change_pct": -0.76,
+        "price": 1.2758,
+        "change_pct": -0.7,
         "prev_close": 1.2849
       },
       "USD/CHF": {
         "symbol": "USDCHF=X",
-        "price": 0.8735,
-        "change_pct": 0.79,
+        "price": 0.873,
+        "change_pct": 0.74,
         "prev_close": 0.8666
       },
       "USD/JPY": {
         "symbol": "USDJPY=X",
-        "price": 162.229,
-        "change_pct": 0.29,
+        "price": 162.181,
+        "change_pct": 0.26,
         "prev_close": 161.762
       },
       "Gold": {
         "symbol": "GC=F",
-        "price": 3663.1001,
-        "change_pct": -2.01,
+        "price": 3669.7,
+        "change_pct": -1.83,
         "prev_close": 3738.1001
       },
       "Silver": {
         "symbol": "SI=F",
-        "price": 42.33,
-        "change_pct": -1.42,
+        "price": 42.505,
+        "change_pct": -1.01,
         "prev_close": 42.938
       },
       "Brent Crude": {
         "symbol": "BZ=F",
-        "price": 84.84,
-        "change_pct": 2.01,
+        "price": 85.07,
+        "change_pct": 2.28,
         "prev_close": 83.17
       },
       "WTI Crude": {
         "symbol": "CL=F",
-        "price": 78.62,
-        "change_pct": 3.34,
+        "price": 78.77,
+        "change_pct": 3.54,
         "prev_close": 76.08
       },
       "Natural Gas": {
         "symbol": "NG=F",
-        "price": 3.902,
-        "change_pct": 1.3,
+        "price": 3.916,
+        "change_pct": 1.66,
         "prev_close": 3.852
       },
       "Copper": {
         "symbol": "HG=F",
-        "price": 5.3335,
-        "change_pct": 1.72,
+        "price": 5.3355,
+        "change_pct": 1.75,
         "prev_close": 5.2435
       },
       "Wheat": {
@@ -191,8 +191,8 @@
     "rates": {
       "VIX": {
         "symbol": "^VIX",
-        "price": 23.51,
-        "change_pct": -7.44,
+        "price": 23.27,
+        "change_pct": -8.39,
         "prev_close": 25.4
       },
       "US 10Y Yield": {
@@ -223,92 +223,92 @@
     "large_cap": {
       "Apple": {
         "symbol": "AAPL",
-        "price": 327.28,
-        "change_pct": -0.12,
+        "price": 325.9751,
+        "change_pct": -0.52,
         "prev_close": 327.68
       },
       "Microsoft": {
         "symbol": "MSFT",
-        "price": 425.73,
-        "change_pct": 0.82,
+        "price": 424.42,
+        "change_pct": 0.51,
         "prev_close": 422.28
       },
       "Alphabet": {
         "symbol": "GOOGL",
-        "price": 266.46,
-        "change_pct": 1.48,
+        "price": 265.99,
+        "change_pct": 1.3,
         "prev_close": 262.57
       },
       "Amazon": {
         "symbol": "AMZN",
-        "price": 250.0,
-        "change_pct": -0.35,
+        "price": 249.75,
+        "change_pct": -0.45,
         "prev_close": 250.87
       },
       "NVIDIA": {
         "symbol": "NVDA",
-        "price": 123.22,
-        "change_pct": 3.36,
+        "price": 123.58,
+        "change_pct": 3.66,
         "prev_close": 119.22
       },
       "Meta": {
         "symbol": "META",
-        "price": 678.16,
-        "change_pct": 3.11,
+        "price": 678.84,
+        "change_pct": 3.21,
         "prev_close": 657.72
       },
       "Tesla": {
         "symbol": "TSLA",
-        "price": 368.355,
-        "change_pct": 0.59,
+        "price": 365.81,
+        "change_pct": -0.1,
         "prev_close": 366.18
       },
       "JPMorgan": {
         "symbol": "JPM",
-        "price": 291.83,
-        "change_pct": 0.49,
+        "price": 291.62,
+        "change_pct": 0.42,
         "prev_close": 290.41
       },
       "Goldman Sachs": {
         "symbol": "GS",
-        "price": 795.0,
-        "change_pct": 2.75,
+        "price": 795.56,
+        "change_pct": 2.82,
         "prev_close": 773.76
       },
       "ExxonMobil": {
         "symbol": "XOM",
-        "price": 146.855,
-        "change_pct": 0.15,
+        "price": 146.84,
+        "change_pct": 0.14,
         "prev_close": 146.63
       },
       "Berkshire B": {
         "symbol": "BRK-B",
-        "price": 557.045,
-        "change_pct": 0.5,
+        "price": 556.53,
+        "change_pct": 0.41,
         "prev_close": 554.25
       },
       "Visa": {
         "symbol": "V",
-        "price": 419.916,
-        "change_pct": 0.68,
+        "price": 418.94,
+        "change_pct": 0.45,
         "prev_close": 417.06
       },
       "Johnson&Johnson": {
         "symbol": "JNJ",
-        "price": 255.29,
-        "change_pct": -0.15,
+        "price": 254.77,
+        "change_pct": -0.35,
         "prev_close": 255.67
       },
       "UnitedHealth": {
         "symbol": "UNH",
-        "price": 340.15,
-        "change_pct": 0.71,
+        "price": 339.585,
+        "change_pct": 0.54,
         "prev_close": 337.76
       },
       "Procter&Gamble": {
         "symbol": "PG",
-        "price": 173.41,
-        "change_pct": 0.91,
+        "price": 173.11,
+        "change_pct": 0.74,
         "prev_close": 171.84
       }
     }
@@ -352,61 +352,61 @@
       {
         "name": "AMD",
         "symbol": "AMD",
-        "price": 454.69,
-        "change_pct": 9.36
+        "price": 458.005,
+        "change_pct": 10.15
       },
       {
         "name": "QCOM",
         "symbol": "QCOM",
-        "price": 156.07,
-        "change_pct": 6.91
-      },
-      {
-        "name": "TXN",
-        "symbol": "TXN",
-        "price": 272.88,
-        "change_pct": 5.34
-      },
-      {
-        "name": "TMO",
-        "symbol": "TMO",
-        "price": 696.685,
-        "change_pct": 5.13
+        "price": 157.27,
+        "change_pct": 7.73
       },
       {
         "name": "INTC",
         "symbol": "INTC",
-        "price": 53.95,
-        "change_pct": 5.12
+        "price": 54.29,
+        "change_pct": 5.79
+      },
+      {
+        "name": "TXN",
+        "symbol": "TXN",
+        "price": 273.36,
+        "change_pct": 5.53
+      },
+      {
+        "name": "TMO",
+        "symbol": "TMO",
+        "price": 696.27,
+        "change_pct": 5.07
       },
       {
         "name": "DHR",
         "symbol": "DHR",
-        "price": 231.335,
-        "change_pct": 4.24
+        "price": 231.005,
+        "change_pct": 4.09
       },
       {
         "name": "AVGO",
         "symbol": "AVGO",
-        "price": 363.29,
-        "change_pct": 3.81
+        "price": 364.04,
+        "change_pct": 4.03
       },
       {
         "name": "NVDA",
         "symbol": "NVDA",
-        "price": 123.22,
-        "change_pct": 3.36
+        "price": 123.59,
+        "change_pct": 3.67
       },
       {
         "name": "META",
         "symbol": "META",
-        "price": 678.15,
-        "change_pct": 3.11
+        "price": 678.79,
+        "change_pct": 3.2
       },
       {
-        "name": "PLTR",
-        "symbol": "PLTR",
-        "price": 183.3,
+        "name": "CAT",
+        "symbol": "CAT",
+        "price": 544.34,
         "change_pct": 3.0
       }
     ],
@@ -414,62 +414,62 @@
       {
         "name": "ACN",
         "symbol": "ACN",
-        "price": 217.01,
-        "change_pct": -4.73
+        "price": 218.865,
+        "change_pct": -3.91
       },
       {
         "name": "COIN",
         "symbol": "COIN",
-        "price": 87.135,
-        "change_pct": -3.5
+        "price": 86.98,
+        "change_pct": -3.68
       },
       {
         "name": "GE",
         "symbol": "GE",
-        "price": 323.4756,
-        "change_pct": -1.72
-      },
-      {
-        "name": "PM",
-        "symbol": "PM",
-        "price": 177.505,
-        "change_pct": -1.66
+        "price": 322.17,
+        "change_pct": -2.12
       },
       {
         "name": "SBUX",
         "symbol": "SBUX",
-        "price": 101.3103,
-        "change_pct": -1.54
+        "price": 100.77,
+        "change_pct": -2.07
       },
       {
-        "name": "PLD",
-        "symbol": "PLD",
-        "price": 125.39,
-        "change_pct": -1.44
+        "name": "PM",
+        "symbol": "PM",
+        "price": 177.41,
+        "change_pct": -1.71
       },
       {
-        "name": "PEP",
-        "symbol": "PEP",
-        "price": 135.88,
-        "change_pct": -1.08
+        "name": "MRK",
+        "symbol": "MRK",
+        "price": 134.39,
+        "change_pct": -1.14
       },
       {
         "name": "DUK",
         "symbol": "DUK",
-        "price": 124.11,
-        "change_pct": -1.02
+        "price": 124.13,
+        "change_pct": -1.0
       },
       {
-        "name": "MCD",
-        "symbol": "MCD",
-        "price": 280.56,
-        "change_pct": -0.76
+        "name": "PLD",
+        "symbol": "PLD",
+        "price": 125.955,
+        "change_pct": -0.99
       },
       {
-        "name": "SO",
-        "symbol": "SO",
-        "price": 90.85,
-        "change_pct": -0.71
+        "name": "MDLZ",
+        "symbol": "MDLZ",
+        "price": 62.71,
+        "change_pct": -0.96
+      },
+      {
+        "name": "PEP",
+        "symbol": "PEP",
+        "price": 136.265,
+        "change_pct": -0.8
       }
     ]
   },
@@ -622,51 +622,59 @@
     ],
     "serbia": [
       {
-        "title": "Plenković nakon smene ministrazbog spomenika za porodicu Zec: Nema razloga za odlazak drugih iz Domovinskog pokreta",
-        "link": "https://n1info.rs/region/plenkovic-nakon-smene-ministrazbog-spomenika-za-porodicu-zec-nema-razloga-za-odlazak-drugih-iz-domovinskog-pokreta/",
-        "summary": "Premijer Hrvatske Andrej Plenković izjavio je danas da nema razloga za odlazak ministara iz Domovinskog pokreta Ante Šušnjara i Ivana Šipića iz Vlade",
-        "published": "2026-12-16T20:07:32",
-        "source": "N1 Info RS - Feed",
-        "sentiment": "neutral"
-      },
-      {
         "title": "(BLOG) Ugašen požar u Bloku A fabrike \"Prva iskra\", omogućen ulazak u deo Bariča",
         "link": "https://n1info.rs/vesti/blog-najnovije-vesti-baric-pomoc-gradjanima-16-decembar/",
         "summary": "Nakon snažnih eksplozija u subotu ujutru, požar u Bloku A fabike \"Prva iskra\" u Bariču je ugašen, saopštio je MUP. Policija se povukla sa punkta u Dub",
-        "published": "2026-12-16T20:03:59",
+        "published": "2026-12-16T20:40:27",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "CNN: Američki agent optužen za ubistvo Aleksa Pretija u Mineapolisu",
-        "link": "https://n1info.rs/svet/cnn-americki-agent-optuzen-za-ubistvo-aleksa-pretija-u-mineapolisu/",
-        "summary": "Gotovo godinu dana nakon što je demonstrant Aleks Preti ubijen tokom protesta protiv pooštrene imigracione politike administracije Donalda Trampa u Mi",
-        "published": "2026-12-16T20:02:54",
+        "title": "Stejt department: Spremni smo da pomognemo u saniranju štete i otkrivanju uzroka eksplozije u Bariču",
+        "link": "https://n1info.rs/vesti/stejt-department-o-eksploziji-u-baricu/",
+        "summary": "Sjedinjene Američke Države stoje uz Srbiju i srpski narod u ovom tragičnom trenutku, i nude pomoć, rečeno je u Stejt deparmentu za Insajder povodom up",
+        "published": "2026-12-16T20:34:21",
+        "source": "N1 Info RS - Feed",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Čupić o ostavci Đajića: Dobar primer uspostavljanja jedne nove odgovornosti",
+        "link": "https://n1info.rs/vesti/cupic-o-ostavci-djajica-dobar-primer-uspostavljanja-jedne-nove-odgovornosti/",
+        "summary": "Predsednik skupštine Srbije Aleksandar Čupić potvrdio je danas da je poslanik Studentske liste Zoran Đajić podneo ostavku na tu funkciju, kao i da će",
+        "published": "2026-12-16T20:34:00",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Rusija uprkos manjem udelu u uvozu gasa u EU povećala prihode za 16 odsto",
-        "link": "https://n1info.rs/svet/rusija-povecala-prihode-za-16-odsto-gas/",
-        "summary": "U periodu od januara do oktobra ove godine, udeo Rusije u uvozu gasa u Evropsku uniju iznosio je 14,5 odsto, u poređenju sa 16,3 odsto godinu dana ran",
-        "published": "2026-12-16T19:53:34",
+        "title": "Premijer Severne Makedonije: Očekujem gasni interkonektor sa Srbijom do kraja 2028. godina",
+        "link": "https://n1info.rs/biznis/premijer-severne-makedonije-gasni-interkonektor-sa-srbijom-2028/",
+        "summary": "Premijer Severne Makedonije Hristijan Mickoski izjavio je danas da očekuje da gasni interkonektor sa Srbijom bude pušten u upotrebu do kraja 2028. god",
+        "published": "2026-12-16T20:29:26",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Poznat plan posete Ursule fon der Lajen i Marte Kos Srbiji, planiran sastanak sa Čupićem",
-        "link": "https://n1info.rs/vesti/poznat-plan-posete-ursule-fon-der-lajen-i-marte-kos-srbiji-planiran-sastanak-sa-cupicem/",
-        "summary": "Zbog nesreće u Bariču, u Beograd u četvrtak vanredno dolazi predsednica Evropske komisije Ursula fon der Lajen i evropska komesarka za proširenje Mart",
-        "published": "2026-12-16T19:53:16",
+        "title": "Caretaker defense minister questioned over Baric factory blast on prosecutors’ orders",
+        "link": "https://n1info.rs/english/news/caretaker-defense-minister-questioned-over-baric-factory-blast-on-prosecutors-orders/",
+        "summary": "Serbia’s caretaker Defense Minister Bratislav Gasic was questioned by the Counter-Terrorism Service and had his phone seized, the Public Prosecutor’s",
+        "published": "2026-12-16T20:28:50",
         "source": "N1 Info RS - Feed",
         "sentiment": "neutral"
       },
       {
-        "title": "Na koncertu \"Smaka\" minut tišine za poginule u Bariču, donira se i deo prihoda",
-        "link": "https://n1info.rs/vesti/smak-koncert-beogradska-arena-baric-minut-tisine/",
-        "summary": "Na početku koncerta grupe \"Smak\" u Beogradskoj areni održan je minut tišine za poginule u eksploziji u fabrici \"Prva iskra\" u Bariču.",
-        "published": "2026-12-16T19:43:57",
+        "title": "Osmani: Svaka im čast što su ubijali srpske vojnike, skandalozno da se takvi slučajevi razmatraju pred Specijalnim sudom",
+        "link": "https://n1info.rs/vesti/osmani-svaka-im-cast-sto-su-ubijali-srpske-vojnike-skandalozno-da-se-takvi-slucajevi-razmatraju-pred-specijalnim-sudom/",
+        "summary": "Bivša kosovska predsednica Vjosa Osmani ocenila je da je „skandalozno“ da se pred Specijalizovanim većima u Hagu razmatraju slučajevi ubistava srpskih",
+        "published": "2026-12-16T20:24:19",
         "source": "N1 Info RS - Feed",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Čupić: Ako Srbijagas ne odustane od naplate duga Beogradskim elektranama sazvaću Savet za bezbednost",
+        "link": "https://biznis.telegraf.rs/info-biz/4453126-cupic-ako-srbijagas-ne-odustane-od-naplate-duga-beogradskim-elektranama-sazvacu-savet-za-bezbednost",
+        "summary": "Predsednik Skupštine Srbije i v.d. predsednika Srbije Aleksandar Čupić izjavio je danas da mu je skupštinski Odbor za energetiku poslao inicijativu da se.",
+        "published": "2026-12-16T20:25:04",
+        "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
       {
@@ -706,14 +714,6 @@
         "link": "https://biznis.telegraf.rs/nekretnine/4452951-stanodavci-nemaju-svuda-odresene-ruke-kako-evropske-zemlje-ogranicavaju-povecanje-kirija",
         "summary": "Dok pojedine države rast stanarina vezuju za inflaciju, druge primenjuju posebna ograničenja kako bi zaštitile podstanare",
         "published": "2026-12-16T15:30:31",
-        "source": "Telegraf.rs",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Veliki zaokret na Oktoberfestu: Festival koji privlači šest miliona ljudi otvara vrata novim pivarama",
-        "link": "https://biznis.telegraf.rs/info-biz/4452940-veliki-zaokret-na-oktoberfestu-festival-koji-privlaci-sest-miliona-ljudi-otvara-vrata-novim-pivarama",
-        "summary": "Na najvećem svetskom festivalu piva, čuvenom Oktoberfestu, sprema se promena koja bi mogla da naruši dugogodišnju dominaciju šest tradicionalnih minhenskih.",
-        "published": "2026-12-16T15:15:27",
         "source": "Telegraf.rs",
         "sentiment": "neutral"
       },
@@ -834,9 +834,9 @@
       "neutral": 9
     },
     "serbia": {
-      "positive": 0,
+      "positive": 1,
       "negative": 0,
-      "neutral": 18
+      "neutral": 17
     }
   }
 }
