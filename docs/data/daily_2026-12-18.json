@@ -1,0 +1,809 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T17:37:58.078296+01:00",
+  "market": {
+    "indices": {
+      "S&P 500": {
+        "symbol": "^GSPC",
+        "price": 7295.77,
+        "change_pct": 1.38,
+        "prev_close": 7196.6001
+      },
+      "NASDAQ": {
+        "symbol": "^IXIC",
+        "price": 24740.3496,
+        "change_pct": 1.31,
+        "prev_close": 24420.1797
+      },
+      "Dow Jones": {
+        "symbol": "^DJI",
+        "price": 49739.0,
+        "change_pct": 1.56,
+        "prev_close": 48973.7891
+      },
+      "DAX": {
+        "symbol": "^GDAXI",
+        "price": 25458.1602,
+        "change_pct": 1.12,
+        "prev_close": 25175.5098
+      },
+      "Euro Stoxx 50": {
+        "symbol": "^STOXX50E",
+        "price": 6122.25,
+        "change_pct": 1.17,
+        "prev_close": 6051.2798
+      },
+      "FTSE 100": {
+        "symbol": "^FTSE",
+        "price": 10704.0498,
+        "change_pct": 1.02,
+        "prev_close": 10596.2998
+      },
+      "CAC 40": {
+        "symbol": "^FCHI",
+        "price": 8159.5098,
+        "change_pct": 1.05,
+        "prev_close": 8074.4502
+      },
+      "Nikkei 225": {
+        "symbol": "^N225",
+        "price": 59765.9609,
+        "change_pct": 2.99,
+        "prev_close": 58033.1094
+      }
+    },
+    "sectors": {
+      "Financials": {
+        "symbol": "XLF",
+        "price": 55.195,
+        "change_pct": 1.74,
+        "prev_close": 54.25
+      },
+      "Energy": {
+        "symbol": "XLE",
+        "price": 59.995,
+        "change_pct": 2.22,
+        "prev_close": 58.69
+      },
+      "Technology": {
+        "symbol": "XLK",
+        "price": 167.03,
+        "change_pct": 0.94,
+        "prev_close": 165.48
+      },
+      "Healthcare": {
+        "symbol": "XLV",
+        "price": 178.71,
+        "change_pct": 0.51,
+        "prev_close": 177.8
+      },
+      "Industrials": {
+        "symbol": "XLI",
+        "price": 166.29,
+        "change_pct": 1.62,
+        "prev_close": 163.64
+      },
+      "Consumer Disc": {
+        "symbol": "XLY",
+        "price": 118.12,
+        "change_pct": 2.39,
+        "prev_close": 115.36
+      },
+      "Materials": {
+        "symbol": "XLB",
+        "price": 49.14,
+        "change_pct": 1.38,
+        "prev_close": 48.47
+      },
+      "Utilities": {
+        "symbol": "XLU",
+        "price": 43.06,
+        "change_pct": 0.8,
+        "prev_close": 42.72
+      },
+      "Real Estate": {
+        "symbol": "XLRE",
+        "price": 44.745,
+        "change_pct": 1.21,
+        "prev_close": 44.21
+      },
+      "Comm Services": {
+        "symbol": "XLC",
+        "price": 113.84,
+        "change_pct": 2.45,
+        "prev_close": 111.12
+      },
+      "Consumer Stap": {
+        "symbol": "XLP",
+        "price": 89.615,
+        "change_pct": 1.81,
+        "prev_close": 88.02
+      }
+    },
+    "fx_commodities": {
+      "EUR/USD": {
+        "symbol": "EURUSD=X",
+        "price": 1.0688,
+        "change_pct": 0.16,
+        "prev_close": 1.0672
+      },
+      "GBP/USD": {
+        "symbol": "GBPUSD=X",
+        "price": 1.2784,
+        "change_pct": 0.18,
+        "prev_close": 1.276
+      },
+      "USD/CHF": {
+        "symbol": "USDCHF=X",
+        "price": 0.8686,
+        "change_pct": -0.46,
+        "prev_close": 0.8726
+      },
+      "USD/JPY": {
+        "symbol": "USDJPY=X",
+        "price": 161.634,
+        "change_pct": -0.31,
+        "prev_close": 162.144
+      },
+      "Gold": {
+        "symbol": "GC=F",
+        "price": 3666.2,
+        "change_pct": -1.83,
+        "prev_close": 3734.6001
+      },
+      "Silver": {
+        "symbol": "SI=F",
+        "price": 42.795,
+        "change_pct": -1.22,
+        "prev_close": 43.322
+      },
+      "Brent Crude": {
+        "symbol": "BZ=F",
+        "price": 87.83,
+        "change_pct": -2.04,
+        "prev_close": 89.66
+      },
+      "WTI Crude": {
+        "symbol": "CL=F",
+        "price": 80.96,
+        "change_pct": -0.67,
+        "prev_close": 81.51
+      },
+      "Natural Gas": {
+        "symbol": "NG=F",
+        "price": 3.586,
+        "change_pct": -0.58,
+        "prev_close": 3.607
+      },
+      "Copper": {
+        "symbol": "HG=F",
+        "price": 5.455,
+        "change_pct": 0.8,
+        "prev_close": 5.4115
+      },
+      "Wheat": {
+        "symbol": "ZW=F",
+        "price": 551.0,
+        "change_pct": -0.27,
+        "prev_close": 552.5
+      }
+    },
+    "rates": {
+      "VIX": {
+        "symbol": "^VIX",
+        "price": 18.23,
+        "change_pct": -10.55,
+        "prev_close": 20.38
+      },
+      "US 10Y Yield": {
+        "symbol": "^TNX",
+        "price": 4.981,
+        "change_pct": 0.2,
+        "prev_close": 4.971
+      },
+      "US 2Y Yield": {
+        "symbol": "^IRX",
+        "price": 4.29,
+        "change_pct": 0.23,
+        "prev_close": 4.28
+      },
+      "US 30Y Yield": {
+        "symbol": "^TYX",
+        "price": 5.372,
+        "change_pct": 0.15,
+        "prev_close": 5.364
+      },
+      "2s10s Spread": {
+        "symbol": "SPREAD",
+        "price": 0.691,
+        "change_pct": null,
+        "note": "positive = normal curve, negative = inverted (recession signal)"
+      }
+    },
+    "large_cap": {
+      "Apple": {
+        "symbol": "AAPL",
+        "price": 338.1,
+        "change_pct": 2.85,
+        "prev_close": 328.73
+      },
+      "Microsoft": {
+        "symbol": "MSFT",
+        "price": 449.96,
+        "change_pct": 2.45,
+        "prev_close": 439.2
+      },
+      "Alphabet": {
+        "symbol": "GOOGL",
+        "price": 281.465,
+        "change_pct": 0.55,
+        "prev_close": 279.92
+      },
+      "Amazon": {
+        "symbol": "AMZN",
+        "price": 265.9288,
+        "change_pct": 2.51,
+        "prev_close": 259.43
+      },
+      "NVIDIA": {
+        "symbol": "NVDA",
+        "price": 137.9099,
+        "change_pct": 0.1,
+        "prev_close": 137.77
+      },
+      "Meta": {
+        "symbol": "META",
+        "price": 712.945,
+        "change_pct": 1.3,
+        "prev_close": 703.8
+      },
+      "Tesla": {
+        "symbol": "TSLA",
+        "price": 390.665,
+        "change_pct": 3.89,
+        "prev_close": 376.03
+      },
+      "JPMorgan": {
+        "symbol": "JPM",
+        "price": 305.49,
+        "change_pct": 1.53,
+        "prev_close": 300.9
+      },
+      "Goldman Sachs": {
+        "symbol": "GS",
+        "price": 823.27,
+        "change_pct": 1.08,
+        "prev_close": 814.51
+      },
+      "ExxonMobil": {
+        "symbol": "XOM",
+        "price": 153.67,
+        "change_pct": 2.36,
+        "prev_close": 150.13
+      },
+      "Berkshire B": {
+        "symbol": "BRK-B",
+        "price": 577.4,
+        "change_pct": 1.9,
+        "prev_close": 566.62
+      },
+      "Visa": {
+        "symbol": "V",
+        "price": 431.1,
+        "change_pct": 1.76,
+        "prev_close": 423.64
+      },
+      "Johnson&Johnson": {
+        "symbol": "JNJ",
+        "price": 254.0699,
+        "change_pct": 0.45,
+        "prev_close": 252.92
+      },
+      "UnitedHealth": {
+        "symbol": "UNH",
+        "price": 350.01,
+        "change_pct": 0.24,
+        "prev_close": 349.16
+      },
+      "Procter&Gamble": {
+        "symbol": "PG",
+        "price": 174.705,
+        "change_pct": 1.63,
+        "prev_close": 171.9
+      }
+    }
+  },
+  "nbs_rates": {},
+  "movers": {
+    "winners": [
+      {
+        "name": "ACN",
+        "symbol": "ACN",
+        "price": 226.89,
+        "change_pct": 6.03
+      },
+      {
+        "name": "PLTR",
+        "symbol": "PLTR",
+        "price": 205.09,
+        "change_pct": 5.28
+      },
+      {
+        "name": "TSLA",
+        "symbol": "TSLA",
+        "price": 390.626,
+        "change_pct": 3.88
+      },
+      {
+        "name": "SNOW",
+        "symbol": "SNOW",
+        "price": 295.46,
+        "change_pct": 3.65
+      },
+      {
+        "name": "PEP",
+        "symbol": "PEP",
+        "price": 140.56,
+        "change_pct": 3.0
+      },
+      {
+        "name": "AAPL",
+        "symbol": "AAPL",
+        "price": 338.1,
+        "change_pct": 2.85
+      },
+      {
+        "name": "SBUX",
+        "symbol": "SBUX",
+        "price": 105.5,
+        "change_pct": 2.65
+      },
+      {
+        "name": "LYFT",
+        "symbol": "LYFT",
+        "price": 14.94,
+        "change_pct": 2.57
+      },
+      {
+        "name": "AMZN",
+        "symbol": "AMZN",
+        "price": 265.92,
+        "change_pct": 2.5
+      },
+      {
+        "name": "MSFT",
+        "symbol": "MSFT",
+        "price": 449.9791,
+        "change_pct": 2.45
+      }
+    ],
+    "losers": [
+      {
+        "name": "INTC",
+        "symbol": "INTC",
+        "price": 57.335,
+        "change_pct": -2.14
+      },
+      {
+        "name": "AMD",
+        "symbol": "AMD",
+        "price": 503.38,
+        "change_pct": -0.75
+      },
+      {
+        "name": "COIN",
+        "symbol": "COIN",
+        "price": 92.39,
+        "change_pct": -0.52
+      },
+      {
+        "name": "MRK",
+        "symbol": "MRK",
+        "price": 137.345,
+        "change_pct": -0.4
+      },
+      {
+        "name": "QCOM",
+        "symbol": "QCOM",
+        "price": 167.99,
+        "change_pct": -0.01
+      },
+      {
+        "name": "AVGO",
+        "symbol": "AVGO",
+        "price": 389.305,
+        "change_pct": 0.07
+      },
+      {
+        "name": "SRE",
+        "symbol": "SRE",
+        "price": 78.8,
+        "change_pct": 0.08
+      },
+      {
+        "name": "NVDA",
+        "symbol": "NVDA",
+        "price": 137.94,
+        "change_pct": 0.12
+      },
+      {
+        "name": "EXC",
+        "symbol": "EXC",
+        "price": 43.335,
+        "change_pct": 0.13
+      },
+      {
+        "name": "UNH",
+        "symbol": "UNH",
+        "price": 350.01,
+        "change_pct": 0.24
+      }
+    ]
+  },
+  "news": {
+    "macro_global": [
+      {
+        "title": "Kering boss de Meo turns on Gucci staff in blistering town hall",
+        "link": "https://www.ft.com/content/a76046bd-fc1e-48d1-8959-b754f6ae3f48?syn-25a6b1a6=1",
+        "summary": "De Meo blamed Gucci’s woes on its ‘depressed’ employees failing to take a constructive approach to its turnaround",
+        "published": "2026-12-18T12:41:39",
+        "source": "UK homepage",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "FT People of the Year: Dario and Daniela Amodei",
+        "link": "https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1",
+        "summary": "Following the biggest IPO in history, Anthropic’s co-founder siblings are defining the trajectory of AI",
+        "published": "2026-12-18T13:00:10",
+        "source": "UK homepage",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "The twisted victory of globalisation",
+        "link": "https://www.ft.com/content/36faf739-3143-48fd-ab30-90eb2e0bc630",
+        "summary": "America in the Trump-Vance era is more globalised than during the Biden, Obama, Bush and Clinton presidencies",
+        "published": "2026-12-18T16:00:09",
+        "source": "UK homepage",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Young people’s mental health is improving — why?",
+        "link": "https://www.ft.com/content/ad7dc5fd-38ea-4d88-b4f8-d14a4e3a38ac?syn-25a6b1a6=1",
+        "summary": "There are many theories but few are a neat fit for the evidence",
+        "published": "2026-12-18T05:00:22",
+        "source": "UK homepage",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "EU targets Hollywood in crackdown on British loophole",
+        "link": "https://www.ft.com/content/7b0157ce-0cc3-42ec-a57b-2dbc3b16f665?syn-25a6b1a6=1",
+        "summary": "Brussels is considering forcing streaming companies to show more European content",
+        "published": "2026-12-18T11:00:08",
+        "source": "UK homepage",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "UK government drops clean energy target",
+        "link": "https://www.ft.com/content/35337ffd-5194-454c-b5f1-bfc4f22f4538?syn-25a6b1a6=1",
+        "summary": "Pledge for 95% of electricity in Britain to come from low-carbon sources by 2030 was introduced by Ed Miliband",
+        "published": "2026-12-18T12:17:01",
+        "source": "UK homepage",
+        "sentiment": "negative"
+      },
+      {
+        "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+        "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+        "summary": "",
+        "published": "2026-12-18T14:00:00",
+        "source": "ECB - European Central Bank",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "ECB wage tracker at 2.7% in 2027",
+        "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+        "summary": "",
+        "published": "2026-12-18T09:00:00",
+        "source": "ECB - European Central Bank",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+        "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+        "summary": "",
+        "published": "2026-12-17T14:00:00",
+        "source": "ECB - European Central Bank",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Monetary policy decisions",
+        "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+        "summary": "",
+        "published": "2026-12-17T13:15:00",
+        "source": "ECB - European Central Bank",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "ECB selects design for new euro banknotes",
+        "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+        "summary": "",
+        "published": "2026-12-14T16:40:00",
+        "source": "ECB - European Central Bank",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+        "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+        "summary": "",
+        "published": "2026-12-14T15:00:00",
+        "source": "ECB - European Central Bank",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
+        "link": "https://www.wsj.com/articles/nikkei-may-rise-as-weak-yen-raises-earnings-hopes-776a8056?mod=rss_markets_main",
+        "summary": "U.S. stocks were mostly lower, with the Nasdaq leading declines as makers of AI infrastructure suffered steep falls, many in the double digits. Nvidia was down 16%.",
+        "published": "2025-01-27T19:26:00",
+        "source": "WSJ.com: Markets",
+        "sentiment": "negative"
+      },
+      {
+        "title": "Comex Gold, Silver Settle Lower",
+        "link": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main",
+        "summary": "Gold settled 1.4% lower, down two of the past three sessions, and silver fell 2.5%, down three of the past four sessions.",
+        "published": "2025-01-27T19:01:00",
+        "source": "WSJ.com: Markets",
+        "sentiment": "negative"
+      },
+      {
+        "title": "DeepSeek Won't Sink U.S. AI Titans",
+        "link": "https://www.wsj.com/articles/deepseek-us-ai-stocks-nvidia-broadcom-6cdfae81?mod=rss_markets_main",
+        "summary": "Panic fueling the selloff of Nvidia, Broadcom and other tech giants is overblown.",
+        "published": "2025-01-27T18:12:00",
+        "source": "WSJ.com: Markets",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Financial Services Roundup: Market Talk",
+        "link": "https://www.wsj.com/articles/financial-services-roundup-market-talk-94f52cba?mod=rss_markets_main",
+        "summary": "Gain insight on Experian, SoFi Technologies and more in the latest Market Talks covering Financial Services.",
+        "published": "2025-01-27T17:27:00",
+        "source": "WSJ.com: Markets",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat",
+        "link": "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main",
+        "summary": "Arabica coffee prices hit a record level, as traders digested the withdrawal of President Trump’s threats to impose tariffs and economic sanctions on Colombia.",
+        "published": "2025-01-27T17:20:00",
+        "source": "WSJ.com: Markets",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Swiss franc, Japanese yen Rise as DeepSeek News Boosts Safe Havens",
+        "link": "https://www.wsj.com/articles/safe-haven-currencies-strengthen-amid-fears-over-global-tariffs-9964e17a?mod=rss_markets_main",
+        "summary": "The Yen and Swiss Franc were stronger against the dollar as investors sought safe havens after Chinese start-up DeepSeek’s new AI model hit U.S. tech stocks.",
+        "published": "2025-01-27T14:55:00",
+        "source": "WSJ.com: Markets",
+        "sentiment": "positive"
+      }
+    ],
+    "serbia": [
+      {
+        "title": "MEP Joveva: EU delayed backing Serbian students over economic interests, lack of courage",
+        "link": "https://n1info.rs/english/news/mep-joveva-eu-delayed-backing-serbian-students-over-economic-interests-lack-of-courage/",
+        "summary": "Economic interests, a policy of maintaining an illusion of stability in the Western Balkans, and a lack of political courage led some European Union (",
+        "published": "2026-12-18T16:36:09",
+        "source": "N1 Info RS - Feed",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "(BLOG) Iz ruševina u Bariču spaseno 48 osoba, broj poginulih porastao na 16",
+        "link": "https://n1info.rs/vesti/blog-najnovije-vesti-posledice-eksplozije-u-baricu-18-decembar-2026-godine/",
+        "summary": "Na Republičkom štabu za vanredne situacije saopšteno je da je u nesreći stradalo 16 osoba, dok je iz ruševina je spaseno i izvučeno 48 građana. Gradon",
+        "published": "2026-12-18T16:34:25",
+        "source": "N1 Info RS - Feed",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Ukinuto rešenje o pritvoru Aleksandru Radiću, poništena i međunarodna poternica",
+        "link": "https://n1info.rs/vesti/aleksandru-radicu-ukinut-pritvor-ponistena-medjunarodna-poternica/",
+        "summary": "Vojnom analitičaru Aleksandru Radiću rešenjem Višeg suda u Beogradu ukinut je pritvor i poništena međunarodna poternica koja je bila raspisana za njim",
+        "published": "2026-12-18T16:21:57",
+        "source": "N1 Info RS - Feed",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Uhapšen osumnjičeni za više krađa iz lokala i kutija za humanitarnu pomoć u Bačkoj Palanci",
+        "link": "https://n1info.rs/vesti/uhapsen-osumnjiceni-za-vise-kradja-iz-lokala-i-kutija-za-humanitarnu-pomoc-u-backoj-palanci/",
+        "summary": "Jedan Novosađanin (24) uhapšen je zbog sumnje da je počinio četiri teške krađe na području Bačke Palanke, saopštila je danas policija.",
+        "published": "2026-12-18T16:15:45",
+        "source": "N1 Info RS - Feed",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Beoeko: Vazduh u Beogradu i danas zagađen",
+        "link": "https://n1info.rs/vesti/beoeko-vazduh-u-beogradu-zagadjen/",
+        "summary": "Prosečan kvalitet vazduha na području Beograda, po podacima sajta Beoeko, danas je između 15.00 i 15.59 časova bio zagađen.",
+        "published": "2026-12-18T15:59:09",
+        "source": "N1 Info RS - Feed",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Sekretarka za finansije Beograda: Ne sporim dug grada, ali potraživanja Beogradskih elektrana od građana dostigla su 10 milijardi dinara",
+        "link": "https://n1info.rs/biznis/sekretarka-za-finansije-beograda-ne-sporim-dug-grada-ali-potrazivanja-beogradskih-elektrana-od-gradjana-dostigla-su-10-milijardi-dinara/",
+        "summary": "Sekretarka za finansije Beograda Katarina Čubrić izjavila je danas da je grad Beograd, pre aktiviranja menice Srbijagasa, počeo sa aktivnostima kako b",
+        "published": "2026-12-18T15:46:30",
+        "source": "N1 Info RS - Feed",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Milioni pregleda više nisu merilo uspeha: TikTok publika traži kvalitet umesto prolaznih trendova",
+        "link": "https://biznis.telegraf.rs/tech-biz/4454299-milioni-pregleda-vise-nisu-merilo-uspeha-tiktok-publika-trazi-kvalitet-umesto-prolaznih-trendova",
+        "summary": "Kompanija Tiktok objavila je svoj sedmi godišnji izveštaj TikTok Next 2027 Trend Report, pod temom \"Otkriće određuje pravac\" (Discovery sets the direction), u.",
+        "published": "2026-12-18T16:04:24",
+        "source": "Telegraf.rs",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Beogradskim elektranama duguju milijarde, a one Srbijagasu 4,6 milijardi: Šta čeka račune za grejanje?",
+        "link": "https://biznis.telegraf.rs/info-biz/4454283-beogradskim-elektranama-duguju-milijarde-a-one-srbijagasu-46-milijardi-sta-ceka-racune-za-grejanje",
+        "summary": "Vukić je objasnio i da je u ovoj grejnoj sezoni oko 25 odsto korisnika prešlo na naplatu po potrošnji što je od početka obračunskog perioda, 1. maja, dovelo do smanjenja prihoda za oko 3,3 milijarde dinar",
+        "published": "2026-12-18T15:36:09",
+        "source": "Telegraf.rs",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Porodični recept za milijarde: Danijela sa bratom pokrenula Antropik, ispisala istoriju ženskog preduzetništva",
+        "link": "https://biznis.telegraf.rs/tech-biz/4454269-porodicni-recept-za-milijarde-danijela-sa-bratom-pokrenula-antropik-ispisala-istoriju-zenskog-preduzetnistva",
+        "summary": "Suosnivačica i predsednica američke kompanije za razvoj veštačke inteligencije Antropik, Danijela Amodei, postala je najbogatija Amerikanka koja je svoje.",
+        "published": "2026-12-18T15:21:59",
+        "source": "Telegraf.rs",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Idealni uslovi za skijanje, a cene niže za 30 odsto: Sjajna prilika za porodični vikend na Zlatiboru",
+        "link": "https://biznis.telegraf.rs/novcanik/4454233-idealni-uslovi-za-skijanje-a-cene-nize-za-30-odsto-sjajna-prilika-za-porodicni-vikend-na-zlatiboru",
+        "summary": "Zlatibor ovih dana pruža idealne uslove za uživanje u brojnim zimskim aktivnostima. Uz povoljne vremenske prilike i stabilan snežni pokrivač, posetiocima su na.",
+        "published": "2026-12-18T14:25:46",
+        "source": "Telegraf.rs",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Ovo su nezvanične nove cene goriva U Hrvatskoj",
+        "link": "https://biznis.telegraf.rs/info-biz/4454226-ovo-su-nezvanicne-nove-cene-goriva-u-hrvatskoj",
+        "summary": "Od utorka bi gorivo moglo da pojeftini, prema nezvaničnim informacijama RTL-a Danas. Ako Vlada ne bude dodatno intervenisala, cene na benzinskim stanicama u.",
+        "published": "2026-12-18T14:23:32",
+        "source": "Telegraf.rs",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Direktor \"Srbijagasa\": Nije prvi put da blokiramo toplane. Ako ne budu imali 2 milijarde, ja ću da ih blokiram",
+        "link": "https://biznis.telegraf.rs/info-biz/4454231-direktor-srbijagasa-nije-prvi-put-da-blokiramo-toplane-ako-ne-budu-imali-2-milijarde-ja-cu-da-ih-blokiram",
+        "summary": "Dušan Bajatović, direktor Srbijagasa, prisustvuje prvoj sednici Pododbora za energetiku i rudarstvo u Skupštini Srbije.",
+        "published": "2026-12-18T14:21:03",
+        "source": "Telegraf.rs",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Evropske zemlje suočavaju se sa skupim sporovima oko električne energije 2027. godine",
+        "link": "https://novaekonomija.rs/vesti-iz-sveta/evropske-zemlje-suocavaju-se-sa-skupim-sporovima-oko-elektricne-energije-2027-godine",
+        "summary": "Evropsko tržište električne energije moglo bi u 2027. godini ući u izuzetno napetu fazu, u kojoj bi visoke cene prirodnog gasa, smanjene zalihe hidropotencijala i neizvesnost u nuklearnom sektoru mogle da izazovu duboke političke i ekonomske podele među susednim državama. Prema analizi agencije Rojt",
+        "published": "2026-12-18T15:12:38",
+        "source": "Nova Ekonomija",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Komisija za zaštitu konkurencije privremeno zabranila prodaju medija koje je preuzeo Alpak kapital",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/fondu-alpak-zabranjena-prodaja-medija-u-srbiji",
+        "summary": "Кomisija za zaštitu konkurencije saopštila je da je, postupajući u slučaju kompanija u okviru koje posluju TV N1, Nova, Danas, Radar, nova.rs i novina Nova, donela dve odluke, a prva je &#8211; da se privrednom društvu United Fiber S.à r.l. sa sedištem u Luksemburgu izričito zabrani otuđenje ili pre",
+        "published": "2026-12-18T14:59:39",
+        "source": "Nova Ekonomija",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Skupštinski Odbor za finansije u ponedeljak o Alta banci i Telekomu Srbija",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/skupstinski-odbor-za-finansije-u-ponedeljak-o-alta-banci-i-telekomu-srbija",
+        "summary": "Odbor Skupštine Srbije za finansije, republički budžet i kontrolu trošenja javnih sredstava razmatraće u ponedeljak, 21. decembra izveštaje Narodne banke Srbije (NBS) o Alta banci Beograd koja je otišla u stečaj. Od NBS je zatraženo da dostavi izveštaje Izvršnog odbora i Saveta guvernera o Alta banc",
+        "published": "2026-12-18T14:53:53",
+        "source": "Nova Ekonomija",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Cene goriva u Srbiji: Benzin i dizel jeftiniji pet dinara po litru",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/cene-goriva-u-srbiji-benzin-i-dizel-jeftiniji-pet-dinara-po-litru",
+        "summary": "Benzin i dizel će u Srbiji od danas u 15 sati do 25. decembra u isto vreme biti jeftiniji za po pet dinara po litru, objavilo je Ministarstvo trgovine. Benzin će koštati 190 dinara, a dizel 227 dinara po litru. Dizel za poljoprivrednike košta 184 dinara za litar. Uredba o ograničenju visine cena der",
+        "published": "2026-12-18T14:33:52",
+        "source": "Nova Ekonomija",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Blokirani računi toplana u Beogradu, Kragujevcu, Senti, Jagodini, Priboju",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/blokirani-racuni-toplana-u-beogradu-kragujevcu-senti-jagodini-priboju",
+        "summary": "Predsednik Poslovnog udruženja &#8222;Toplane Srbije&#8220; Dejan Stojanović rekao je danas da bi moglo da bude ugroženo redovno snabdevanje toplotnom energijom u Srbiji, usred grejne sezone, jer toplane duguju dobavljačima 14 milijardi dinara. On je na sednici Pododbora Skupštine Srbije za energeti",
+        "published": "2026-12-18T14:08:17",
+        "source": "Nova Ekonomija",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Zaposleni HBIS Serbia skupljaju novac za građane Bariča, kompanija uplaćuje 100.000 evra",
+        "link": "https://novaekonomija.rs/vesti-iz-zemlje/zaposleni-hbis-serbia-skupljaju-novac-za-gradjane-barica-kompanija-uplacuje-100-000-evra",
+        "summary": "Zaposleni u kompaniji HBIS Srbija pokrenuli su akciju prikupljanja pomoći za građane Bariča i okolnih mesta pogođenih eksplozijom u fabrici &#8222;Prva iskra&#8220;, a njihovoj inicijativi pridružio se i kineski poslodavac, koji je odlučio da sopstvenom donacijom u iznosu od 100.000 evra podrži tu a",
+        "published": "2026-12-18T10:56:26",
+        "source": "Nova Ekonomija",
+        "sentiment": "neutral"
+      }
+    ]
+  },
+  "key_events": [
+    {
+      "title": "Bitcoin slips to $44.6k, set for weekly losses as crypto appetite remain dull",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-set-for-weekly-losses-as-crypto-appetite-remains-dull-5094094",
+      "summary": ""
+    },
+    {
+      "title": "Bitcoin rises over 4%, set for best day in over a week as risk sentiment surges",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-flat-below-45k-with-cbank-meetings-in-focus-5091553",
+      "summary": ""
+    },
+    {
+      "title": "ALKN Admitted to Trading on Bitfinex Securities El Salvador",
+      "link": "https://www.investing.com/news/cryptocurrency-news/alkn-admitted-to-trading-on-bitfinex-securities-el-salvador-5093224",
+      "summary": ""
+    },
+    {
+      "title": "EOS Climbs 12% In a Green Day",
+      "link": "https://www.investing.com/news/cryptocurrency-news/eos-climbs-12-in-a-green-day-5093184",
+      "summary": ""
+    },
+    {
+      "title": "Arbitron Opens Cross-Venue Arbitrage Desk to Retail Accounts",
+      "link": "https://www.investing.com/news/cryptocurrency-news/arbitron-opens-crossvenue-arbitrage-desk-to-retail-accounts-5093157",
+      "summary": ""
+    },
+    {
+      "title": "Cardano Climbs 10% As Investors Gain Confidence",
+      "link": "https://www.investing.com/news/cryptocurrency-news/cardano-climbs-10-as-investors-gain-confidence-5093007",
+      "summary": ""
+    },
+    {
+      "title": "Ethereum Climbs 10% In Bullish Trade",
+      "link": "https://www.investing.com/news/cryptocurrency-news/ethereum-climbs-10-in-bullish-trade-5092995",
+      "summary": ""
+    },
+    {
+      "title": "BTCC Exchange Wins \"Best Futures Trading Platform\" at The Cryptonomist Awards 2026",
+      "link": "https://www.investing.com/news/cryptocurrency-news/btcc-exchange-wins-best-futures-trading-platform-at-the-cryptonomist-awards-2026-5092989",
+      "summary": ""
+    },
+    {
+      "title": "Claireline 2026 Stablecoin Year End Report Finds Supply Fell 7% While Each USDC Dollar Moved About 190 Times",
+      "link": "https://www.investing.com/news/cryptocurrency-news/claireline-2026-stablecoin-year-end-report-finds-supply-fell-7-while-each-usdc-dollar-moved-about-190-times-5092177",
+      "summary": ""
+    },
+    {
+      "title": "Bitcoin slips as reinforced U.S. rate hike odds offset solid risk sentiment",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-amid-little-relief-from-rate-hike-jitters-5088819",
+      "summary": ""
+    }
+  ],
+  "market_clock": {
+    "NYSE/NASDAQ": true,
+    "LSE": false,
+    "Frankfurt": false,
+    "Tokyo": false,
+    "Hong Kong": false,
+    "Belgrade": false
+  },
+  "sentiment_summary": {
+    "macro": {
+      "positive": 3,
+      "negative": 3,
+      "neutral": 12
+    },
+    "serbia": {
+      "positive": 0,
+      "negative": 0,
+      "neutral": 18
+    }
+  }
+}
